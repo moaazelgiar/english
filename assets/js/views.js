@@ -105,7 +105,7 @@
       ? '<div class="card goal-card">' +
           '<div class="ring">' +
             '<svg width="74" height="74"><circle cx="37" cy="37" r="32" fill="none" stroke="var(--line)" stroke-width="7"/>' +
-            '<circle cx="37" cy="37" r="32" fill="none" stroke="var(--accent)" stroke-width="7" stroke-linecap="round" ' +
+            '<circle cx="37" cy="37" r="32" fill="none" stroke="' + (goalPct >= 100 ? "var(--gold)" : "var(--green)") + '" stroke-width="7" stroke-linecap="round" ' +
             'stroke-dasharray="' + (2 * Math.PI * 32).toFixed(1) + '" stroke-dashoffset="' + (2 * Math.PI * 32 * (1 - goalPct / 100)).toFixed(1) + '"/></svg>' +
             '<div class="val">' + goalPct + '<small>%</small></div>' +
           "</div>" +
@@ -137,13 +137,13 @@
           "مستواك " + level + (band ? " — " + band.name : "") +
           " · " + esc(App.lang.course().name) + "</div>" +
         "</div>" +
-        '<div class="pill green">' + icon("flame") + " " + (P.streak.count || 0) + " يوم متواصل</div>" +
+        '<div class="pill warm">' + icon("flame") + " " + (P.streak.count || 0) + " يوم متواصل</div>" +
       "</div>" +
 
       '<div class="stats">' +
-        '<div class="stat"><b>' + P.points + "</b><span>نقطة</span></div>" +
-        '<div class="stat"><b>' + done + "</b><span>درس مكتمل</span></div>" +
-        '<div class="stat"><b>' + mistakeCount + "</b><span>سؤال للمراجعة</span></div>" +
+        '<div class="stat gold"><b>' + P.points + "</b><span>نقطة</span></div>" +
+        '<div class="stat green"><b>' + done + "</b><span>درس مكتمل</span></div>" +
+        '<div class="stat warm"><b>' + mistakeCount + "</b><span>" + (mistakeCount === 1 ? "سؤال للمراجعة" : "أسئلة للمراجعة") + "</span></div>" +
       "</div>" +
 
       '<div class="hero" style="margin-top:16px">' +

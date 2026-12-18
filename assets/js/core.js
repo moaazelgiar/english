@@ -41,6 +41,18 @@
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
+  /* نص مختلط: بيلف أي مقطع إنجليزي في bdi عشان علامات الترقيم ما تتقلبش */
+  function mix(text) {
+    if (text == null) return "";
+    var parts = String(text).split(/([A-Za-z][A-Za-z0-9 ,.!?'"()\/_:;\-]*[A-Za-z0-9.!?)]|[A-Za-z])/);
+    var out = "";
+    for (var i = 0; i < parts.length; i++) {
+      if (i % 2) out += '<bdi dir="ltr">' + esc(parts[i]) + "</bdi>";
+      else out += esc(parts[i]);
+    }
+    return out;
+  }
+
   /* ---------------- توست ومودال ---------------- */
   var toastTimer = null;
   function toast(msg) {
@@ -269,7 +281,7 @@
   }
 
   App.langGate = langGate;
-  App.ui = { icon: icon, esc: esc, toast: toast, modal: modal, closeModal: closeModal, plural: plural };
+  App.ui = { icon: icon, esc: esc, mix: mix, toast: toast, modal: modal, closeModal: closeModal, plural: plural };
   App.profile = profile;
   App.notify = notify;
   App.levelOf = levelOf;

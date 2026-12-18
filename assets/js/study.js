@@ -66,7 +66,7 @@
               ? '<div class="row" style="margin-bottom:12px"><button class="playbtn" id="play" aria-label="تشغيل">' + icon("play") + "</button>" +
                 '<span class="small muted">اسمع الجملة، وتقدر تسمعها تاني.</span></div>'
               : "") +
-            '<div class="q-text">' + esc(q.q) + "</div>" +
+            '<div class="q-text">' + ui.mix(q.q) + "</div>" +
             '<div class="opts" id="opts">' +
               q.options.map(function (o, k) {
                 return '<button class="opt" data-k="' + k + '"><span class="key">' + "ABCD"[k] + "</span><span>" + esc(o) + "</span></button>";
@@ -152,8 +152,8 @@
         '<div class="page-head"><span class="eyebrow">النتيجة</span><h1>مستواك: ' + level + " — " + band.name + "</h1>" +
         "<p>جاوبت " + totalRight + " صح من " + totalQ + "</p></div>" +
         '<div class="card pad-lg">' +
-          '<div class="result" style="margin-bottom:18px"><div class="big" style="color:var(--accent)">' + level +
-            '</div><div class="lbl">' + band.desc + "</div></div>" +
+          '<div class="result" style="margin-bottom:18px"><div class="level-badge">' + level +
+            '</div><div class="lbl" style="margin-top:8px">' + band.desc + "</div></div>" +
           bands.map(function (b) {
             var p = per[b.code];
             var pct = p.total ? Math.round((p.right / p.total) * 100) : 0;

@@ -132,7 +132,7 @@
             '<div class="q-card">' +
               '<div class="q-meta"><span class="q-type">' + (isWrite ? "اكتب الإجابة" : item.type === "listen" ? "استماع" : "اختيار من متعدد") + "</span>" +
               '<span class="q-count">سؤال ' + (i + 1) + " من " + items.length + "</span></div>" +
-              '<div class="q-text">' + ui.esc(item.q) + "</div>" +
+              '<div class="q-text">' + ui.mix(item.q) + "</div>" +
               (item.type === "listen" && item.audio
                 ? '<div class="row" style="margin:10px 0 4px"><button class="playbtn" data-act="play" aria-label="تشغيل">' + ui.icon("play") + "</button>" +
                   '<span class="small muted">دوس على الزرار واسمع، تقدر تسمع أكتر من مرة.</span></div>'
@@ -209,6 +209,12 @@
                 btn.classList.remove("sel");
                 if (k === item.answer) btn.classList.add("correct");
                 else if (k === chosen) btn.classList.add("wrong");
+                if (k === item.answer || k === chosen) {
+                  var mk = document.createElement("span");
+                  mk.className = "opt-mark";
+                  mk.innerHTML = ui.icon(k === item.answer ? "check" : "close");
+                  btn.appendChild(mk);
+                }
               });
             } else {
               var inp = view.querySelector("#ans");
@@ -220,7 +226,7 @@
             var extra = !ok && exp ? '<div class="note warn" style="margin-top:10px"><strong>شرح مبسّط:</strong> ' + ui.esc(exp.text) + "</div>" : "";
             fb.innerHTML =
               '<div class="feedback ' + (ok ? "ok" : "no") + '">' +
-                "<b>" + (ok ? "إجابة صح" : "الإجابة مش دقيقة") + "</b>" +
+                "<b>" + ui.icon(ok ? "check" : "close") + (ok ? "إجابة صح" : "الإجابة مش دقيقة") + "</b>" +
                 (item.why ? ui.esc(item.why) : "") +
                 (!ok && isWrite ? '<div style="margin-top:6px">الصح: <span class="en"><b>' + ui.esc((item.accept || [""])[0]) + "</b></span></div>" : "") +
               "</div>" + extra;
@@ -354,6 +360,12 @@
       function drawResult() {
         var pct = result.pct;
         var passed = pct >= 80;
+        var scoreColor = pct >= 80 ? "var(--green-ink)" : pct >= 60 ? "var(--warm-ink)" : "var(--danger-ink)";
+        var ribbon = pct >= 90
+          ? '<span class="ribbon violet">' + ui.icon("star") + " إتقان</span>"
+          : pct >= 80
+            ? '<span class="ribbon">' + ui.icon("star") + " إنجاز جديد</span>"
+            : "";
         var completed = App.data.profile.completed[lesson.id] || null;
 
         view.innerHTML =
@@ -365,7 +377,8 @@
           "</div>" +
           '<div class="card pad-lg">' +
             '<div class="result">' +
-              '<div class="big" style="color:' + (passed ? "var(--ok)" : "var(--accent)") + '">' + pct + "%</div>" +
+              (ribbon ? '<div style="margin-bottom:10px">' + ribbon + "</div>" : "") +
+              '<div class="big" style="color:' + scoreColor + '">' + pct + "%</div>" +
               '<div class="lbl">' + result.correct + " صح من " + result.total + "</div>" +
               '<div class="bar ' + (passed ? "green" : "") + '" style="margin:18px auto 0;max-width:280px"><i style="width:' + pct + '%"></i></div>' +
             "</div>" +

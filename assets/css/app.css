@@ -3,25 +3,52 @@
    ========================================================================== */
 
 :root{
-  --paper:#faf7f1;
-  --paper-2:#f2ece0;
-  --card:#fffdfa;
-  --ink:#1e2a2b;
-  --ink-2:#3c4c4d;
-  --ink-soft:#6c7b7b;
-  --line:#e6dfd1;
-  --line-strong:#d6cdbb;
-  --accent:#b8593a;
-  --accent-ink:#8f3f27;
-  --accent-soft:#f6e5dc;
-  --green:#2f5d50;
-  --green-soft:#e2ece7;
-  --gold:#b98a2f;
-  --gold-soft:#f6ecd6;
-  --danger:#a8402f;
-  --ok:#2f6b4f;
-  --shadow-sm:0 1px 2px rgba(30,42,43,.05);
-  --shadow:0 1px 2px rgba(30,42,43,.04), 0 10px 30px -18px rgba(30,42,43,.35);
+  /* الأساس الهادئ: ورقة دافية وحبر بارد */
+  --paper:#F7F6F1;
+  --paper-2:#EFEDE5;
+  --card:#FFFFFF;
+  --ink:#17252B;
+  --ink-2:#3A4A50;
+  --ink-soft:#5F7176;
+  --line:#E4E1D6;
+  --line-strong:#D2CEC0;
+
+  /* التركيز والتعلّم: أزرق مخضر بارد (بيقلل التوتر ويثبت الانتباه) */
+  --accent:#1B5E6B;
+  --accent-ink:#12505C;
+  --accent-soft:#E2EEF0;
+  --on-accent:#FFFFFF;
+
+  /* التقدّم والصح: أخضر */
+  --green:#2A7A56;
+  --green-ink:#1F5F42;
+  --green-soft:#E1F0E8;
+  --on-green:#FFFFFF;
+  --ok:#2A7A56;
+
+  /* الحماس والسلسلة: برتقالي دافي */
+  --warm:#B4521F;
+  --warm-ink:#8A3E13;
+  --warm-soft:#FBEADF;
+  --on-warm:#FFFFFF;
+
+  /* الإنجاز: دهبي، بيستخدم بحساب */
+  --gold:#A07A1E;
+  --gold-ink:#7A5A12;
+  --gold-soft:#FBF2D9;
+
+  /* ترقية المستوى: بنفسجي، نادر */
+  --violet:#5A3FA6;
+  --violet-ink:#4A3290;
+  --violet-soft:#EEE9FB;
+
+  /* الغلط */
+  --danger:#A93B2A;
+  --danger-ink:#8A2E20;
+  --danger-soft:#FBE7E2;
+
+  --shadow-sm:0 1px 2px rgba(23,37,43,.06);
+  --shadow:0 1px 2px rgba(23,37,43,.05), 0 10px 30px -18px rgba(23,37,43,.35);
   --radius:16px;
   --radius-sm:11px;
   --rail-w:236px;
@@ -30,21 +57,43 @@
 }
 
 html[data-theme="dark"]{
-  --paper:#141a1b;
-  --paper-2:#101617;
-  --card:#1b2324;
-  --ink:#edf1ee;
-  --ink-2:#c8d2ce;
-  --ink-soft:#94a3a0;
-  --line:#2b3536;
-  --line-strong:#3a4647;
-  --accent:#e08a63;
-  --accent-ink:#f0b096;
-  --accent-soft:#33231d;
-  --green:#8ec4ae;
-  --green-soft:#1e2e29;
-  --gold:#e0b264;
-  --gold-soft:#2c2617;
+  --paper:#111A1D;
+  --paper-2:#0C1416;
+  --card:#182226;
+  --ink:#EAF0EE;
+  --ink-2:#C2CFCC;
+  --ink-soft:#93A5A3;
+  --line:#263235;
+  --line-strong:#344246;
+
+  --accent:#5FB3C0;
+  --accent-ink:#8FD3DD;
+  --accent-soft:#123039;
+  --on-accent:#08222A;
+
+  --green:#5FBF95;
+  --green-ink:#8FE0BA;
+  --green-soft:#122C22;
+  --on-green:#07231A;
+  --ok:#5FBF95;
+
+  --warm:#E09060;
+  --warm-ink:#F2B591;
+  --warm-soft:#2E1B12;
+  --on-warm:#2A1206;
+
+  --gold:#E7C271;
+  --gold-ink:#F0CF7A;
+  --gold-soft:#2A2313;
+
+  --violet:#B7A4F5;
+  --violet-ink:#C9B8FF;
+  --violet-soft:#1E1930;
+
+  --danger:#F0907F;
+  --danger-ink:#FFB4A6;
+  --danger-soft:#2E1714;
+
   --shadow-sm:0 1px 2px rgba(0,0,0,.35);
   --shadow:0 1px 2px rgba(0,0,0,.3), 0 14px 34px -20px rgba(0,0,0,.8);
 }
@@ -671,3 +720,107 @@ body.bare .welcome{padding-top:clamp(24px,10vh,90px)}
 .lchip.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent-ink);font-weight:700}
 .lchip .lang-chip{min-width:30px;height:20px;font-size:10.5px;border-radius:6px;padding:0 5px}
 .lchip.on .lang-chip{background:var(--accent);color:#fff;border-color:transparent}
+
+/* ==========================================================================
+   الحالة والمزاج: طبقة الألوان الجديدة فوق الأساس
+   كل حالة ليها لون + أيقونة + كلمة، عشان تفرق من غير ما تعتمد على اللون لوحده
+   ========================================================================== */
+
+/* أزرار */
+.btn{background:var(--accent);color:var(--on-accent)}
+.btn.green{background:var(--green);color:var(--on-green)}
+.btn.soft{background:var(--accent-soft);color:var(--accent-ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.brand-mark{background:var(--accent);color:var(--on-accent);box-shadow:0 6px 16px -8px color-mix(in srgb, var(--accent) 80%, transparent)}
+
+/* أشرطة التقدّم: أخضر = تقدّم */
+.bar i{background:var(--green)}
+.bar.accent i{background:var(--accent)}
+.bar.warm i{background:var(--warm)}
+.bar.gold i{background:var(--gold)}
+
+/* حالات كارت الدرس */
+.lesson-row.done{
+  border-color:color-mix(in srgb, var(--green) 38%, var(--line));
+  background:color-mix(in srgb, var(--green-soft) 45%, var(--card));
+}
+.lesson-row.done .lnum{background:var(--green);color:var(--on-green)}
+.lesson-row.done:hover{border-color:var(--green)}
+.lesson-row.locked{background:transparent;border-style:dashed;opacity:.62}
+.lesson-row.locked .lnum{background:var(--paper-2);color:var(--ink-soft)}
+
+.badge.done{background:var(--green);color:var(--on-green);border:0}
+.badge.lock{background:var(--paper-2);color:var(--ink-soft);border:1px solid var(--line-strong)}
+.badge.basics{background:var(--accent-soft);color:var(--accent-ink)}
+.badge.rev{background:var(--violet-soft);color:var(--violet-ink)}
+.badge.new{background:var(--gold-soft);color:var(--gold-ink)}
+.badge.soon{background:var(--paper-2);color:var(--ink-soft);border:1px solid var(--line)}
+.score-tag{background:var(--green-soft);color:var(--green-ink);font-weight:700}
+
+/* الخيارات: صح/غلط بلون + أيقونة + كلمة */
+.opt.correct{border-color:var(--green);background:var(--green-soft)}
+.opt.correct .key{background:var(--green);color:var(--on-green);border-color:var(--green)}
+.opt.wrong{border-color:var(--danger);background:var(--danger-soft)}
+.opt.wrong .key{background:var(--danger);color:#fff;border-color:var(--danger)}
+.opt-mark{margin-inline-start:auto;display:inline-flex;align-items:center;color:var(--green)}
+.opt.wrong .opt-mark{color:var(--danger)}
+.opt-mark svg{width:17px;height:17px;stroke-width:2.6}
+
+/* الفيدباك */
+.feedback.ok{background:var(--green-soft);color:var(--green-ink)}
+.feedback.no{background:var(--danger-soft);color:var(--danger-ink)}
+.feedback b{display:flex;align-items:center;gap:6px}
+.feedback b svg{width:16px;height:16px;stroke-width:2.6}
+
+/* ملاحظات */
+.note{border-inline-start-color:var(--gold);background:var(--gold-soft)}
+.note.warn{border-inline-start-color:var(--warm);background:var(--warm-soft)}
+.note.warn strong{color:var(--warm-ink)}
+
+/* الحماس: السلسلة */
+.pill.warm{background:var(--warm-soft);color:var(--warm-ink)}
+.pill.warm svg{color:var(--warm)}
+
+/* إحصائيات الرئيسية */
+.stat{position:relative;overflow:hidden;padding-top:15px}
+.stat::before{content:"";position:absolute;inset-inline:0;top:0;height:3px;background:var(--accent)}
+.stat.gold::before{background:var(--gold)}
+.stat.green::before{background:var(--green)}
+.stat.warm::before{background:var(--warm)}
+.stat.gold b{color:var(--gold-ink)}
+.stat.green b{color:var(--green-ink)}
+.stat.warm b{color:var(--warm-ink)}
+
+/* شرايط الإنجاز */
+.ribbon{
+  display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;
+  background:var(--gold-soft);color:var(--gold-ink);font-size:12.5px;font-weight:700;
+  border:1px solid color-mix(in srgb, var(--gold) 28%, transparent);
+}
+.ribbon.violet{background:var(--violet-soft);color:var(--violet-ink);border-color:color-mix(in srgb, var(--violet) 28%, transparent)}
+.ribbon.green{background:var(--green-soft);color:var(--green-ink);border-color:color-mix(in srgb, var(--green) 28%, transparent)}
+.ribbon svg{width:14px;height:14px;stroke-width:2.2}
+
+/* المتجر */
+.shop-item.owned{background:var(--green-soft);border-color:color-mix(in srgb, var(--green) 40%, var(--line))}
+.shop-item .cost{color:var(--gold-ink)}
+.shop-item .ttl{display:flex;align-items:center;gap:7px}
+.shop-item .ttl svg{width:16px;height:16px;color:var(--gold)}
+
+/* حلقة الهدف */
+.ring .val{color:var(--green-ink)}
+html[data-theme="dark"] .ring .val{color:var(--green-ink)}
+
+/* مستوى اختبار التحديد */
+.level-badge{
+  display:inline-grid;place-items:center;padding:10px 22px;border-radius:14px;
+  background:var(--gold-soft);color:var(--gold-ink);
+  font-family:var(--font-en);font-size:40px;font-weight:800;line-height:1;
+  border:1px solid color-mix(in srgb, var(--gold) 30%, transparent);
+}
+
+/* زرار معطّل: رمادي هادي بدل لون باهت */
+.btn[disabled],.btn:disabled{
+  background:var(--paper-2);color:var(--ink-soft);
+  border:1px solid var(--line);box-shadow:none;opacity:1;
+}
