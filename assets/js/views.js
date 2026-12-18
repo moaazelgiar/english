@@ -316,7 +316,7 @@
     var total = data.reduce(function (a, t) { return a + t.w.length; }, 0);
     view.innerHTML =
       '<div class="page-head"><span class="eyebrow">المكتبة</span><h1>أهم الكلمات</h1>' +
-      "<p>" + total + " كلمة في " + data.length + " مجموعة، مرتّبة من الأكثر استخدامًا في الكلام والكتابة اليومية. " +
+      "<p>" + App.ui.arNum(total) + " كلمة في " + App.ui.arNum(data.length) + " مجموعة، مرتّبة من الأكثر استخدامًا في الكلام والكتابة اليومية. " +
       "كل كلمة بمعناها العربي وزرار نطق. المجموعات بتكبر مع الوقت لحد ما توصل المكتبة الكاملة.</p></div>" +
       '<div class="search">' + icon("search") + '<input id="q" placeholder="دوّر على كلمة بالعربي أو بالـ' + esc(App.lang.course().name.replace("الإنجليزية ", "")) + '…" autocomplete="off"></div>' +
       '<div id="list"></div>';
