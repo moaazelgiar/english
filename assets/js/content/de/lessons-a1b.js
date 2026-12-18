@@ -64,7 +64,7 @@
     exercises: [
       { id: "da1-5-e1", type: "mcq", tag: "recap", q: "كلمة sie بتتنطق إزاي؟", options: ["ساي", "زي", "زيه", "سي"], answer: 1, why: "ie = إي طويلة، و s في الأول = ز: «زي»." },
       { id: "da1-5-e2", type: "mcq", tag: "recap", q: "____ Schule ist groß.", options: ["Der", "Die", "Das", "Den"], answer: 1, why: "Schule مؤنث → die." },
-      { id: "da1-5-e3", type: "mcq", tag: "recap", q: "مع المدير أول مرة تقول:", options: ["Hallo, wie geht's?", "Guten Tag, wie geht es Ihnen?", "Na, du?", "Hi!"], answer: 1, why: "Sie + Guten Tag مع الرسمي." },
+      { id: "da1-5-e3", type: "mcq", tag: "recap", q: "أول مرة تقابل المدير، بتقول إيه؟", options: ["Hallo, wie geht's?", "Guten Tag, wie geht es Ihnen?", "Na, du?", "Hi!"], answer: 1, why: "Sie + Guten Tag مع الرسمي." },
       { id: "da1-5-e4", type: "mcq", tag: "recap", q: "Ich ____ 25 Jahre alt.", options: ["bin", "habe", "ist", "hat"], answer: 0, why: "مع alt بنستخدم sein: ich bin 25 Jahre alt." },
       { id: "da1-5-e5", type: "mcq", tag: "recap", q: "أي جملة من دول صح؟", options: ["Heute ich lerne Deutsch", "Heute lerne ich Deutsch", "Ich heute lerne Deutsch", "Lerne heute ich Deutsch"], answer: 1, why: "الفعل تاني." },
       { id: "da1-5-e6", type: "mcq", tag: "recap", q: "«الأطفال» بالألماني إيه؟", options: ["die Kinder", "die Kinds", "die Kinde", "die Kindern"], answer: 0, why: "das Kind → die Kinder." },

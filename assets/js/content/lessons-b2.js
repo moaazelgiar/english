@@ -32,7 +32,7 @@
       { id: "b2-1-e3", type: "mcq", tag: "conditionals", q: "If he had studied, he ____ the exam.", options: ["would pass", "would have passed", "will pass", "passes"], answer: 1, why: "النوع التالت: would have + تصريف تالت." },
       { id: "b2-1-e4", type: "mcq", tag: "conditionals-if", q: "أنهي جملة فيها الغلط؟", options: ["If I see her, I'll tell her.", "If it rains, we stay home.", "If I will see her, I tell her.", "If you heat ice, it melts."], answer: 2, why: "مفيش will بعد if." },
       { id: "b2-1-e5", type: "mcq", tag: "conditionals", q: "I won't come ____ you invite me.", options: ["unless", "if", "if not", "without"], answer: 0, why: "unless = if not." },
-      { id: "b2-1-e6", type: "mcq", tag: "conditionals", q: "النوع اللي بيعبر عن حقيقة علمية:", options: ["النوع صفر", "الأول", "التاني", "التالت"], answer: 0, why: "النوع صفر للحقائق." },
+      { id: "b2-1-e6", type: "mcq", tag: "conditionals", q: "أنهي نوع بيعبر عن حقيقة علمية؟", options: ["النوع صفر", "الأول", "التاني", "التالت"], answer: 0, why: "النوع صفر للحقائق." },
       { id: "b2-1-w1", type: "write", tag: "conditionals", q: "كمّل: If I ____ (have) money, I would buy it.", accept: ["had"], hint: "النوع التاني", why: "If I had money..." },
       { id: "b2-1-w2", type: "write", tag: "conditionals", q: "كمّل: If you study, you ____ (pass).", accept: ["will pass", "you'll pass", "wll pass"], hint: "النوع الأول", why: "will pass." },
       { id: "b2-1-w3", type: "write", tag: "conditionals", q: "ترجم: «لو كنت مكانك، كنت ساعدته»", accept: ["if i were you i would help him", "if i were you, i would help him", "if i was you i would help him"], hint: "If I were you...", why: "If I were you, I would help him." }
@@ -70,14 +70,14 @@
       { id: "b2-2-e2", type: "mcq", tag: "passive", q: "English ____ in many countries.", options: ["speaks", "is spoken", "is speaking", "spoke"], answer: 1, why: "مضارع مجهول: is + spoken." },
       { id: "b2-2-e3", type: "mcq", tag: "passive-tenses", q: "The results ____ tomorrow.", options: ["announce", "will be announced", "will announce", "are announcing"], answer: 1, why: "مستقبل مجهول: will be + تصريف تالت." },
       { id: "b2-2-e4", type: "mcq", tag: "passive-tenses", q: "The work ____ already ____.", options: ["has / finished", "has / been finished", "is / finish", "have / been finished"], answer: 1, why: "تام مجهول: has been + تصريف تالت." },
-      { id: "b2-2-e5", type: "mcq", tag: "passive", q: "المجهول من «Someone stole my bike»:", options: ["My bike stole.", "My bike was stolen.", "My bike is steal.", "My bike has stole."], answer: 1, why: "was stolen." },
+      { id: "b2-2-e5", type: "mcq", tag: "passive", q: "إيه المجهول من «Someone stole my bike»؟", options: ["My bike stole.", "My bike was stolen.", "My bike is steal.", "My bike has stole."], answer: 1, why: "was stolen." },
       { id: "b2-2-e6", type: "mcq", tag: "passive", q: "أي جملة مكتوبة غلط؟", options: ["The road is being repaired.", "It must be done today.", "The book was wrote by him.", "They were invited."], answer: 2, why: "was wrote غلط: was written." },
       { id: "b2-2-w1", type: "write", tag: "passive", q: "حوّل للمجهول: They built the house in 2005.", accept: ["the house was built in 2005"], hint: "was + built", why: "The house was built in 2005." },
       { id: "b2-2-w2", type: "write", tag: "passive-tenses", q: "كمّل: The email ____ (send) already. (مضارع تام مجهول)", accept: ["has been sent"], hint: "has been", why: "has been sent." },
       { id: "b2-2-w3", type: "write", tag: "passive", q: "اكتب التصريف التالت: speak", accept: ["spoken"], hint: "شاذ", why: "speak → spoke → spoken." }
     ],
     harder: [
-      { id: "b2-2-h1", type: "mcq", tag: "passive-tenses", q: "المجهول من «They are painting the wall»:", options: ["The wall is painted.", "The wall is being painted.", "The wall has painted.", "The wall was painting."], answer: 1, why: "مستمر مجهول: is being + تصريف تالت." },
+      { id: "b2-2-h1", type: "mcq", tag: "passive-tenses", q: "إيه المجهول من «They are painting the wall»؟", options: ["The wall is painted.", "The wall is being painted.", "The wall has painted.", "The wall was painting."], answer: 1, why: "مستمر مجهول: is being + تصريف تالت." },
       { id: "b2-2-h2", type: "mcq", tag: "passive", q: "أي جملة الأنسب في تقرير علمي؟", options: ["We did the test twice.", "The test was done twice.", "Somebody did the test twice.", "They do the test twice."], answer: 1, why: "الكتابة العلمية بتفضّل المجهول." },
       { id: "b2-2-h3", type: "write", tag: "passive", q: "حوّل: Shakespeare wrote Hamlet.", accept: ["hamlet was written by shakespeare"], hint: "was written by", why: "Hamlet was written by Shakespeare." }
     ]

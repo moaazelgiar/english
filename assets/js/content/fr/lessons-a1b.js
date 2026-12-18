@@ -66,7 +66,7 @@
     exercises: [
       { id: "fa1-5-e1", type: "mcq", tag: "recap", q: "أي كلمة فيها نطق أنفي؟", options: ["table", "bon", "porte", "rouge"], answer: 1, why: "bon فيها on الأنفية." },
       { id: "fa1-5-e2", type: "mcq", tag: "recap", q: "____ école est grande.", options: ["Le", "La", "L'", "Les"], answer: 2, why: "حذف إجباري قبل حرف العلة." },
-      { id: "fa1-5-e3", type: "mcq", tag: "recap", q: "مع مديرك أول مرة تقول:", options: ["Salut, ça va ?", "Bonjour, comment allez-vous ?", "Hé toi", "Ça va ?"], answer: 1, why: "vous + bonjour مع الرسمي." },
+      { id: "fa1-5-e3", type: "mcq", tag: "recap", q: "أول مرة تقابل مديرك، بتقول إيه؟", options: ["Salut, ça va ?", "Bonjour, comment allez-vous ?", "Hé toi", "Ça va ?"], answer: 1, why: "vous + bonjour مع الرسمي." },
       { id: "fa1-5-e4", type: "mcq", tag: "recap", q: "Elle ____ vingt ans.", options: ["est", "a", "sont", "as"], answer: 1, why: "السن بـ avoir: elle a vingt ans." },
       { id: "fa1-5-e5", type: "mcq", tag: "recap", q: "«أنا مش تعبان» إزاي؟", options: ["Je suis pas fatigué", "Je ne suis pas fatigué", "Je ne pas suis fatigué", "Je suis ne pas fatigué"], answer: 1, why: "ne + فعل + pas." },
       { id: "fa1-5-e6", type: "mcq", tag: "recap", q: "جمع «la table» إيه؟", options: ["les tables", "las tables", "des table", "la tables"], answer: 0, why: "الجمع بياخد les + s." },

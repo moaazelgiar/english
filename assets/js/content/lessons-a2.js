@@ -72,7 +72,7 @@
       { id: "a2-2-e3", type: "mcq", tag: "present-cont-vs-simple", q: "My father ____ to work every day.", options: ["is going", "goes", "going", "go"], answer: 1, why: "every day = عادة، فبسيط." },
       { id: "a2-2-e4", type: "mcq", tag: "present-cont", q: "She ____ dinner now.", options: ["cooks", "is cooking", "cook", "cooking"], answer: 1, why: "now = مستمر." },
       { id: "a2-2-e5", type: "mcq", tag: "present-cont-vs-simple", q: "أي جملة غلط؟", options: ["I am knowing the answer.", "I know the answer.", "She is reading a book.", "We are working today."], answer: 0, why: "know فعل حالة، مينفعش معاه ing." },
-      { id: "a2-2-e6", type: "mcq", tag: "present-cont", q: "النفي الصح لـ «He is working»:", options: ["He not working.", "He isn't working.", "He doesn't working.", "He don't work."], answer: 1, why: "not بعد is → isn't." },
+      { id: "a2-2-e6", type: "mcq", tag: "present-cont", q: "إيه النفي الصح لـ «He is working»؟", options: ["He not working.", "He isn't working.", "He doesn't working.", "He don't work."], answer: 1, why: "not بعد is → isn't." },
       { id: "a2-2-w1", type: "write", tag: "present-cont", q: "كمّل: run + ing = ____", accept: ["running"], hint: "الحرف بيتضاعف", why: "run → running." },
       { id: "a2-2-w2", type: "write", tag: "present-cont", q: "كمّل: I ____ (study) now.", accept: ["am studying", "i am studying"], hint: "be + ing", why: "I am studying now." },
       { id: "a2-2-w3", type: "write", tag: "present-cont", q: "كمّل: make + ing = ____", accept: ["making"], hint: "الـ e بتتشال", why: "make → making." }

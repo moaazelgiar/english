@@ -38,7 +38,7 @@
       { id: "b1-1-w3", type: "write", tag: "present-perfect", q: "اكتب التصريف التالت: write", accept: ["written"], hint: "شاذ", why: "write → wrote → written." }
     ],
     harder: [
-      { id: "b1-1-h1", type: "mcq", tag: "present-perfect", q: "الفرق بين «I have eaten» و«I ate»:", options: ["مفيش فرق", "التانية بوقت محدد في الماضي", "الأولى للمستقبل", "التانية غلط"], answer: 1, why: "ate مرتبطة بوقت ماضي محدد أو موقف خلص." },
+      { id: "b1-1-h1", type: "mcq", tag: "present-perfect", q: "إيه الفرق بين «I have eaten» و«I ate»؟", options: ["مفيش فرق", "التانية بوقت محدد في الماضي", "الأولى للمستقبل", "التانية غلط"], answer: 1, why: "ate مرتبطة بوقت ماضي محدد أو موقف خلص." },
       { id: "b1-1-h2", type: "mcq", tag: "present-perfect", q: "She hasn't called me ____.", options: ["yet", "already", "just", "ever"], answer: 0, why: "yet في النفي." },
       { id: "b1-1-h3", type: "write", tag: "present-perfect", q: "ترجم: «أنا عشت في القاهرة لخمس سنين» (لسه ساكن)", accept: ["i have lived in cairo for five years", "i've lived in cairo for five years", "ive lived in cairo for five years"], hint: "have + lived", why: "I have lived in Cairo for five years." }
     ]
@@ -70,7 +70,7 @@
       { id: "b1-2-e2", type: "mcq", tag: "future", q: "We ____ visit our uncle next Friday. (خطة متفق عليها)", options: ["are going to", "will", "are", "going"], answer: 0, why: "خطة متفق عليها = going to." },
       { id: "b1-2-e3", type: "mcq", tag: "future", q: "Look at the sky! It ____ rain.", options: ["will", "is going to", "is", "would"], answer: 1, why: "توقع بدليل شايفه = going to." },
       { id: "b1-2-e4", type: "mcq", tag: "future", q: "I ____ meet him at 7. We agreed yesterday.", options: ["will", "am meeting", "meet", "am going"], answer: 1, why: "ميعاد متحدد = مضارع مستمر." },
-      { id: "b1-2-e5", type: "mcq", tag: "future-neg", q: "اختصار will not:", options: ["willn't", "won't", "wont'", "will not't"], answer: 1, why: "won't." },
+      { id: "b1-2-e5", type: "mcq", tag: "future-neg", q: "اختصار will not إيه؟", options: ["willn't", "won't", "wont'", "will not't"], answer: 1, why: "won't." },
       { id: "b1-2-e6", type: "mcq", tag: "future", q: "أي جملة اتكتبت صح؟", options: ["I will going to travel.", "I am going to travel.", "I going to travel.", "I will to travel."], answer: 1, why: "be + going to + مصدر." },
       { id: "b1-2-w1", type: "write", tag: "future-neg", q: "كمّل: I ____ tell anyone. (will + not)", accept: ["won't", "will not", "wont"], hint: "اختصار", why: "I won't tell anyone." },
       { id: "b1-2-w2", type: "write", tag: "future", q: "كمّل: She ____ (going to / study) medicine.", accept: ["is going to study"], hint: "is + going to", why: "She is going to study medicine." },
@@ -110,7 +110,7 @@
       { id: "b1-3-e3", type: "mcq", tag: "comparatives", q: "She is the ____ student in the school.", options: ["better", "best", "good", "more good"], answer: 1, why: "good → best في التفضيل." },
       { id: "b1-3-e4", type: "mcq", tag: "comparatives", q: "فين الغلط في الجمل دي؟", options: ["This is more bigger.", "This is bigger.", "This is the biggest.", "This is as big as that."], answer: 0, why: "مينفعش more + er." },
       { id: "b1-3-e5", type: "mcq", tag: "comparatives", q: "My bag is ____ yours.", options: ["as heavy as", "as heavy than", "so heavy as", "heavy as"], answer: 0, why: "as + صفة + as للمساواة." },
-      { id: "b1-3-e6", type: "mcq", tag: "comparatives", q: "جمع happy في المقارنة:", options: ["happyer", "happier", "more happy", "happiest"], answer: 1, why: "y → ier." },
+      { id: "b1-3-e6", type: "mcq", tag: "comparatives", q: "مقارنة happy إزاي؟", options: ["happyer", "happier", "more happy", "happiest"], answer: 1, why: "y → ier." },
       { id: "b1-3-w1", type: "write", tag: "comparatives", q: "اكتب مقارنة: bad → ____", accept: ["worse"], hint: "شاذ", why: "bad → worse → the worst." },
       { id: "b1-3-w2", type: "write", tag: "comparatives", q: "كمّل: It's the ____ (interesting) film I've seen.", accept: ["most interesting"], hint: "صفة طويلة", why: "the most interesting." },
       { id: "b1-3-w3", type: "write", tag: "comparatives", q: "ترجم: «ده أرخص من ده» (cheap)", accept: ["this is cheaper than that", "this is cheaper than this", "it is cheaper than that"], hint: "cheap → cheaper", why: "This is cheaper than that." }
@@ -156,7 +156,7 @@
     ],
     harder: [
       { id: "b1-4-h1", type: "mcq", tag: "modals-neg", q: "«مش لازم تجيب كتاب» تبقى:", options: ["You mustn't bring a book.", "You don't have to bring a book.", "You can't bring a book.", "You shouldn't bring a book."], answer: 1, why: "مش لازم = don't have to." },
-      { id: "b1-4-h2", type: "mcq", tag: "modals", q: "الجملة اللي بتعبر عن أعلى درجة تأكد:", options: ["It might rain.", "It may rain.", "It must be raining — the ground is wet.", "It could rain."], answer: 2, why: "must هنا استنتاج قوي من دليل." },
+      { id: "b1-4-h2", type: "mcq", tag: "modals", q: "أنهي جملة بتعبر عن أعلى درجة تأكد؟", options: ["It might rain.", "It may rain.", "It must be raining — the ground is wet.", "It could rain."], answer: 2, why: "must هنا استنتاج قوي من دليل." },
       { id: "b1-4-h3", type: "write", tag: "modals", q: "كمّل: She ____ (have to) work on Saturday.", accept: ["has to"], hint: "she", why: "She has to work on Saturday." }
     ]
   });

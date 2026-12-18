@@ -72,14 +72,14 @@
       { id: "a1-2-e2", type: "mcq", tag: "be-verb", q: "We ____ from Egypt.", options: ["is", "am", "are", "be"], answer: 2, why: "we بتاخد are." },
       { id: "a1-2-e3", type: "mcq", tag: "be-verb", q: "I ____ tired today.", options: ["is", "are", "am", "be"], answer: 2, why: "I بتاخد am." },
       { id: "a1-2-e4", type: "mcq", tag: "be-neg", q: "أي جملة نفيها صح؟", options: ["He not is here.", "He isn't here.", "He don't here.", "He no is here."], answer: 1, why: "not بعد be، والاختصار isn't." },
-      { id: "a1-2-e5", type: "mcq", tag: "be-q", q: "تحويل «You are ready» لسؤال:", options: ["You are ready?", "Are you ready?", "Do you ready?", "Is you ready?"], answer: 1, why: "بنقلب be قبل الفاعل." },
+      { id: "a1-2-e5", type: "mcq", tag: "be-q", q: "حوّل «You are ready» لسؤال:", options: ["You are ready?", "Are you ready?", "Do you ready?", "Is you ready?"], answer: 1, why: "بنقلب be قبل الفاعل." },
       { id: "a1-2-e6", type: "mcq", tag: "pronouns", q: "«الكتاب جديد» — أي ضمير نستخدم للكتاب؟", options: ["he", "she", "it", "they"], answer: 2, why: "غير العاقل بياخد it." },
       { id: "a1-2-w1", type: "write", tag: "be-verb", q: "كمّل: They ____ my friends. (اكتب الفعل بس)", accept: ["are"], hint: "they", why: "they are." },
       { id: "a1-2-w2", type: "write", tag: "be-neg", q: "اكتب الاختصار: is not = ____", accept: ["isn't", "isnt"], hint: "حرف apostrophe بين is و n't", why: "is not = isn't." },
       { id: "a1-2-w3", type: "write", tag: "be-verb", q: "ترجم: «أنا من مصر.» (اكتب الجملة بالإنجليزي)", accept: ["i am from egypt", "i'm from egypt", "im from egypt"], hint: "I + be + from", why: "I am from Egypt. / I'm from Egypt." }
     ],
     harder: [
-      { id: "a1-2-h1", type: "mcq", tag: "be-q", q: "إجابة قصيرة صح على «Is she your sister?» لو الجواب لا:", options: ["No, she isn't.", "No, she not.", "No, she doesn't.", "No, she aren't."], answer: 0, why: "الإجابة القصيرة بتعيد نفس فعل السؤال: isn't." },
+      { id: "a1-2-h1", type: "mcq", tag: "be-q", q: "الرد المختصر الصح على «Is she your sister?» لو الجواب لا:", options: ["No, she isn't.", "No, she not.", "No, she doesn't.", "No, she aren't."], answer: 0, why: "الإجابة القصيرة بتعيد نفس فعل السؤال: isn't." },
       { id: "a1-2-h2", type: "mcq", tag: "pronouns", q: "«معاذ وأنا في الفصل» تبقى:", options: ["Them are in class.", "We are in class.", "They is in class.", "Us are in class."], answer: 1, why: "أنا + حد = we." },
       { id: "a1-2-h3", type: "write", tag: "be-neg", q: "اكتب جملة نفي: They are students.", accept: ["they aren't students", "they are not students", "they arent students"], hint: "not بعد are", why: "They aren't students." }
     ]
@@ -147,10 +147,10 @@
       { tag: "time", title: "الساعة بسهولة", text: "الدقايق الأولى (1-30) بتقول past الساعة اللي قبلها. الدقايق (31-59) بتقول to الساعة اللي بعدها. وربع = quarter، ونص = half." }
     ],
     exercises: [
-      { id: "a1-4-e1", type: "mcq", tag: "numbers", q: "الكلمة «forty» معناها:", options: ["14", "4", "40", "44"], answer: 2, why: "forty = 40، و fourteen = 14." },
-      { id: "a1-4-e2", type: "mcq", tag: "numbers", q: "15 بالإنجليزي:", options: ["fifty", "fifteen", "fiveteen", "fifth"], answer: 1, why: "fifteen = 15، و fifty = 50." },
-      { id: "a1-4-e3", type: "mcq", tag: "time", q: "الساعة 6:30 بتتقال:", options: ["half past six", "quarter past six", "half to six", "six half"], answer: 0, why: "half past six = ستة ونص." },
-      { id: "a1-4-e4", type: "mcq", tag: "time", q: "الساعة 8:45 بتتقال:", options: ["quarter past eight", "quarter to nine", "half past eight", "quarter to eight"], answer: 1, why: "ربع إلا تسعة = quarter to nine." },
+      { id: "a1-4-e1", type: "mcq", tag: "numbers", q: "«forty» معناها إيه؟", options: ["14", "4", "40", "44"], answer: 2, why: "forty = 40، و fourteen = 14." },
+      { id: "a1-4-e2", type: "mcq", tag: "numbers", q: "إزاي بنكتب 15 بالإنجليزي؟", options: ["fifty", "fifteen", "fiveteen", "fifth"], answer: 1, why: "fifteen = 15، و fifty = 50." },
+      { id: "a1-4-e3", type: "mcq", tag: "time", q: "الساعة 6:30 بتتقال إزاي؟", options: ["half past six", "quarter past six", "half to six", "six half"], answer: 0, why: "half past six = ستة ونص." },
+      { id: "a1-4-e4", type: "mcq", tag: "time", q: "الساعة 8:45 بتتقال إزاي؟", options: ["quarter past eight", "quarter to nine", "half past eight", "quarter to eight"], answer: 1, why: "ربع إلا تسعة = quarter to nine." },
       { id: "a1-4-e5", type: "mcq", tag: "dates", q: "أي حرف جر صح: ____ Monday", options: ["in", "on", "at", "of"], answer: 1, why: "الأيام بتاخد on." },
       { id: "a1-4-e6", type: "mcq", tag: "dates", q: "أي حرف جر صح: ____ 7 o'clock", options: ["in", "on", "at", "by"], answer: 2, why: "الساعات بتاخد at." },
       { id: "a1-4-w1", type: "write", tag: "numbers", q: "اكتب الرقم 30 بالحروف", accept: ["thirty"], hint: "بـ ty", why: "thirty = 30." },

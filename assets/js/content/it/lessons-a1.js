@@ -187,7 +187,7 @@
     exercises: [
       { id: "ia1-5-e1", type: "mcq", tag: "recap", q: "أي كلمة فيها لام مضاعفة؟", options: ["pala", "palla", "casa", "gatto"], answer: 1, why: "palla فيها ll." },
       { id: "ia1-5-e2", type: "mcq", tag: "recap", q: "____ casa è grande.", options: ["Il", "La", "Lo", "Gli"], answer: 1, why: "casa مؤنث → la." },
-      { id: "ia1-5-e3", type: "mcq", tag: "recap", q: "مع المدير أول مرة تقول:", options: ["Ciao, come stai?", "Buongiorno, come sta?", "Ehi tu", "Tutto bene?"], answer: 1, why: "Lei + Buongiorno." },
+      { id: "ia1-5-e3", type: "mcq", tag: "recap", q: "أول مرة تقابل المدير، بتقول إيه؟", options: ["Ciao, come stai?", "Buongiorno, come sta?", "Ehi tu", "Tutto bene?"], answer: 1, why: "Lei + Buongiorno." },
       { id: "ia1-5-e4", type: "mcq", tag: "recap", q: "____ venticinque anni.", options: ["Sono", "Ho", "È", "Ha"], answer: 1, why: "السن بـ avere." },
       { id: "ia1-5-e5", type: "mcq", tag: "recap", q: "«أنا مش إيطالي» إزاي؟", options: ["Non sono italiano", "Sono non italiano", "Non italiano sono", "Sono italiano non"], answer: 0, why: "non قبل الفعل." },
       { id: "ia1-5-e6", type: "mcq", tag: "recap", q: "«البيوت» بالإيطالي إيه؟", options: ["le case", "i case", "le casi", "gli case"], answer: 0, why: "casa → case، والأداة le." },

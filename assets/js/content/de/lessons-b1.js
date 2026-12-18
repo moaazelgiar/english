@@ -80,7 +80,7 @@
     ],
     harder: [
       { id: "db1-3-h1", type: "mcq", tag: "modal", q: "أنهي جملة فيها غلطة؟", options: ["Ich kann gut kochen", "Er muss heute arbeiten", "Ich will nach Hause gehen", "Ich kann heute nicht kommen gearbeitet"], answer: 3, why: "الفعل الأصلي بيفضل مصدر: kommen." },
-      { id: "db1-3-h2", type: "mcq", tag: "modal", q: "«ممنوع تيجي» معناها:", options: ["Du musst nicht kommen", "Du darfst nicht kommen", "Du willst nicht kommen", "Du kannst nicht kommen"], answer: 1, why: "dürfen + nicht = ممنوع." },
+      { id: "db1-3-h2", type: "mcq", tag: "modal", q: "«ممنوع تيجي» معناها إيه؟", options: ["Du musst nicht kommen", "Du darfst nicht kommen", "Du willst nicht kommen", "Du kannst nicht kommen"], answer: 1, why: "dürfen + nicht = ممنوع." },
       { id: "db1-3-h3", type: "write", tag: "modal", q: "اكمّل: Wir ____ gestern länger bleiben. (كان لازم)", accept: ["mussten"], hint: "müssen في الماضي مع wir", why: "wir mussten." }
     ]
   });

@@ -72,10 +72,10 @@
     exercises: [
       { id: "ta1-2-e1", type: "mcq", tag: "selam", q: "تقول «صباح الخير» إزاي؟", options: ["İyi geceler", "Günaydın", "Hoşça kal", "Merhaba"], answer: 1, why: "Günaydın = صباح الخير (حرفيًا: يوم منوّر)." },
       { id: "ta1-2-e2", type: "mcq", tag: "selam", q: "«Güle güle» بتقولها لمين؟", options: ["لللي ماشي", "لللي جاي", "للمدير", "الصبح بس"], answer: 0, why: "Güle güle للشخص اللي بيمشي، وHoşça kal للقاعد." },
-      { id: "ta1-2-e3", type: "mcq", tag: "sen", q: "تكلّم مديرك أول مرة بـ:", options: ["sen", "siz", "o", "onlar"], answer: 1, why: "siz = حضرتك، للأكبر والمدير." },
+      { id: "ta1-2-e3", type: "mcq", tag: "sen", q: "بتكلّم مديرك أول مرة بإيه؟", options: ["sen", "siz", "o", "onlar"], answer: 1, why: "siz = حضرتك، للأكبر والمدير." },
       { id: "ta1-2-e4", type: "mcq", tag: "lar", q: "جمع «ev» (بيت) إيه؟", options: ["evlar", "evler", "evlär", "evi"], answer: 1, why: "ev آخره e → -ler: evler." },
       { id: "ta1-2-e5", type: "mcq", tag: "lar", q: "جمع «kitap» (كتاب) إيه؟", options: ["kitapeler", "kitaplar", "kitablar", "kitapı"], answer: 1, why: "kitap آخره a → -lar: kitaplar." },
-      { id: "ta1-2-e6", type: "mcq", tag: "tanışma", q: "«اسمك إيه؟» بالرسمي:", options: ["Adın ne?", "Adınız ne?", "Benim adım ne?", "Senin adı ne?"], answer: 1, why: "الرسمي بياخد -ınız: Adınız ne?" },
+      { id: "ta1-2-e6", type: "mcq", tag: "tanışma", q: "«اسمك إيه؟» بالرسمي إزاي؟", options: ["Adın ne?", "Adınız ne?", "Benim adım ne?", "Senin adı ne?"], answer: 1, why: "الرسمي بياخد -ınız: Adınız ne?" },
       { id: "ta1-2-w1", type: "write", tag: "selam", q: "اكتب كلمة «أهلاً» بالتركي (merhaba)", accept: ["merhaba"], hint: "سبع حروف", why: "merhaba = أهلاً." },
       { id: "ta1-2-w2", type: "write", tag: "tanışma", q: "اكتب «تشرّفت» (memnun oldum)", accept: ["memnun oldum"], hint: "كلمتين", why: "memnun oldum = تشرّفت." },
       { id: "ta1-2-w3", type: "write", tag: "lar", q: "اكتب جمع «gül» (وردة)", accept: ["güller", "guller"], hint: "gül + ler", why: "gül → güller (ü بياخد -ler)." }
@@ -188,7 +188,7 @@
       { id: "ta1-5-e2", type: "mcq", tag: "recap", q: "جمع «köpek» إيه؟", options: ["köpeklar", "köpekler", "köpekeler", "köpekı"], answer: 1, why: "آخر حرف e → ler." },
       { id: "ta1-5-e3", type: "mcq", tag: "recap", q: "«في إسطنبول» إزاي؟", options: ["İstanbul'da", "İstanbul'de", "İstanbul'te", "İstanbul'a"], answer: 0, why: "آخر حرف u → da." },
       { id: "ta1-5-e4", type: "mcq", tag: "recap", q: "«مفيش وقت» إزاي؟", options: ["Zaman var", "Zaman yok", "Zaman değil var", "Yok zaman"], answer: 1, why: "yok = مفيش." },
-      { id: "ta1-5-e5", type: "mcq", tag: "recap", q: "مع المدير بتقول:", options: ["Sen nasılsın?", "Siz nasılsınız?", "O nasıl?", "Onlar nasıllar?"], answer: 1, why: "siz + -ınız." },
+      { id: "ta1-5-e5", type: "mcq", tag: "recap", q: "بتقول إيه للمدير؟", options: ["Sen nasılsın?", "Siz nasılsınız?", "O nasıl?", "Onlar nasıllar?"], answer: 1, why: "siz + -ınız." },
       { id: "ta1-5-e6", type: "mcq", tag: "recap", q: "أي حرف مش موجود في العربي؟", options: ["b", "ş", "k", "m"], answer: 1, why: "ş = ش (موجود في الشامي، مش في الفصحى)." },
       { id: "ta1-5-w1", type: "write", tag: "recap", q: "اكتب «شكرًا» بالتركي (teşekkürler)", accept: ["teşekkürler", "tesekkurler"], hint: "فيها ş و ü", why: "teşekkürler." },
       { id: "ta1-5-w2", type: "write", tag: "recap", q: "اكتب «في المدرسة» (okul)", accept: ["okulda"], hint: "آخر حرف u", why: "okulda." },
