@@ -9,6 +9,7 @@
 
   /* =============================== الدرس =============================== */
   App.routes.lesson = function (view, id) {
+    if (App.langGate(view, "الدرس ده بالإنجليزي، ولغتك المختارة لسه بتتجهّز.")) return;
     var P = App.profile();
     var idx = -1;
     App.LESSONS.forEach(function (l, i) { if (l.id === id) idx = i; });
@@ -23,6 +24,7 @@
 
   /* =============================== اختبار المستوى =============================== */
   App.routes.placement = function (view) {
+    if (App.langGate(view, "اختبار المستوى بيتكتب لكل لغة على حدة.")) return;
     var P = App.profile();
     var Q = App.PLACEMENT.questions;
     var bands = App.PLACEMENT.bands;
@@ -190,6 +192,7 @@
 
   /* =============================== مراجعة الأخطاء =============================== */
   App.routes.review = function (view) {
+    if (App.langGate(view, "مراجعة الأخطاء بتحتاج دروس اللغة المختارة.")) return;
     var P = App.profile();
     var items = [];
     P.mistakes.forEach(function (id) {
@@ -262,6 +265,7 @@
 
   /* =============================== الاختبار الشهري =============================== */
   App.routes.monthly = function (view) {
+    if (App.langGate(view, "الاختبار الشهري بيتبني من دروس اللغة المختارة.")) return;
     var P = App.profile();
     var mk = App.data.month();
     var done = Object.keys(P.completed);

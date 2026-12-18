@@ -48,7 +48,7 @@
       month: { key: monthKey(), points: 0, lessons: 0, goal: 0, goalDone: false, bonus: false },
       monthlyTests: {},       // monthKey -> {score, date}
       shop: { owned: [], title: "" },
-      settings: { voice: "v1", lang: "en-US", rate: 1, theme: "light", autoPlay: true },
+      settings: { voice: "v1", lang: "en-US", course: "en-US", rate: 1, theme: "light", autoPlay: true },
       stats: { answered: 0, correct: 0, minutes: 0, sessions: 0 }
     };
   }

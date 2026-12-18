@@ -36,6 +36,15 @@
         '<p class="lead">تطبيق واحد بياخدك من أول حرف لآخر جملة: شرح عربي واضح، تدريبات بتصحّح نفسها، ' +
         "ومراجعة للأخطاء اللي بتعملها لحد ما تثبت. مش محتاج معلم ولا حصص.</p>" +
         '<div class="form">' +
+          '<label class="lbl">هتتعلم أنهي لغة؟</label>' +
+          '<div class="lang-chips" id="chips">' +
+            App.lang.list.map(function (l) {
+              var on = App.lang.course().code === l.code;
+              return '<button class="lchip ' + (on ? "on" : "") + '" data-pick="' + l.code + '">' +
+                '<span class="lang-chip">' + esc(l.chip) + "</span>" + esc(l.name) + "</button>";
+            }).join("") +
+          "</div>" +
+          '<div class="hintline" id="chipNote" style="margin:6px 0 18px">الإنجليزية جاهزة بالكامل. باقي اللغات بتتفتح واحدة واحدة.</div>' +
           '<label class="lbl" for="nm">اسمك إيه؟ (هيظهر في الترحيب وفي شهاداتك)</label>' +
           '<input class="name-input" id="nm" placeholder="اكتب اسمك الأول" autocomplete="off" value="' + esc(P.name || "") + '">' +
           '<div class="hintline">الاسم بيتحفظ على جهازك بس، ومش بيتبعت لأي مكان.</div>' +
@@ -45,6 +54,27 @@
 
     var input = view.querySelector("#nm");
     var btn = view.querySelector("#start");
+    var picked = App.lang.course().code;
+
+    Array.prototype.forEach.call(view.querySelectorAll("[data-pick]"), function (c) {
+      c.onclick = function () {
+        var l = App.lang.get(c.dataset.pick);
+        if (App.lang.stateOf(l) !== "ready") {
+          ui.modal({
+            title: l.name + " — قيد الإضافة",
+            body: "اللغة دي مسجّلة في التطبيق لكن محتواها لسه بيتكتب. اللغات بتتفتح واحدة واحدة، " +
+              "وكل لغة بتاخد نفس محتوى الإنجليزية: دروس مشروحة، تمارين، اختبار مستوى، ١٠٠٠ كلمة و٣٠٠ جملة." +
+              "<br><br>تقدر تختارها من الإعدادات في أي وقت، والتطبيق هيفضل شغال بالإنجليزية لحد ما تخلص.",
+            actions: [{ label: "تمام", primary: true }]
+          });
+          return;
+        }
+        picked = l.code;
+        Array.prototype.forEach.call(view.querySelectorAll("[data-pick]"), function (x) { x.classList.remove("on"); });
+        c.classList.add("on");
+        view.querySelector("#chipNote").textContent = l.name + " — جاهزة بالكامل.";
+      };
+    });
     function sync() { btn.disabled = !input.value.trim(); }
     input.oninput = sync;
     sync();
@@ -54,12 +84,14 @@
       App.data.save();
       App.drawChrome();
       location.hash = "#/placement";
+      if (picked !== App.lang.course().code) App.lang.set(picked);
     };
     setTimeout(function () { input.focus(); }, 120);
   };
 
   /* =============================== الرئيسية =============================== */
   App.routes.home = function (view) {
+    if (App.langGate(view, "لغتك المختارة لسه بتتجهّز، والإنجليزية جاهزة دلوقتي.")) return;
     var P = App.profile();
     var next = App.nextLesson();
     var goalPct = App.monthGoalProgress();
@@ -102,7 +134,8 @@
           '<span class="eyebrow">' + dateLine() + "</span>" +
           "<h1>أهلاً يا " + esc(P.name) + "</h1>" +
           '<div class="sub">' + (App.titleOf() ? App.titleOf() + " · " : "") +
-          "مستواك " + level + (band ? " — " + band.name : "") + "</div>" +
+          "مستواك " + level + (band ? " — " + band.name : "") +
+          " · " + esc(App.lang.course().name) + "</div>" +
         "</div>" +
         '<div class="pill green">' + icon("flame") + " " + (P.streak.count || 0) + " يوم متواصل</div>" +
       "</div>" +
@@ -173,6 +206,7 @@
 
   /* =============================== الدروس =============================== */
   App.routes.lessons = function (view) {
+    if (App.langGate(view, "دروس اللغة دي لسه بتتكتب.")) return;
     var P = App.profile();
     var byLevel = {};
     App.LESSONS.forEach(function (l, i) {
@@ -201,9 +235,13 @@
             '<span class="lnum">' + (locked ? icon("lock") : done ? icon("check") : l._i + 1) + "</span>" +
             '<span class="lbody"><h3>' + esc(l.title) + "</h3><p>" + esc(l.sub || "") + "</p></span>" +
             '<span class="lend">' +
-              (l.basics ? '<span class="badge basics">أساسي</span>' : "") +
-              (l.kind === "review" ? '<span class="badge rev">مراجعة</span>' : "") +
-              (done ? '<span class="score-tag">' + done.best + "%</span>" : locked ? "" : '<span class="dur" title="' + l.minutes + ' دقيقة">' + icon("clock") + l.minutes + "</span>") +
+              (done
+                ? '<span class="badge done">' + icon("check") + " مكتمل</span>" +
+                  '<span class="score-tag">' + done.best + "%</span>"
+                : locked
+                  ? '<span class="badge lock">' + icon("lock") + " مقفول</span>"
+                  : (l.basics ? '<span class="badge basics">أساسي</span>' : l.kind === "review" ? '<span class="badge rev">مراجعة</span>' : "") +
+                    '<span class="dur" title="' + l.minutes + ' دقيقة">' + icon("clock") + l.minutes + "</span>") +
             "</span>" +
           "</button>";
       });
@@ -223,6 +261,7 @@
 
   /* =============================== الجمل =============================== */
   App.routes.sentences = function (view) {
+    if (App.langGate(view, "الجمل هنا إنجليزي، وكل لغة بتاخد مجموعتها.")) return;
     var data = App.SENTENCES;
     var total = data.reduce(function (a, t) { return a + t.s.length; }, 0);
     view.innerHTML =
@@ -272,6 +311,7 @@
 
   /* =============================== الكلمات =============================== */
   App.routes.words = function (view) {
+    if (App.langGate(view, "الكلمات هنا إنجليزي، وكل لغة بتاخد قايمتها.")) return;
     var data = App.WORDS;
     var total = data.reduce(function (a, t) { return a + t.w.length; }, 0);
     view.innerHTML =
@@ -407,6 +447,22 @@
       '<div class="page-head"><span class="eyebrow">إعداداتك</span><h1>الإعدادات</h1>' +
       "<p>الصوت، واللغة، والاسم، وبياناتك.</p></div>" +
 
+      '<div class="card"><div class="row spread"><h2 style="font-size:16px">لغة التعلّم</h2>' +
+      '<button class="btn sm ghost" id="testLang">' + icon("play") + " اسمع عيّنة</button></div>" +
+      '<p class="small muted" style="margin:4px 0 14px">الإنجليزية جاهزة بالكامل بنسختيها. باقي اللغات بتتفتح واحدة واحدة، وكل واحدة بتخلص قبل اللي بعدها.</p>' +
+      App.lang.list.map(function (l) {
+        var on = App.lang.course().code === l.code;
+        return '<div class="lang-row ' + (on ? "on" : "") + '" data-lang="' + l.code + '">' +
+          '<span class="lang-chip">' + esc(l.chip) + "</span>" +
+          '<span class="nm"><b>' + esc(l.name) + "</b><span>" + esc(l.native) + "</span></span>" +
+          (App.lang.stateOf(l) === "ready"
+            ? '<span class="badge basics">متاحة</span>'
+            : '<span class="badge soon">قيد الإضافة</span>') +
+          '<span class="tick"></span>' +
+        "</div>";
+      }).join("") +
+      '<p class="tiny muted" style="margin-top:12px">الصوت بيقرأ باللغة اللي تختارها هنا.</p></div>' +
+
       '<div class="card"><div class="row spread"><h2 style="font-size:16px">صوت قراءة الكلمات</h2>' +
       '<button class="linkbtn" id="sampleAll">اسمع عيّنة</button></div>' +
       '<p class="small muted" style="margin:4px 0 14px">عشرة أصوات مختلفة. اختار اللي بيوصل لودانك أوضح، وجرّبه قبل ما تختار.</p>' +
@@ -420,14 +476,7 @@
         }).join("") +
       "</div></div>" +
 
-      '<div class="card" style="margin-top:14px"><h2 style="font-size:16px">لغة النطق</h2>' +
-      '<p class="small muted" style="margin:4px 0 12px">الكلمات والجمل هنا إنجليزي، لكن الصوت بيقرأ بأي لغة تختارها — مفيد لو بتتعلم لغة تانية بعدين.</p>' +
-      '<select class="field" id="lang">' +
-        langs.map(function (l) {
-          return '<option value="' + l.code + '"' + (P.settings.lang === l.code ? " selected" : "") + ">" + esc(l.label) + "</option>";
-        }).join("") +
-      "</select>" +
-      '<div class="row" style="margin-top:12px"><button class="btn sm ghost" id="testLang">' + icon("play") + " جرّب العيّنة</button></div></div>" +
+
 
       '<div class="card" style="margin-top:14px"><h2 style="font-size:16px">الشكل</h2>' +
         '<div class="switch"><div><div class="t">الوضع الداكن</div><div class="d">أريح للعين بالليل</div></div>' +
@@ -470,15 +519,32 @@
     view.querySelector("#sampleAll").onclick = function () {
       App.speech.speak("This is how I read English words.");
     };
-    view.querySelector("#lang").onchange = function (e) {
-      App.profile().settings.lang = e.target.value;
-      App.data.save();
-      ui.toast("لغة النطق اتغيرت");
-    };
+    Array.prototype.forEach.call(view.querySelectorAll("[data-lang]"), function (row) {
+      row.onclick = function () {
+        var code = row.dataset.lang;
+        var l = App.lang.get(code);
+        if (l.code === App.lang.course().code) return;
+        if (App.lang.stateOf(l) === "ready") {
+          App.lang.set(code);
+          ui.toast("اتغيرت لـ " + l.name);
+        } else {
+          ui.modal({
+            title: l.name + " — قيد الإضافة",
+            body: "اللغة دي مسجّلة وبنيتها جاهزة، لكن محتواها لسه بيتكتب. " +
+              "اللغات بتتفتح واحدة واحدة، وكل لغة بتاخد نفس محتوى الإنجليزية: دروس مشروحة، تمارين، " +
+              "اختبار مستوى، ١٠٠٠ كلمة و٣٠٠ جملة.<br><br>" +
+              "لو اخترتها دلوقتي، التطبيق هيفضل شغال بالإنجليزية وتقدر ترجع في أي وقت.",
+            actions: [
+              { label: "أفضل الإنجليزية" },
+              { label: "اختارها برضه", primary: true, act: function () { App.lang.set(code); } }
+            ]
+          });
+        }
+      };
+    });
     view.querySelector("#testLang").onclick = function () {
-      var code = App.profile().settings.lang;
-      var l = langs.filter(function (x) { return x.code === code; })[0];
-      App.speech.speak(l ? l.sample : "Hello", { lang: code });
+      var l = App.lang.course();
+      App.speech.speak(l.native || "Hello", { lang: l.speech });
     };
     view.querySelector("#theme").onclick = function () {
       var p = App.profile();

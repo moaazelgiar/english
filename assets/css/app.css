@@ -623,3 +623,51 @@ body.bare .welcome{padding-top:clamp(24px,10vh,90px)}
 .dur{display:inline-flex;align-items:center;gap:4px;font-family:var(--font-en);
   font-size:12.5px;font-weight:500;color:var(--ink-soft);line-height:1}
 .dur svg{width:13px;height:13px;opacity:.85}
+
+/* ---------- badges الحالة على كارت الدرس ---------- */
+.badge.done{background:var(--green-soft);color:var(--green);border:1px solid color-mix(in srgb, var(--green) 25%, transparent)}
+.badge.lock{background:var(--paper-2);color:var(--ink-soft);border:1px solid var(--line)}
+.badge svg{width:11px;height:11px;stroke-width:2.4}
+
+/* ---------- اختيار اللغة ---------- */
+.lang-row{
+  display:flex;align-items:center;gap:12px;padding:11px 13px;
+  border:1px solid var(--line);border-radius:12px;background:var(--card);
+  margin-bottom:7px;cursor:pointer;transition:border-color .15s, background .15s;
+}
+.lang-row:hover{background:var(--paper-2)}
+.lang-row.on{border-color:var(--accent);background:var(--accent-soft)}
+.lang-chip{
+  flex:0 0 auto;min-width:38px;height:26px;padding:0 7px;border-radius:7px;
+  display:grid;place-items:center;font-family:var(--font-en);font-size:11.5px;
+  font-weight:600;letter-spacing:.04em;background:var(--paper-2);color:var(--ink-2);
+  border:1px solid var(--line);
+}
+.lang-row.on .lang-chip{background:var(--accent);color:#fff;border-color:transparent}
+.lang-row .nm{flex:1;min-width:0}
+.lang-row .nm b{display:block;font-size:14.5px;font-weight:700;line-height:1.4}
+.lang-row .nm span{font-size:12px;color:var(--ink-soft)}
+.lang-row .tick{
+  width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line-strong);
+  flex:0 0 auto;display:grid;place-items:center;
+}
+.lang-row.on .tick{border-color:var(--accent);background:var(--accent)}
+.lang-row.on .tick::after{content:"";width:6px;height:6px;border-radius:50%;background:#fff}
+.badge.soon{background:var(--paper-2);color:var(--ink-soft);border:1px solid var(--line)}
+
+/* صفوف الأصوات: أضيق شوية عشان الإعدادات تبقى أقصر */
+.voice-row{padding:9px 12px;margin-bottom:6px}
+.voice-row .nm b{font-size:14.5px;line-height:1.35}
+.voice-row .nm span{font-size:11.5px}
+
+/* اختيار اللغة في شاشة الترحيب */
+.lang-chips{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0 0}
+.lchip{
+  display:inline-flex;align-items:center;gap:6px;padding:6px 10px 6px 6px;
+  border:1px solid var(--line);border-radius:10px;background:var(--card);
+  font-family:var(--font-ar);font-size:13.5px;color:var(--ink-2);cursor:pointer;
+}
+.lchip:hover{background:var(--paper-2)}
+.lchip.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent-ink);font-weight:700}
+.lchip .lang-chip{min-width:30px;height:20px;font-size:10.5px;border-radius:6px;padding:0 5px}
+.lchip.on .lang-chip{background:var(--accent);color:#fff;border-color:transparent}

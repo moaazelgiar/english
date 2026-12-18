@@ -214,8 +214,11 @@
     await App.data.init();
     P = App.data.profile;
     if (!P.month.goal) P.month.goal = 0;
+    App.content.capture();
+    App.content.use(App.lang.course().base);
     App.engine.build();
     App.engine.ui = App.ui;
+    App.lang.applyContent();
     window.addEventListener("hashchange", route);
     if (!location.hash) location.hash = P.name ? "#/home" : "#/welcome";
     route();
@@ -226,6 +229,46 @@
     });
   }
 
+  /* شاشة «قيد الإضافة» لأي لغة لسه محتواها ما جاهزش */
+  function langGate(view, what) {
+    if (App.lang.ready()) return false;
+    var l = App.lang.course();
+    var inv = App.lang.inventory();
+    var ready = App.lang.list.filter(function (x) { return x.status === "ready"; });
+    view.innerHTML =
+      '<div class="page-head"><span class="eyebrow">قيد الإضافة</span>' +
+      "<h1>" + esc(l.name) + " لسه بتتجهّز</h1>" +
+      "<p>اللغات بتتفتح واحدة واحدة، وكل لغة بتخلص بالكامل قبل اللي بعدها.</p></div>" +
+      '<div class="card pad-lg">' +
+        '<div class="row" style="gap:12px;margin-bottom:14px">' +
+          '<span class="lang-chip">' + esc(l.chip) + "</span>" +
+          '<div><b style="font-size:17px">' + esc(l.name) + '</b><div class="tiny muted">' + esc(l.native) + "</div></div>" +
+        "</div>" +
+        "<p class='small' style='color:var(--ink-2)'>" + (what ? esc(what) + " " : "") +
+          "لما اللغة دي تفتح، هتلاقي فيها نفس اللي في الإنجليزية بالظبط:</p>" +
+        '<div class="grid two" style="margin:14px 0">' +
+          '<div class="kv"><span>دروس مشروحة</span><b>' + inv.lessons + "</b></div>" +
+          '<div class="kv"><span>مراجعات</span><b>' + inv.reviews + "</b></div>" +
+          '<div class="kv"><span>تمارين</span><b>' + inv.exercises + "</b></div>" +
+          '<div class="kv"><span>اختبار مستوى (سؤال)</span><b>' + inv.placement + "</b></div>" +
+          '<div class="kv"><span>كلمات</span><b>' + inv.words + "</b></div>" +
+          '<div class="kv"><span>جمل</span><b>' + inv.sentences + "</b></div>" +
+        "</div>" +
+        '<button class="btn block" id="backEn">كمّل بالإنجليزية دلوقتي</button>' +
+        '<button class="btn ghost block" id="toSettings" style="margin-top:8px">غيّر اللغة من الإعدادات</button>' +
+      "</div>";
+    view.querySelector("#backEn").onclick = function () {
+      var p = App.data.profile;
+      p.settings.course = "en-US";
+      p.settings.lang = "en-US";
+      App.data.save();
+      setTimeout(function () { location.reload(); }, 200);
+    };
+    view.querySelector("#toSettings").onclick = function () { location.hash = "#/settings"; };
+    return true;
+  }
+
+  App.langGate = langGate;
   App.ui = { icon: icon, esc: esc, toast: toast, modal: modal, closeModal: closeModal, plural: plural };
   App.profile = profile;
   App.notify = notify;
