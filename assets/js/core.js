@@ -44,7 +44,7 @@
   /* نص مختلط: بيلف أي مقطع إنجليزي في bdi عشان علامات الترقيم ما تتقلبش */
   function mix(text) {
     if (text == null) return "";
-    var parts = String(text).split(/([A-Za-z][A-Za-z0-9 ,.!?'"()\/_:;\-]*[A-Za-z0-9.!?)]|[A-Za-z])/);
+    var parts = String(text).split(/([A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF][A-Za-z0-9\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF ,.!?'"()\/_:;\-]*[A-Za-z0-9\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF.!?)]|[A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF])/);
     var out = "";
     for (var i = 0; i < parts.length; i++) {
       if (i % 2) out += '<bdi dir="ltr">' + esc(parts[i]) + "</bdi>";
@@ -231,6 +231,7 @@
     App.engine.build();
     App.engine.ui = App.ui;
     App.lang.applyContent();
+    document.title = "لغة كل يوم — " + App.lang.course().name;
     window.addEventListener("hashchange", route);
     if (!location.hash) location.hash = P.name ? "#/home" : "#/welcome";
     route();
@@ -245,7 +246,7 @@
   function langGate(view, what) {
     if (App.lang.ready()) return false;
     var l = App.lang.course();
-    var inv = App.lang.inventory();
+    var inv = App.lang.inventory("en");
     var ready = App.lang.list.filter(function (x) { return x.status === "ready"; });
     view.innerHTML =
       '<div class="page-head"><span class="eyebrow">قيد الإضافة</span>' +

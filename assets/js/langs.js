@@ -12,8 +12,8 @@
   var LANGS = [
     { code: "en-GB", base: "en", name: "الإنجليزية البريطانية", chip: "UK", native: "English (UK)", status: "ready", speech: "en-GB", variant: "uk" },
     { code: "en-US", base: "en", name: "الإنجليزية الأمريكية", chip: "US", native: "English (US)", status: "ready", speech: "en-US", variant: "us" },
-    { code: "fr", base: "fr", name: "الفرنسية", chip: "FR", native: "Français", status: "soon", speech: "fr-FR", variant: null },
-    { code: "de", base: "de", name: "الألمانية", chip: "DE", native: "Deutsch", status: "soon", speech: "de-DE", variant: null },
+    { code: "fr", base: "fr", name: "الفرنسية", chip: "FR", native: "Français", status: "ready", speech: "fr-FR", variant: null },
+    { code: "de", base: "de", name: "الألمانية", chip: "DE", native: "Deutsch", status: "ready", speech: "de-DE", variant: null },
     { code: "it", base: "it", name: "الإيطالية", chip: "IT", native: "Italiano", status: "soon", speech: "it-IT", variant: null },
     { code: "es", base: "es", name: "الإسبانية", chip: "ES", native: "Español", status: "soon", speech: "es-ES", variant: null },
     { code: "tr", base: "tr", name: "التركية", chip: "TR", native: "Türkçe", status: "soon", speech: "tr-TR", variant: null },
@@ -173,7 +173,8 @@
     },
 
     /* اللي المفروض يتعمل في اللغة الجديدة، بنفس حجم الإنجليزية */
-    inventory() {
+    inventory(base) {
+      if (base && App.content && App.content.count) return App.content.count(base);
       var lessons = (App.LESSONS || []).filter(function (l) { return l.kind !== "review"; }).length;
       var reviews = (App.LESSONS || []).filter(function (l) { return l.kind === "review"; }).length;
       var ex = 0;
