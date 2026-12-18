@@ -247,7 +247,7 @@
     if (App.lang.ready()) return false;
     var l = App.lang.course();
     var inv = App.lang.inventory("en");
-    var ready = App.lang.list.filter(function (x) { return x.status === "ready"; });
+    var ready = App.lang.list.filter(function (x) { return App.lang.stateOf(x) === "ready"; });
     view.innerHTML =
       '<div class="page-head"><span class="eyebrow">قيد الإضافة</span>' +
       "<h1>" + esc(l.name) + " لسه بتتجهّز</h1>" +

@@ -10,16 +10,16 @@
   var App = (window.App = window.App || {});
 
   var LANGS = [
-    { code: "en-GB", base: "en", name: "الإنجليزية البريطانية", chip: "UK", native: "English (UK)", status: "ready", speech: "en-GB", variant: "uk" },
-    { code: "en-US", base: "en", name: "الإنجليزية الأمريكية", chip: "US", native: "English (US)", status: "ready", speech: "en-US", variant: "us" },
-    { code: "fr", base: "fr", name: "الفرنسية", chip: "FR", native: "Français", status: "ready", speech: "fr-FR", variant: null },
-    { code: "de", base: "de", name: "الألمانية", chip: "DE", native: "Deutsch", status: "ready", speech: "de-DE", variant: null },
-    { code: "it", base: "it", name: "الإيطالية", chip: "IT", native: "Italiano", status: "soon", speech: "it-IT", variant: null },
-    { code: "es", base: "es", name: "الإسبانية", chip: "ES", native: "Español", status: "soon", speech: "es-ES", variant: null },
-    { code: "tr", base: "tr", name: "التركية", chip: "TR", native: "Türkçe", status: "soon", speech: "tr-TR", variant: null },
-    { code: "zh", base: "zh", name: "الصينية", chip: "ZH", native: "中文", status: "soon", speech: "zh-CN", variant: null },
-    { code: "ru", base: "ru", name: "الروسية", chip: "RU", native: "Русский", status: "soon", speech: "ru-RU", variant: null },
-    { code: "ja", base: "ja", name: "اليابانية", chip: "JA", native: "日本語", status: "soon", speech: "ja-JP", variant: null }
+    { code: "en-GB", base: "en", name: "الإنجليزية البريطانية", chip: "UK", native: "English (UK)", speech: "en-GB", variant: "uk" },
+    { code: "en-US", base: "en", name: "الإنجليزية الأمريكية", chip: "US", native: "English (US)", speech: "en-US", variant: "us" },
+    { code: "fr", base: "fr", name: "الفرنسية", chip: "FR", native: "Français", speech: "fr-FR", variant: null },
+    { code: "de", base: "de", name: "الألمانية", chip: "DE", native: "Deutsch", speech: "de-DE", variant: null },
+    { code: "it", base: "it", name: "الإيطالية", chip: "IT", native: "Italiano", speech: "it-IT", variant: null },
+    { code: "es", base: "es", name: "الإسبانية", chip: "ES", native: "Español", speech: "es-ES", variant: null },
+    { code: "tr", base: "tr", name: "التركية", chip: "TR", native: "Türkçe", speech: "tr-TR", variant: null },
+    { code: "zh", base: "zh", name: "الصينية", chip: "ZH", native: "中文", speech: "zh-CN", variant: null },
+    { code: "ru", base: "ru", name: "الروسية", chip: "RU", native: "Русский", speech: "ru-RU", variant: null },
+    { code: "ja", base: "ja", name: "اليابانية", chip: "JA", native: "日本語", speech: "ja-JP", variant: null }
   ];
 
   /* فروق الإملاء: بتتطبق على كل النصوص الإنجليزية (آمنة، الكلمة واحدة المعنى) */
@@ -90,10 +90,9 @@
       return this.get(code);
     },
 
+    /* الحالة مش علم بيتكتب بالإيد: اللغة جاهزة لو حزمتها اتحمّلت وعدّت بوابة الاكتمال */
     ready() {
-      var b = this.course();
-      if (App.content && App.content.has(b.base)) return true;
-      return b.status === "ready";
+      return !!(App.content && App.content.has(this.course().base));
     },
 
     readyNames() {
@@ -101,10 +100,9 @@
         .map(function (l) { return l.name; });
     },
 
-    /* حالة اللغة للعرض: متاحة لو حزمتها موجودة */
+    /* حالة اللغة للعرض: متاحة لو حزمتها موجودة، وغير كده قيد الإضافة */
     stateOf(l) {
-      if (App.content && App.content.has(l.base)) return "ready";
-      return l.status;
+      return App.content && App.content.has(l.base) ? "ready" : "soon";
     },
 
     variant() { return this.course().variant; },
