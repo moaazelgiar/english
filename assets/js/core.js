@@ -243,10 +243,31 @@
   }
 
   /* شاشة «قيد الإضافة» لأي لغة لسه محتواها ما جاهزش */
+  /* الأرقام اللي شاشة «قيد الإضافة» بتعرضها بتتاخد من أكمل حزمة جاهزة،
+     مش من رقم مكتوب بالإيد ولا من الإنجليزية بس (الإنجليزية ١٩٢ تمرين
+     واللغات اللي بعدها ٢٤٠، فالأمانة إننا نعرض الأكبر الفعلي). */
+  function reference() {
+    var best = { lessons: 0, reviews: 0, exercises: 0, words: 0, sentences: 0, placement: 0 };
+    (App.lang.list || []).forEach(function (l) {
+      if (!App.content.has(l.base)) return;
+      var inv = App.content.count(l.base);
+      var bundle = (App.content.raw() || {})[l.base] || {};
+      var lessons = (bundle.lessons || []).filter(function (x) { return x.kind !== "review"; }).length;
+      var reviews = (bundle.lessons || []).filter(function (x) { return x.kind === "review"; }).length;
+      inv.lessons = lessons;
+      inv.reviews = reviews;
+      ["lessons", "reviews", "exercises", "words", "sentences", "placement"].forEach(function (k) {
+        if ((inv[k] || 0) > (best[k] || 0)) best[k] = inv[k];
+      });
+    });
+    if (!best.lessons) best = App.lang.inventory("en");
+    return best;
+  }
+
   function langGate(view, what) {
     if (App.lang.ready()) return false;
     var l = App.lang.course();
-    var inv = App.lang.inventory("en");
+    var inv = reference();
     var ready = App.lang.list.filter(function (x) { return App.lang.stateOf(x) === "ready"; });
     view.innerHTML =
       '<div class="page-head"><span class="eyebrow">قيد الإضافة</span>' +
@@ -258,7 +279,7 @@
           '<div><b style="font-size:17px">' + esc(l.name) + '</b><div class="tiny muted">' + esc(l.native) + "</div></div>" +
         "</div>" +
         "<p class='small' style='color:var(--ink-2)'>" + (what ? esc(what) + " " : "") +
-          "لما اللغة دي تفتح، هتلاقي فيها نفس اللي في الإنجليزية بالظبط:</p>" +
+          "لما اللغة دي تفتح، هتلاقي فيها نفس اللي في اللغات الجاهزة بالظبط:</p>" +
         '<div class="grid two" style="margin:14px 0">' +
           '<div class="kv"><span>دروس مشروحة</span><b>' + inv.lessons + "</b></div>" +
           '<div class="kv"><span>مراجعات</span><b>' + inv.reviews + "</b></div>" +
