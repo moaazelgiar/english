@@ -1,0 +1,242 @@
+/* ==========================================================================
+   لغة كل يوم — النواة: الحالة، التنقل، الأدوات المشتركة
+   ========================================================================== */
+(function () {
+  "use strict";
+  var App = (window.App = window.App || {});
+  var P = null;
+
+  /* ---------------- أيقونات ---------------- */
+  var PATHS = {
+    home: '<path d="M3 10.6 12 3l9 7.6V21a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>',
+    book: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 17.5h16"/>',
+    quote: '<path d="M4 6h16M4 12h11M4 18h7"/>',
+    word: '<path d="M4 6V4h16v2M12 4v16M9 20h6"/>',
+    gear: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/>',
+    chart: '<path d="M4 20V11M10 20V4M16 20v-6M22 20H2"/>',
+    bag: '<path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
+    bell: '<path d="M18 9a6 6 0 1 0-12 0c0 6-3 7-3 7h18s-3-1-3-7"/><path d="M10.5 21a2 2 0 0 0 3 0"/>',
+    refresh: '<path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v5h-5"/>',
+    back: '<path d="M9 5l7 7-7 7"/>',
+    arrow: '<path d="M15 5l-7 7 7 7"/>',
+    play: '<path d="M8 5l11 7-11 7z" fill="currentColor" stroke="none"/>',
+    lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+    check: '<path d="M4 12l5 5L20 6"/>',
+    search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+    star: '<path d="M12 3l2.7 5.7 6.3.9-4.6 4.4 1.1 6.2L12 17.3 6.5 20.2l1.1-6.2L3 9.6l6.3-.9z"/>',
+    flame: '<path d="M12 3s5 4.6 5 8.6a5 5 0 0 1-10 0c0-1.6.6-2.7.6-2.7s.2 2 2 2c1.6 0 .4-5 2.4-7.9z"/>',
+    mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+    close: '<path d="M6 6l12 12M18 6L6 18"/>',
+    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3.2 1.9"/>'
+  };
+
+  function icon(name, cls) {
+    var p = PATHS[name] || PATHS.star;
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"' + (cls ? ' class="' + cls + '"' : "") + ">" + p + "</svg>";
+  }
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  /* ---------------- توست ومودال ---------------- */
+  var toastTimer = null;
+  function toast(msg) {
+    var t = document.getElementById("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove("show"); }, 2600);
+  }
+
+  function modal(opts) {
+    var m = document.getElementById("modal");
+    document.getElementById("modalTitle").textContent = opts.title || "";
+    document.getElementById("modalBody").innerHTML = opts.body || "";
+    var acts = document.getElementById("modalActions");
+    acts.innerHTML = "";
+    (opts.actions || [{ label: "تمام", primary: true }]).forEach(function (a) {
+      var b = document.createElement("button");
+      b.className = "btn " + (a.primary ? "" : "ghost");
+      b.textContent = a.label;
+      b.onclick = function () {
+        closeModal();
+        if (a.act) a.act();
+      };
+      acts.appendChild(b);
+    });
+    m.hidden = false;
+    m.querySelector(".modal-backdrop").onclick = closeModal;
+  }
+  function closeModal() { document.getElementById("modal").hidden = true; }
+
+  /* ---------------- إشعارات محلية (المرحلة الأولى) ---------------- */
+  var NKEY = "lky.notifications.v3";
+  function notify(title, body) {
+    var list = [];
+    try { list = JSON.parse(localStorage.getItem(NKEY) || "[]"); } catch (e) {}
+    list.unshift({
+      id: "n" + Date.now(),
+      from: "لغة كل يوم",
+      title: title,
+      body: body,
+      at: new Date().toISOString(),
+      read: false
+    });
+    try { localStorage.setItem(NKEY, JSON.stringify(list.slice(0, 50))); } catch (e) {}
+  }
+
+  /* صيغة الجمع العربي: 1 / 2 / 3-10 / 11+ */
+  function plural(n, one, two, few, many) {
+    if (n === 1) return one;
+    if (n === 2) return two;
+    if (n >= 3 && n <= 10) return few.replace("%n", n);
+    return many.replace("%n", n);
+  }
+
+  /* ---------------- حالة ---------------- */
+  function profile() { return P; }
+
+  function levelOf() {
+    if (!P) return "A1";
+    return P.placement.level || "A1";
+  }
+
+  function monthGoalProgress() {
+    if (!P.month.goal) return 0;
+    return Math.min(100, Math.round((P.month.points / P.month.goal) * 100));
+  }
+
+  function nextLesson() {
+    var list = App.LESSONS;
+    var level = levelOf();
+    var start = -1;
+    for (var k = 0; k < list.length; k++) {
+      if (start < 0 && list[k].level === level) start = k;
+    }
+    if (start > 0) {
+      for (var j = start; j < list.length; j++) {
+        if (!P.completed[list[j].id] && j <= P.unlocked) return list[j];
+      }
+    }
+    for (var i = 0; i < list.length; i++) {
+      if (!P.completed[list[i].id] && i <= P.unlocked) return list[i];
+    }
+    return list[list.length - 1];
+  }
+
+  function titleOf() {
+    var id = P.shop.title;
+    if (!id) return "";
+    for (var i = 0; i < App.SHOP.length; i++) if (App.SHOP[i].id === id) return App.SHOP[i].name;
+    return "";
+  }
+
+  /* ---------------- التنقل ---------------- */
+  var NAV = [
+    { href: "#/home", label: "الرئيسية", icon: "home" },
+    { href: "#/lessons", label: "الدروس", icon: "book" },
+    { href: "#/review", label: "مراجعة الأخطاء", icon: "refresh" },
+    { href: "#/monthly", label: "الاختبار الشهري", icon: "chart" },
+    { href: "#/sentences", label: "أهم الجمل", icon: "quote" },
+    { href: "#/words", label: "أهم الكلمات", icon: "word" },
+    { href: "#/shop", label: "متجر النقاط", icon: "bag" },
+    { href: "#/notifications", label: "الإشعارات", icon: "bell" },
+    { href: "#/settings", label: "الإعدادات", icon: "gear" }
+  ];
+  var TABS = ["#/home", "#/lessons", "#/sentences", "#/words", "#/settings"];
+
+  function drawChrome() {
+    var route = (location.hash || "#/home").split("/").slice(0, 2).join("/");
+    var side = document.getElementById("topbarSide");
+    side.innerHTML =
+      '<span class="pill accent">' + levelOf() + "</span>" +
+      '<span class="pill gold">' + (P.points || 0) + " نقطة</span>";
+
+    var unread = 0;
+    try {
+      var list = JSON.parse(localStorage.getItem(NKEY) || "[]");
+      unread = list.filter(function (n) { return !n.read; }).length;
+    } catch (e) {}
+
+    document.getElementById("rail").innerHTML =
+      '<div class="rail-sep">التعلّم</div>' +
+      NAV.slice(0, 4).map(function (n) {
+        return railLink(n, route);
+      }).join("") +
+      '<div class="rail-sep">المكتبة</div>' +
+      NAV.slice(4, 6).map(function (n) { return railLink(n, route); }).join("") +
+      '<div class="rail-sep">حاجات تانية</div>' +
+      NAV.slice(6).map(function (n) {
+        var extra = n.href === "#/notifications" && unread ? ' <span class="badge new">' + unread + "</span>" : "";
+        return railLink(n, route, extra);
+      }).join("") +
+      '<div class="rail-note">' + (titleOf() ? "لقبك الحالي: <b>" + esc(titleOf()) + "</b>" : "اجمع نقاط وافتح ألقاب من متجر النقاط.") + "</div>";
+
+    document.getElementById("tabbar").innerHTML = TABS.map(function (h) {
+      var n = null;
+      NAV.forEach(function (x) { if (x.href === h) n = x; });
+      var on = route === h;
+      return '<a class="tab ' + (on ? "on" : "") + '" href="' + h + '">' + icon(n.icon) + "<span>" + n.label + "</span></a>";
+    }).join("");
+  }
+
+  function railLink(n, route, extra) {
+    var on = route === n.href;
+    return '<a class="rail-link ' + (on ? "on" : "") + '" href="' + n.href + '">' + icon(n.icon) + "<span>" + n.label + (extra || "") + "</span></a>";
+  }
+
+  /* ---------------- التوجيه ---------------- */
+  var ROUTES = {};
+
+  function route() {
+    var hash = location.hash || "#/home";
+    var parts = hash.replace(/^#\//, "").split("/");
+    var name = parts[0] || "home";
+    var arg = parts[1] || "";
+    if (!P.name && name !== "welcome") { location.hash = "#/welcome"; return; }
+    document.body.classList.toggle("bare", name === "welcome");
+    document.body.classList.toggle("focused", name === "placement" || name === "lesson");
+    drawChrome();
+    var view = document.getElementById("view");
+    var fn = ROUTES[name] || ROUTES.home;
+    fn(view, arg);
+    view.focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  }
+
+  function go(hash) { location.hash = hash; }
+
+  /* ---------------- الإقلاع ---------------- */
+  async function boot() {
+    await App.data.init();
+    P = App.data.profile;
+    if (!P.month.goal) P.month.goal = 0;
+    App.engine.build();
+    App.engine.ui = App.ui;
+    window.addEventListener("hashchange", route);
+    if (!location.hash) location.hash = P.name ? "#/home" : "#/welcome";
+    route();
+    // حفظ احتياطي عند قفل الصفحة
+    window.addEventListener("pagehide", function () { App.data.flush(); });
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "hidden") App.data.flush();
+    });
+  }
+
+  App.ui = { icon: icon, esc: esc, toast: toast, modal: modal, closeModal: closeModal, plural: plural };
+  App.profile = profile;
+  App.notify = notify;
+  App.levelOf = levelOf;
+  App.monthGoalProgress = monthGoalProgress;
+  App.nextLesson = nextLesson;
+  App.titleOf = titleOf;
+  App.go = go;
+  App.route = route;
+  App.routes = ROUTES;
+  App.drawChrome = drawChrome;
+  App.NKEY = NKEY;
+  App.boot = boot;
+})();

@@ -1,21 +1,65 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0E7C66">
-<title>إنجليزي كل يوم</title>
-<meta name="description" content="تعلّم إنجليزي بالعربي: دروس قصيرة، شرح جرامر، تدريبات بتصحح لوحدها، ونطق للكلمات.">
+<title>لغة كل يوم — تعلّم الإنجليزية خطوة بخطوة</title>
+<meta name="description" content="لغة كل يوم: تطبيق لتعلّم الإنجليزية بشرح عربي واضح، اختبار تحديد مستوى، دروس متدرّجة، مراجعة أخطائك، وأهم الكلمات والجمل.">
+<meta name="theme-color" content="#faf7f1">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230E7C66'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3EA%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css">
 </head>
 <body>
-<div id="app"></div>
-<div id="toast" class="toast" aria-live="polite"></div>
-<script src="data.js"></script>
-<script src="app.js"></script>
+
+<div class="app" id="app">
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#/home" aria-label="لغة كل يوم">
+      <span class="brand-mark" aria-hidden="true">ل</span>
+      <span class="brand-text">لغة كل يوم</span>
+    </a>
+    <div class="topbar-side" id="topbarSide"></div>
+  </header>
+
+  <div class="shell">
+    <nav class="rail" id="rail" aria-label="التنقل الرئيسي"></nav>
+    <main class="view" id="view" tabindex="-1"></main>
+  </div>
+
+  <nav class="tabbar" id="tabbar" aria-label="التنقل"></nav>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close="1"></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle"></h3>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="modal-actions" id="modalActions"></div>
+  </div>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/speech.js"></script>
+<script src="assets/js/content/lessons-a1.js"></script>
+<script src="assets/js/content/lessons-a2.js"></script>
+<script src="assets/js/content/lessons-b1.js"></script>
+<script src="assets/js/content/lessons-b2.js"></script>
+<script src="assets/js/content/placement.js"></script>
+<script src="assets/js/content/sentences.js"></script>
+<script src="assets/js/content/words.js"></script>
+<script src="assets/js/content/words-1.js"></script>
+<script src="assets/js/content/words-2.js"></script>
+<script src="assets/js/content/words-3.js"></script>
+<script src="assets/js/content/words-4.js"></script>
+<script src="assets/js/lesson.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/views.js"></script>
+<script src="assets/js/study.js"></script>
 </body>
 </html>
