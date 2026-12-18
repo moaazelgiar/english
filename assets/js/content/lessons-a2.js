@@ -38,7 +38,7 @@
       { id: "a2-1-w3", type: "write", tag: "present-simple-do", q: "حوّل للنفي: She likes coffee.", accept: ["she doesn't like coffee", "she does not like coffee", "she doesnt like coffee"], hint: "doesn't + مصدر", why: "She doesn't like coffee." }
     ],
     harder: [
-      { id: "a2-1-h1", type: "mcq", tag: "present-simple-do", q: "أي جملة فيها غلطة؟", options: ["Does he play tennis?", "She doesn't eat meat.", "Do they lives here?", "I don't understand."], answer: 2, why: "بعد do الفعل مصدر: Do they live here?" },
+      { id: "a2-1-h1", type: "mcq", tag: "present-simple-do", q: "أي جملة فيها الغلط؟", options: ["Does he play tennis?", "She doesn't eat meat.", "Do they lives here?", "I don't understand."], answer: 2, why: "بعد do الفعل مصدر: Do they live here?" },
       { id: "a2-1-h2", type: "mcq", tag: "present-simple-use", q: "«أنا دايمًا بنسى مفاتيحي» تبقى:", options: ["I am always forgetting my keys.", "I always forget my keys.", "I always forgetting my keys.", "I forget always my keys."], answer: 1, why: "always قبل الفعل الأساسي، والمضارع البسيط للعادة." },
       { id: "a2-1-h3", type: "write", tag: "present-simple-do", q: "اكتب سؤال: (he / speak / French)", accept: ["does he speak french"], hint: "Does + فاعل + مصدر", why: "Does he speak French?" }
     ]
@@ -112,14 +112,14 @@
       { id: "a2-3-e3", type: "mcq", tag: "past-simple-did", q: "____ you see him yesterday?", options: ["Do", "Did", "Was", "Were"], answer: 1, why: "سؤال في الماضي بـ Did." },
       { id: "a2-3-e4", type: "mcq", tag: "past-simple", q: "They ____ at the park yesterday.", options: ["was", "were", "are", "been"], answer: 1, why: "they + were." },
       { id: "a2-3-e5", type: "mcq", tag: "past-simple", q: "He ____ a new car last month.", options: ["buy", "buyed", "bought", "buys"], answer: 2, why: "buy شاذة: bought." },
-      { id: "a2-3-e6", type: "mcq", tag: "past-simple", q: "أي جملة صح؟", options: ["I didn't went there.", "I didn't go there.", "I not went there.", "I don't went there."], answer: 1, why: "didn't + مصدر." },
+      { id: "a2-3-e6", type: "mcq", tag: "past-simple", q: "أي جملة من دول صح؟", options: ["I didn't went there.", "I didn't go there.", "I not went there.", "I don't went there."], answer: 1, why: "didn't + مصدر." },
       { id: "a2-3-w1", type: "write", tag: "past-simple", q: "اكتب ماضي: study", accept: ["studied"], hint: "y → ied", why: "study → studied." },
       { id: "a2-3-w2", type: "write", tag: "past-simple", q: "اكتب ماضي: see", accept: ["saw"], hint: "شاذ", why: "see → saw." },
       { id: "a2-3-w3", type: "write", tag: "past-simple-did", q: "حوّل للسؤال: You watched the film.", accept: ["did you watch the film", "did you watch the film?"], hint: "Did + فاعل + مصدر", why: "Did you watch the film?" }
     ],
     harder: [
       { id: "a2-3-h1", type: "mcq", tag: "past-simple", q: "«من يومين» تبقى:", options: ["since two days", "two days ago", "in two days", "for two days"], answer: 1, why: "ago = قبل، للوقت الماضي." },
-      { id: "a2-3-h2", type: "mcq", tag: "past-simple-did", q: "أي جملة فيها غلطة؟", options: ["Did she call you?", "We didn't have time.", "He didn't went home.", "I saw him last week."], answer: 2, why: "didn't went → didn't go." },
+      { id: "a2-3-h2", type: "mcq", tag: "past-simple-did", q: "فين الجملة الغلط؟", options: ["Did she call you?", "We didn't have time.", "He didn't went home.", "I saw him last week."], answer: 2, why: "didn't went → didn't go." },
       { id: "a2-3-h3", type: "write", tag: "past-simple", q: "اكتب ماضي: think", accept: ["thought"], hint: "شاذ", why: "think → thought." }
     ]
   });
@@ -157,7 +157,7 @@
       { id: "a2-4-w3", type: "write", tag: "prepositions-fixed", q: "ترجم: «أنا في البيت» (at/in/on)", accept: ["i am at home", "i'm at home", "im at home"], hint: "at home", why: "I am at home." }
     ],
     harder: [
-      { id: "a2-4-h1", type: "mcq", tag: "prepositions", q: "أي جملة صح؟", options: ["I will see you in Friday.", "I will see you on Friday.", "I will see you at Friday.", "I will see you by Friday."], answer: 1, why: "الأيام بتاخد on." },
+      { id: "a2-4-h1", type: "mcq", tag: "prepositions", q: "أي جملة سليمة؟", options: ["I will see you in Friday.", "I will see you on Friday.", "I will see you at Friday.", "I will see you by Friday."], answer: 1, why: "الأيام بتاخد on." },
       { id: "a2-4-h2", type: "mcq", tag: "prepositions-fixed", q: "«وصل في الميعاد» تبقى:", options: ["He arrived in time.", "He arrived on time.", "He arrived at time.", "He arrived by time."], answer: 1, why: "on time = بالظبط في الميعاد." },
       { id: "a2-4-h3", type: "write", tag: "prepositions", q: "كمّل: The cat is ____ the box. (جوه)", accept: ["in"], hint: "جوه", why: "in the box." }
     ]

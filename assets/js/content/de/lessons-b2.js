@@ -39,7 +39,7 @@
       { id: "db2-1-w3", type: "write", tag: "passiv", q: "اكمّل: Die Arbeit ist erledigt ____ . (Perfekt مجهول)", accept: ["worden"], hint: "مش geworden", why: "ist erledigt worden." }
     ],
     harder: [
-      { id: "db2-1-h1", type: "mcq", tag: "passiv", q: "أي جملة صح؟", options: ["Das Haus ist 1990 gebaut worden", "Das Haus ist 1990 gebaut geworden", "Das Haus hat 1990 gebaut worden", "Das Haus wird 1990 gebaut worden"], answer: 0, why: "في المجهول: worden." },
+      { id: "db2-1-h1", type: "mcq", tag: "passiv", q: "أي جملة من الأربعة صح؟", options: ["Das Haus ist 1990 gebaut worden", "Das Haus ist 1990 gebaut geworden", "Das Haus hat 1990 gebaut worden", "Das Haus wird 1990 gebaut worden"], answer: 0, why: "في المجهول: worden." },
       { id: "db2-1-h2", type: "mcq", tag: "passiv", q: "«هنا بيشتغلوا كتير» بالأسلوب اليومي؟", options: ["Hier wird viel gearbeitet", "Hier arbeitet man viel", "Hier ist viel gearbeitet", "Hier hat man gearbeitet"], answer: 1, why: "man بديل طبيعي للمجهول." },
       { id: "db2-1-h3", type: "write", tag: "passiv", q: "اكمّل: In Deutschland ____ viel Bier getrunken. (مضارع مجهول)", accept: ["wird"], hint: "werden مع الجمع؟ لا، الفاعل مفرد هنا", why: "wird (الفاعل es/الحدث مفرد)." }
     ]
@@ -78,7 +78,7 @@
       { id: "db2-2-w3", type: "write", tag: "adjektiv", q: "اكمّل: Ich helfe dem ____ Mann. (alt)", accept: ["alten"], hint: "Dativ بعد dem", why: "dem alten Mann." }
     ],
     harder: [
-      { id: "db2-2-h1", type: "mcq", tag: "adjektiv", q: "أي جملة صح؟", options: ["Ich habe ein neuer Auto", "Ich habe ein neues Auto", "Ich habe ein neuen Auto", "Ich habe ein neue Auto"], answer: 1, why: "محايد نصب بعد ein → neues." },
+      { id: "db2-2-h1", type: "mcq", tag: "adjektiv", q: "أي جملة تعتبرها صحيحة؟", options: ["Ich habe ein neuer Auto", "Ich habe ein neues Auto", "Ich habe ein neuen Auto", "Ich habe ein neue Auto"], answer: 1, why: "محايد نصب بعد ein → neues." },
       { id: "db2-2-h2", type: "mcq", tag: "adjektiv", q: "Mit ____ Wasser waschen.", options: ["heißem", "heißen", "heißer", "heiße"], answer: 0, why: "بدون أداة، Dativ محايد → -em." },
       { id: "db2-2-h3", type: "write", tag: "adjektiv", q: "اكمّل: Die ____ Frau ist meine Lehrerin. (jung)", accept: ["junge"], hint: "بعد die مرفوع مؤنث", why: "die junge Frau." }
     ]
@@ -117,7 +117,7 @@
       { id: "db2-3-w3", type: "write", tag: "konj2", q: "اكتب «كنت هساعدك» (würde + helfen)", accept: ["ich würde dir helfen", "ich würde helfen"], hint: "würde + مصدر", why: "Ich würde dir helfen." }
     ],
     harder: [
-      { id: "db2-3-h1", type: "mcq", tag: "konj2", q: "أي جملة صح؟", options: ["Wenn ich Zeit hätte, würde ich kommen", "Wenn ich Zeit habe, würde ich kommen", "Wenn ich Zeit hätte, ich würde kommen", "Wenn ich hätte Zeit, würde ich kommen"], answer: 0, why: "wenn + الفعل آخر، والنتيجة würde + مصدر." },
+      { id: "db2-3-h1", type: "mcq", tag: "konj2", q: "أنهي جملة من دول صح؟", options: ["Wenn ich Zeit hätte, würde ich kommen", "Wenn ich Zeit habe, würde ich kommen", "Wenn ich Zeit hätte, ich würde kommen", "Wenn ich hätte Zeit, würde ich kommen"], answer: 0, why: "wenn + الفعل آخر، والنتيجة würde + مصدر." },
       { id: "db2-3-h2", type: "mcq", tag: "konj2", q: "أي واحد أسلوب أدب أكتر؟", options: ["Kannst du mir helfen?", "Könntest du mir helfen?", "Hilfst du mir?", "Du hilfst mir"], answer: 1, why: "Konjunktiv II بيخلي الطلب ألطف." },
       { id: "db2-3-h3", type: "write", tag: "konj2", q: "اكمّل: An deiner Stelle ____ ich das nicht machen. (werden، Konjunktiv II)", accept: ["würde"], hint: "würde", why: "ich würde das nicht machen." }
     ]
@@ -156,7 +156,7 @@
       { id: "db2-4-w3", type: "write", tag: "relativ", q: "اكمّل: Die Firma, bei ____ ich arbeite, ist groß.", accept: ["der"], hint: "bei + Dativ مؤنث", why: "bei der ich arbeite." }
     ],
     harder: [
-      { id: "db2-4-h1", type: "mcq", tag: "relativ", q: "أي جملة صح؟", options: ["Der Mann, der ich gesehen habe, ist nett", "Der Mann, den ich gesehen habe, ist nett", "Der Mann, dem ich gesehen habe, ist nett", "Der Mann, das ich gesehen habe, ist nett"], answer: 1, why: "sehen + Akkusativ مذكر → den." },
+      { id: "db2-4-h1", type: "mcq", tag: "relativ", q: "أي جملة واضح إنها صح؟", options: ["Der Mann, der ich gesehen habe, ist nett", "Der Mann, den ich gesehen habe, ist nett", "Der Mann, dem ich gesehen habe, ist nett", "Der Mann, das ich gesehen habe, ist nett"], answer: 1, why: "sehen + Akkusativ مذكر → den." },
       { id: "db2-4-h2", type: "mcq", tag: "relativ", q: "Die Kinder, ____ ich geholfen habe, sind nett.", options: ["die", "denen", "der", "den"], answer: 1, why: "helfen + Dativ جمع → denen." },
       { id: "db2-4-h3", type: "write", tag: "relativ", q: "اكمّل: Der Tag, ____ wir uns trafen, war schön.", accept: ["wo", "an dem"], hint: "وقت", why: "der Tag, wo / an dem…" }
     ]
@@ -179,19 +179,19 @@
       { tag: "recap4", title: "ملخص B2 في سطر", text: "werden + Partizip للمجهول، نهايات الصفة حسب الأداة، wäre/hätte/würde للشرط، والضمير النسبي بحالته." }
     ],
     exercises: [
-      { id: "db2-5-e1", type: "mcq", tag: "recap4", q: "Die Briefe ____ gestern geschickt.", options: ["wurden", "wurde", "werden", "sind"], answer: 0, why: "جمع في الماضي المجهول: wurden." },
-      { id: "db2-5-e2", type: "mcq", tag: "recap4", q: "Ich habe ein ____ Auto gekauft.", options: ["neues", "neue", "neuen", "neu"], answer: 0, why: "بعد ein محايد نصب → neues." },
-      { id: "db2-5-e3", type: "mcq", tag: "recap4", q: "Wenn ich Zeit ____ , würde ich kommen.", options: ["hätte", "habe", "hatte", "haben"], answer: 0, why: "شرط غير واقعي → hätte." },
-      { id: "db2-5-e4", type: "mcq", tag: "recap4", q: "Der Mann, ____ ich geholfen habe, ist mein Nachbar.", options: ["dem", "den", "der", "das"], answer: 0, why: "helfen + Dativ → dem." },
+      { id: "db2-5-e1", type: "mcq", tag: "recap4", q: "Die Briefe ____ letzte Woche geschickt.", options: ["wurden", "wurde", "werden", "sind"], answer: 0, why: "جمع في الماضي المجهول: wurden." },
+      { id: "db2-5-e2", type: "mcq", tag: "recap4", q: "Ich habe mir ein ____ Auto gekauft.", options: ["neues", "neue", "neuen", "neu"], answer: 0, why: "بعد ein محايد نصب → neues." },
+      { id: "db2-5-e3", type: "mcq", tag: "recap4", q: "Wenn ich mehr Zeit ____ , würde ich kommen.", options: ["hätte", "habe", "hatte", "haben"], answer: 0, why: "شرط غير واقعي → hätte." },
+      { id: "db2-5-e4", type: "mcq", tag: "recap4", q: "Der Mann, ____ ich gestern geholfen habe, ist mein Nachbar.", options: ["dem", "den", "der", "das"], answer: 0, why: "helfen + Dativ → dem." },
       { id: "db2-5-e5", type: "mcq", tag: "recap4", q: "Das Haus ist 1990 gebaut ____ .", options: ["worden", "geworden", "werden", "wurde"], answer: 0, why: "في المجهول: worden." },
       { id: "db2-5-e6", type: "mcq", tag: "recap4", q: "Die ____ Frau ist meine Lehrerin.", options: ["junge", "jungen", "junges", "junger"], answer: 0, why: "بعد die مؤنث مرفوع → -e." },
-      { id: "db2-5-w1", type: "write", tag: "recap4", q: "اكمّل: Das muss gemacht ____ .", accept: ["werden"], hint: "مصدر", why: "gemacht werden." },
-      { id: "db2-5-w2", type: "write", tag: "recap4", q: "اكمّل: Ich ____ gern mehr Zeit. (haben، Konjunktiv II)", accept: ["hätte"], hint: "Konjunktiv II", why: "ich hätte gern." },
+      { id: "db2-5-w1", type: "write", tag: "recap4", q: "اكمّل: Das muss sofort gemacht ____ .", accept: ["werden"], hint: "مصدر", why: "gemacht werden." },
+      { id: "db2-5-w2", type: "write", tag: "recap4", q: "اكمّل: Ich ____ jetzt gern mehr Zeit. (haben، Konjunktiv II)", accept: ["hätte"], hint: "Konjunktiv II", why: "ich hätte gern." },
       { id: "db2-5-w3", type: "write", tag: "recap4", q: "اكمّل: Der Film, ____ wir gesehen haben, war gut.", accept: ["den"], hint: "نصب مذكر", why: "den wir gesehen haben." }
     ],
     harder: [
-      { id: "db2-5-h1", type: "mcq", tag: "recap4", q: "أي جملة صح؟", options: ["Wenn ich reich wäre, würde ich reisen", "Wenn ich reich bin, würde ich reisen", "Wenn ich wäre reich, würde ich reisen", "Wenn ich reich wäre, ich würde reisen"], answer: 0, why: "wenn + الفعل آخر، والنتيجة würde + مصدر." },
-      { id: "db2-5-h2", type: "mcq", tag: "recap4", q: "أي جملة فيها غلطة؟", options: ["Das Haus wurde 1990 gebaut", "Das Haus ist 1990 gebaut worden", "Das Haus ist 1990 gebaut geworden", "Das Haus wird gebaut"], answer: 2, why: "الصح worden مش geworden." },
+      { id: "db2-5-h1", type: "mcq", tag: "recap4", q: "من الأربعة، اختار الجملة الصح:", options: ["Wenn ich reich wäre, würde ich reisen", "Wenn ich reich bin, würde ich reisen", "Wenn ich wäre reich, würde ich reisen", "Wenn ich reich wäre, ich würde reisen"], answer: 0, why: "wenn + الفعل آخر، والنتيجة würde + مصدر." },
+      { id: "db2-5-h2", type: "mcq", tag: "recap4", q: "اختار الجملة اللي فيها غلطة:", options: ["Das Haus wurde 1990 gebaut", "Das Haus ist 1990 gebaut worden", "Das Haus ist 1990 gebaut geworden", "Das Haus wird gebaut"], answer: 2, why: "الصح worden مش geworden." },
       { id: "db2-5-h3", type: "write", tag: "recap4", q: "اكمّل: Die Kinder, ____ ich geholfen habe, sind nett.", accept: ["denen"], hint: "Dativ جمع", why: "denen." }
     ]
   });

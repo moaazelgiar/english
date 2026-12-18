@@ -184,11 +184,11 @@
     ],
     exercises: [
       { id: "sa1-5-e1", type: "mcq", tag: "recap", q: "كلمة perro فيها:", options: ["ر عادية", "راء مكررة", "ل", "ي"], answer: 1, why: "rr راء مكررة." },
-      { id: "sa1-5-e2", type: "mcq", tag: "recap", q: "____ casa es grande.", options: ["El", "La", "Los", "Las"], answer: 1, why: "casa مؤنث." },
+      { id: "sa1-5-e2", type: "mcq", tag: "recap", q: "____ casa de mi amigo es grande.", options: ["El", "La", "Los", "Las"], answer: 1, why: "casa مؤنث." },
       { id: "sa1-5-e3", type: "mcq", tag: "recap", q: "مع المدير أول مرة تقول:", options: ["¿Qué pasa, tío?", "Buenos días, ¿cómo está?", "Hola, ¿cómo estás?", "¿Qué tal?"], answer: 1, why: "usted + Buenos días." },
       { id: "sa1-5-e4", type: "mcq", tag: "recap", q: "Ahora ____ muy cansado.", options: ["soy", "estoy", "es", "son"], answer: 1, why: "الحالة بـ estar." },
       { id: "sa1-5-e5", type: "mcq", tag: "recap", q: "«أنا مش إسباني» إزاي؟", options: ["No soy español", "Soy no español", "No español soy", "No estoy español"], answer: 0, why: "no + ser للجنسية." },
-      { id: "sa1-5-e6", type: "mcq", tag: "recap", q: "جمع «la ciudad» إيه؟", options: ["las ciudades", "las ciudads", "los ciudades", "las ciudad"], answer: 0, why: "حرف ساكن → + es." },
+      { id: "sa1-5-e6", type: "mcq", tag: "recap", q: "إزاي بنقول «المدن» بالإسباني؟", options: ["las ciudades", "las ciudads", "los ciudades", "las ciudad"], answer: 0, why: "حرف ساكن → + es." },
       { id: "sa1-5-w1", type: "write", tag: "recap", q: "اكتب «شكرًا» بالإسباني", accept: ["gracias"], hint: "سبعة حروف", why: "gracias." },
       { id: "sa1-5-w2", type: "write", tag: "recap", q: "اكمّل: ____ estudiantes. (احنا)", accept: ["somos"], hint: "ser", why: "somos estudiantes." },
       { id: "sa1-5-w3", type: "write", tag: "recap", q: "اكتب «الكتاب» بالأداة", accept: ["el libro"], hint: "libro مذكر", why: "el libro." }

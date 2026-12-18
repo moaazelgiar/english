@@ -32,7 +32,7 @@
       { id: "b1-1-e3", type: "mcq", tag: "for-since", q: "We have known each other ____ 2018.", options: ["for", "since", "from", "during"], answer: 1, why: "since + نقطة بداية." },
       { id: "b1-1-e4", type: "mcq", tag: "for-since", q: "He has worked here ____ five years.", options: ["since", "for", "from", "ago"], answer: 1, why: "for + مدة." },
       { id: "b1-1-e5", type: "mcq", tag: "present-perfect", q: "____ you ever ____ a horse?", options: ["Did / ride", "Have / ridden", "Have / rode", "Has / ride"], answer: 1, why: "ever مع المضارع التام، والتصريف التالت ridden." },
-      { id: "b1-1-e6", type: "mcq", tag: "present-perfect", q: "أي جملة صح؟", options: ["I have seen him yesterday.", "I saw him yesterday.", "I have saw him yesterday.", "I did seen him yesterday."], answer: 1, why: "yesterday وقت محدد = ماضي بسيط." },
+      { id: "b1-1-e6", type: "mcq", tag: "present-perfect", q: "أي جملة مافيهاش غلطة؟", options: ["I have seen him yesterday.", "I saw him yesterday.", "I have saw him yesterday.", "I did seen him yesterday."], answer: 1, why: "yesterday وقت محدد = ماضي بسيط." },
       { id: "b1-1-w1", type: "write", tag: "present-perfect", q: "كمّل: He ____ (finish) his homework. (مضارع تام)", accept: ["has finished"], hint: "has + تصريف تالت", why: "He has finished." },
       { id: "b1-1-w2", type: "write", tag: "for-since", q: "كمّل: I have lived here ____ 2020.", accept: ["since"], hint: "نقطة بداية", why: "since 2020." },
       { id: "b1-1-w3", type: "write", tag: "present-perfect", q: "اكتب التصريف التالت: write", accept: ["written"], hint: "شاذ", why: "write → wrote → written." }
@@ -71,7 +71,7 @@
       { id: "b1-2-e3", type: "mcq", tag: "future", q: "Look at the sky! It ____ rain.", options: ["will", "is going to", "is", "would"], answer: 1, why: "توقع بدليل شايفه = going to." },
       { id: "b1-2-e4", type: "mcq", tag: "future", q: "I ____ meet him at 7. We agreed yesterday.", options: ["will", "am meeting", "meet", "am going"], answer: 1, why: "ميعاد متحدد = مضارع مستمر." },
       { id: "b1-2-e5", type: "mcq", tag: "future-neg", q: "اختصار will not:", options: ["willn't", "won't", "wont'", "will not't"], answer: 1, why: "won't." },
-      { id: "b1-2-e6", type: "mcq", tag: "future", q: "أي جملة صح؟", options: ["I will going to travel.", "I am going to travel.", "I going to travel.", "I will to travel."], answer: 1, why: "be + going to + مصدر." },
+      { id: "b1-2-e6", type: "mcq", tag: "future", q: "أي جملة اتكتبت صح؟", options: ["I will going to travel.", "I am going to travel.", "I going to travel.", "I will to travel."], answer: 1, why: "be + going to + مصدر." },
       { id: "b1-2-w1", type: "write", tag: "future-neg", q: "كمّل: I ____ tell anyone. (will + not)", accept: ["won't", "will not", "wont"], hint: "اختصار", why: "I won't tell anyone." },
       { id: "b1-2-w2", type: "write", tag: "future", q: "كمّل: She ____ (going to / study) medicine.", accept: ["is going to study"], hint: "is + going to", why: "She is going to study medicine." },
       { id: "b1-2-w3", type: "write", tag: "future", q: "ترجم: «هتصل بيك بكرة» (وعد)", accept: ["i will call you tomorrow", "i'll call you tomorrow", "ill call you tomorrow", "i will call you tomorrow."], hint: "will", why: "I'll call you tomorrow." }
@@ -108,7 +108,7 @@
       { id: "b1-3-e1", type: "mcq", tag: "comparatives", q: "This car is ____ than mine.", options: ["expensive", "more expensive", "most expensive", "expensiver"], answer: 1, why: "صفة طويلة → more." },
       { id: "b1-3-e2", type: "mcq", tag: "comparatives", q: "He is ____ than his brother.", options: ["tall", "taller", "more tall", "tallest"], answer: 1, why: "صفة قصيرة → er." },
       { id: "b1-3-e3", type: "mcq", tag: "comparatives", q: "She is the ____ student in the school.", options: ["better", "best", "good", "more good"], answer: 1, why: "good → best في التفضيل." },
-      { id: "b1-3-e4", type: "mcq", tag: "comparatives", q: "أي جملة غلط؟", options: ["This is more bigger.", "This is bigger.", "This is the biggest.", "This is as big as that."], answer: 0, why: "مينفعش more + er." },
+      { id: "b1-3-e4", type: "mcq", tag: "comparatives", q: "فين الغلط في الجمل دي؟", options: ["This is more bigger.", "This is bigger.", "This is the biggest.", "This is as big as that."], answer: 0, why: "مينفعش more + er." },
       { id: "b1-3-e5", type: "mcq", tag: "comparatives", q: "My bag is ____ yours.", options: ["as heavy as", "as heavy than", "so heavy as", "heavy as"], answer: 0, why: "as + صفة + as للمساواة." },
       { id: "b1-3-e6", type: "mcq", tag: "comparatives", q: "جمع happy في المقارنة:", options: ["happyer", "happier", "more happy", "happiest"], answer: 1, why: "y → ier." },
       { id: "b1-3-w1", type: "write", tag: "comparatives", q: "اكتب مقارنة: bad → ____", accept: ["worse"], hint: "شاذ", why: "bad → worse → the worst." },
@@ -116,7 +116,7 @@
       { id: "b1-3-w3", type: "write", tag: "comparatives", q: "ترجم: «ده أرخص من ده» (cheap)", accept: ["this is cheaper than that", "this is cheaper than this", "it is cheaper than that"], hint: "cheap → cheaper", why: "This is cheaper than that." }
     ],
     harder: [
-      { id: "b1-3-h1", type: "mcq", tag: "comparatives", q: "أي جملة صح؟", options: ["He is the most tall in the team.", "He is the tallest in the team.", "He is taller in the team.", "He is most tallest."], answer: 1, why: "tall قصيرة → tallest." },
+      { id: "b1-3-h1", type: "mcq", tag: "comparatives", q: "أنهي جملة صح؟", options: ["He is the most tall in the team.", "He is the tallest in the team.", "He is taller in the team.", "He is most tallest."], answer: 1, why: "tall قصيرة → tallest." },
       { id: "b1-3-h2", type: "mcq", tag: "comparatives", q: "«النهاردة أقل حر من امبارح»:", options: ["Today is not as hot as yesterday.", "Today is not hot as yesterday.", "Today is not as hotter as yesterday.", "Today is not the hottest yesterday."], answer: 0, why: "not as + صفة + as." },
       { id: "b1-3-h3", type: "write", tag: "comparatives", q: "اكتب تفضيل: good → the ____", accept: ["best"], hint: "شاذ", why: "the best." }
     ]
@@ -149,7 +149,7 @@
       { id: "b1-4-e3", type: "mcq", tag: "modals-neg", q: "You ____ smoke in the hospital. It's forbidden.", options: ["don't have to", "mustn't", "shouldn't", "can"], answer: 1, why: "ممنوع = mustn't." },
       { id: "b1-4-e4", type: "mcq", tag: "modals-neg", q: "It's a holiday, so we ____ get up early.", options: ["mustn't", "don't have to", "shouldn't", "can't"], answer: 1, why: "مش لازم = don't have to." },
       { id: "b1-4-e5", type: "mcq", tag: "modals", q: "____ you help me with this bag, please?", options: ["Could", "Must", "Should", "May"], answer: 0, why: "طلب مؤدب = Could." },
-      { id: "b1-4-e6", type: "mcq", tag: "modals", q: "أي جملة غلط؟", options: ["I can swim.", "I can to swim.", "I could swim.", "I should swim."], answer: 1, why: "بعد can الفعل مصدر من غير to." },
+      { id: "b1-4-e6", type: "mcq", tag: "modals", q: "أي جملة من دول مكتوبة غلط؟", options: ["I can swim.", "I can to swim.", "I could swim.", "I should swim."], answer: 1, why: "بعد can الفعل مصدر من غير to." },
       { id: "b1-4-w1", type: "write", tag: "modals", q: "كمّل: You ____ study more. (نصيحة)", accept: ["should"], hint: "نصيحة", why: "You should study more." },
       { id: "b1-4-w2", type: "write", tag: "modals-neg", q: "كمّل: You ____ park here. It's not allowed. (ممنوع)", accept: ["mustn't", "must not", "mustnt"], hint: "ممنوع", why: "mustn't." },
       { id: "b1-4-w3", type: "write", tag: "modals", q: "ترجم: «ممكن تساعدني؟»", accept: ["can you help me", "could you help me", "can you help me?", "could you help me?"], hint: "Can / Could", why: "Can you help me? / Could you help me?" }

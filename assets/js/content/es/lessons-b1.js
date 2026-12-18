@@ -109,14 +109,14 @@
       { id: "sb1-3-e2", type: "mcq", tag: "personal-a", q: "Veo ____ mi hermano.", options: ["a", "de", "en", "por"], answer: 0, why: "المفعول شخص → a شخصية." },
       { id: "sb1-3-e3", type: "mcq", tag: "pronombres", q: "«بديهوله» إزاي؟", options: ["Le lo doy", "Se lo doy", "Lo le doy", "Se le doy"], answer: 1, why: "le + lo = se lo." },
       { id: "sb1-3-e4", type: "mcq", tag: "pronombres", q: "____ doy el libro a Juan.", options: ["Le", "Lo", "La", "Les"], answer: 0, why: "المستقبل غير مباشر مفرد → le." },
-      { id: "sb1-3-e5", type: "mcq", tag: "personal-a", q: "أي جملة صح؟", options: ["Conozco María", "Conozco a María", "Conozco la María", "A conozco María"], answer: 1, why: "a شخصية قبل الاسم العاقل." },
+      { id: "sb1-3-e5", type: "mcq", tag: "personal-a", q: "أي جملة تعدّها صح؟", options: ["Conozco María", "Conozco a María", "Conozco la María", "A conozco María"], answer: 1, why: "a شخصية قبل الاسم العاقل." },
       { id: "sb1-3-e6", type: "mcq", tag: "pronombres", q: "La carta? ____ leo.", options: ["Lo", "La", "Le", "Les"], answer: 1, why: "مفعول مباشر مؤنث → la." },
       { id: "sb1-3-w1", type: "write", tag: "pronombres", q: "اكمّل: El libro? ____ leo.", accept: ["lo"], hint: "مذكر مباشر", why: "lo leo." },
       { id: "sb1-3-w2", type: "write", tag: "personal-a", q: "اكمّل: Veo ____ mi hermano.", accept: ["a"], hint: "شخص", why: "veo a mi hermano." },
       { id: "sb1-3-w3", type: "write", tag: "pronombres", q: "اكمّل: ____ doy el libro a ellos.", accept: ["les"], hint: "جمع غير مباشر", why: "les doy." }
     ],
     harder: [
-      { id: "sb1-3-h1", type: "mcq", tag: "pronombres", q: "أي جملة فيها غلطة؟", options: ["Le doy el libro a Juan", "Se lo doy", "Le lo doy", "Lo veo todos los días"], answer: 2, why: "الصح: se lo doy." },
+      { id: "sb1-3-h1", type: "mcq", tag: "pronombres", q: "فين الجملة الغلط؟", options: ["Le doy el libro a Juan", "Se lo doy", "Le lo doy", "Lo veo todos los días"], answer: 2, why: "الصح: se lo doy." },
       { id: "sb1-3-h2", type: "mcq", tag: "personal-a", q: "أي جملة مالهاش a؟", options: ["Veo a María", "Compro el libro", "Conozco a Juan", "Espero a mi madre"], answer: 1, why: "الكتاب حاجة مش عاقل، فمفيش a." },
       { id: "sb1-3-h3", type: "write", tag: "pronombres", q: "اكمّل: Las cartas? ____ leo. (جمع مؤنث)", accept: ["las"], hint: "جمع مؤنث مباشر", why: "las leo." }
     ]
@@ -155,7 +155,7 @@
       { id: "sb1-4-w3", type: "write", tag: "subjuntivo", q: "اكمّل: Ojalá ____ (llover) mañana.", accept: ["llueva"], hint: "llover", why: "ojalá llueva." }
     ],
     harder: [
-      { id: "sb1-4-h1", type: "mcq", tag: "subjuntivo", q: "أي جملة صح؟", options: ["Creo que venga hoy", "Creo que viene hoy", "No creo que viene hoy", "Espero que viene hoy"], answer: 1, why: "creer مثبت → مؤشر، والنفي والرجاء → subjuntivo." },
+      { id: "sb1-4-h1", type: "mcq", tag: "subjuntivo", q: "من الجمل دي، أنهي واحدة صح؟", options: ["Creo que venga hoy", "Creo que viene hoy", "No creo que viene hoy", "Espero que viene hoy"], answer: 1, why: "creer مثبت → مؤشر، والنفي والرجاء → subjuntivo." },
       { id: "sb1-4-h2", type: "mcq", tag: "subjuntivo", q: "Es posible que ____ tarde.", options: ["llega", "llegue", "llegará", "llegaba"], answer: 1, why: "es posible que + subjuntivo." },
       { id: "sb1-4-h3", type: "write", tag: "subjuntivo", q: "اكمّل: Quiero que tú ____ aquí. (estar)", accept: ["estés", "estes"], hint: "estar", why: "que estés." }
     ]
@@ -180,16 +180,16 @@
     exercises: [
       { id: "sb1-5-e1", type: "mcq", tag: "recap3", q: "Cuando era niño, ____ en Alejandría.", options: ["viví", "vivía", "vivo", "viviré"], answer: 1, why: "فترة في الماضي → imperfecto." },
       { id: "sb1-5-e2", type: "mcq", tag: "recap3", q: "Ayer ____ con mi madre. (hablar)", options: ["hablaba", "hablé", "hablo", "hablaré"], answer: 1, why: "حدث محدد → indefinido." },
-      { id: "sb1-5-e3", type: "mcq", tag: "recap3", q: "Mañana ____ a Madrid. (ir)", options: ["iré", "iría", "iba", "voy a fue"], answer: 0, why: "المستقبل: iré." },
-      { id: "sb1-5-e4", type: "mcq", tag: "recap3", q: "Veo ____ mi hermano.", options: ["a", "de", "en", "por"], answer: 0, why: "a شخصية." },
+      { id: "sb1-5-e3", type: "mcq", tag: "recap3", q: "El año que viene ____ a Madrid. (ir)", options: ["iré", "iría", "iba", "voy a fue"], answer: 0, why: "المستقبل: iré." },
+      { id: "sb1-5-e4", type: "mcq", tag: "recap3", q: "Ayer vi ____ mi hermano en el mercado.", options: ["a", "de", "en", "por"], answer: 0, why: "a شخصية." },
       { id: "sb1-5-e5", type: "mcq", tag: "recap3", q: "Espero que ____ bien.", options: ["estás", "estés", "estarás", "estabas"], answer: 1, why: "subjuntivo." },
-      { id: "sb1-5-e6", type: "mcq", tag: "recap3", q: "El libro? ____ leo.", options: ["lo", "la", "le", "les"], answer: 0, why: "مباشر مذكر." },
-      { id: "sb1-5-w1", type: "write", tag: "recap3", q: "اكمّل: ____ a Madrid mañana. (ir، مستقبل)", accept: ["iré", "ire"], hint: "ir → iré", why: "iré." },
+      { id: "sb1-5-e6", type: "mcq", tag: "recap3", q: "Ese libro? ____ leo mañana.", options: ["lo", "la", "le", "les"], answer: 0, why: "مباشر مذكر." },
+      { id: "sb1-5-w1", type: "write", tag: "recap3", q: "اكمّل: El verano que viene ____ a Madrid. (ir، مستقبل)", accept: ["iré", "ire"], hint: "ir → iré", why: "iré." },
       { id: "sb1-5-w2", type: "write", tag: "recap3", q: "اكمّل: Quiero que tú ____ (venir).", accept: ["vengas"], hint: "subjuntivo", why: "que vengas." },
       { id: "sb1-5-w3", type: "write", tag: "recap3", q: "اكمّل: ____ doy el libro a Juan. (ضمير)", accept: ["le"], hint: "غير مباشر", why: "le doy." }
     ],
     harder: [
-      { id: "sb1-5-h1", type: "mcq", tag: "recap3", q: "أي جملة صح؟", options: ["Creo que venga hoy", "Creo que viene hoy", "No creo que viene hoy", "Espero que viene hoy"], answer: 1, why: "creer مثبت → مؤشر." },
+      { id: "sb1-5-h1", type: "mcq", tag: "recap3", q: "أي جملة شكلها صح؟", options: ["Creo que venga hoy", "Creo que viene hoy", "No creo que viene hoy", "Espero que viene hoy"], answer: 1, why: "creer مثبت → مؤشر." },
       { id: "sb1-5-h2", type: "mcq", tag: "recap3", q: "Leía cuando ella ____ .", options: ["llegó", "llegaba", "llega", "llegará"], answer: 0, why: "الحدث اللي قطع الخلفية → indefinido." },
       { id: "sb1-5-h3", type: "write", tag: "recap3", q: "اكمّل: ____ lo doy mañana. (له)", accept: ["se"], hint: "le + lo = se lo", why: "se lo doy." }
     ]

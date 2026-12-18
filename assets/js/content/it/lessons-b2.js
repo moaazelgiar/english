@@ -39,7 +39,7 @@
       { id: "ib2-1-w3", type: "write", tag: "cong", q: "اكمّل: Benché ____ (essere) tardi, resto.", accept: ["sia"], hint: "benchè + congiuntivo", why: "benché sia tardi." }
     ],
     harder: [
-      { id: "ib2-1-h1", type: "mcq", tag: "cong", q: "أي جملة صح؟", options: ["Penso che lui è malato", "Penso che lui sia malato", "So che lui sia malato", "Credo che lui è malato"], answer: 1, why: "الرأي بـ congiuntivo، واليقين بمؤشر." },
+      { id: "ib2-1-h1", type: "mcq", tag: "cong", q: "أي جملة مكتوبة صح؟", options: ["Penso che lui è malato", "Penso che lui sia malato", "So che lui sia malato", "Credo che lui è malato"], answer: 1, why: "الرأي بـ congiuntivo، واليقين بمؤشر." },
       { id: "ib2-1-h2", type: "mcq", tag: "cong", q: "È possibile che ____ domani.", options: ["piove", "piova", "pioverà", "pioveva"], answer: 1, why: "il possibile che + congiuntivo." },
       { id: "ib2-1-h3", type: "write", tag: "cong", q: "اكمّل: Sono contento che tu ____ qui. (essere)", accept: ["sia"], hint: "مشاعر → congiuntivo", why: "che tu sia." }
     ]
@@ -68,7 +68,7 @@
     ],
     exercises: [
       { id: "ib2-2-e1", type: "mcq", tag: "periodo", q: "Se ____ tempo, vengo.", options: ["ho", "avrei", "avessi", "avevo"], answer: 0, why: "شرط واقعي: se + مضارع." },
-      { id: "ib2-2-e2", type: "mcq", tag: "periodo", q: "Se avessi tempo, ____ .", options: ["vengo", "verrei", "verrò", "venivo"], answer: 1, why: "se + imperfetto → condizionale." },
+      { id: "ib2-2-e2", type: "mcq", tag: "periodo", q: "Se avessi più tempo, ____ .", options: ["vengo", "verrei", "verrò", "venivo"], answer: 1, why: "se + imperfetto → condizionale." },
       { id: "ib2-2-e3", type: "mcq", tag: "periodo", q: "Se avessi saputo, ____ .", options: ["sarei venuto", "verrei", "verrò", "venivo"], answer: 0, why: "شرط مستحيل في الماضي → condizionale passato." },
       { id: "ib2-2-e4", type: "mcq", tag: "periodo", q: "congiuntivo imperfetto من essere (io)؟", options: ["fossi", "ero", "sarei", "sia"], answer: 0, why: "essere → fossi." },
       { id: "ib2-2-e5", type: "mcq", tag: "periodo", q: "«ممكن تساعدني؟» بأدب إزاي؟", options: ["Puoi aiutarmi?", "Potresti aiutarmi?", "Mi aiuti!", "Aiutami"], answer: 1, why: "الشرط بيخلي الطلب ألطف." },
@@ -78,7 +78,7 @@
       { id: "ib2-2-w3", type: "write", tag: "periodo", q: "اكمّل: Se ____ stanco, resterei a casa. (essere، congiuntivo imperfetto)", accept: ["fossi"], hint: "essere", why: "se fossi stanco." }
     ],
     harder: [
-      { id: "ib2-2-h1", type: "mcq", tag: "periodo", q: "أي جملة صح؟", options: ["Se avrei tempo, verrei", "Se avessi tempo, verrei", "Se avessi tempo, verrò", "Se ho tempo, verrei"], answer: 1, why: "se + congiuntivo imperfetto → condizionale." },
+      { id: "ib2-2-h1", type: "mcq", tag: "periodo", q: "أنهي جملة صح؟", options: ["Se avrei tempo, verrei", "Se avessi tempo, verrei", "Se avessi tempo, verrò", "Se ho tempo, verrei"], answer: 1, why: "se + congiuntivo imperfetto → condizionale." },
       { id: "ib2-2-h2", type: "mcq", tag: "periodo", q: "«لو كنت عرفت، كنت جيت» إزاي؟", options: ["Se sapevo, venivo", "Se avessi saputo, sarei venuto", "Se saprei, verrei", "Se ho saputo, sono venuto"], answer: 1, why: "trapassato + condizionale passato." },
       { id: "ib2-2-h3", type: "write", tag: "periodo", q: "اكمّل: Al posto tuo, non lo ____ . (fare، condizionale)", accept: ["farei"], hint: "fare → farei", why: "non lo farei." }
     ]
@@ -117,8 +117,8 @@
       { id: "ib2-3-w3", type: "write", tag: "si", q: "اكمّل: Si ____ biglietti qui. (vendere، جمع)", accept: ["vendono"], hint: "المفعول جمع", why: "si vendono biglietti." }
     ],
     harder: [
-      { id: "ib2-3-h1", type: "mcq", tag: "si", q: "أي جملة صح؟", options: ["Qui si vende i biglietti", "Qui si vendono i biglietti", "Qui si vendi biglietti", "Qui vende si biglietti"], answer: 1, why: "المفعول جمع → الفعل جمع." },
-      { id: "ib2-3-h2", type: "mcq", tag: "passivo", q: "أي جملة فيها غلطة؟", options: ["La casa è stata venduta", "I documenti sono stati inviati", "La decisione è stata preso", "Il progetto è stato approvato"], answer: 2, why: "الصح: è stata presa (مطابقة مع decisione)." },
+      { id: "ib2-3-h1", type: "mcq", tag: "si", q: "أي جملة تعدّها صح؟", options: ["Qui si vende i biglietti", "Qui si vendono i biglietti", "Qui si vendi biglietti", "Qui vende si biglietti"], answer: 1, why: "المفعول جمع → الفعل جمع." },
+      { id: "ib2-3-h2", type: "mcq", tag: "passivo", q: "أي جملة مكتوبة غلط؟", options: ["La casa è stata venduta", "I documenti sono stati inviati", "La decisione è stata preso", "Il progetto è stato approvato"], answer: 2, why: "الصح: è stata presa (مطابقة مع decisione)." },
       { id: "ib2-3-h3", type: "write", tag: "passivo", q: "اكمّل: I documenti sono ____ inviati. (المساعد في الماضي)", accept: ["stati"], hint: "جمع مذكر", why: "sono stati inviati." }
     ]
   });
@@ -156,7 +156,7 @@
       { id: "ib2-4-w3", type: "write", tag: "indiretto", q: "اكمّل: Mi ha detto ____ partire.", accept: ["di"], hint: "أمر", why: "di partire." }
     ],
     harder: [
-      { id: "ib2-4-h1", type: "mcq", tag: "relativi", q: "أي جملة صح؟", options: ["La persona che ho parlato", "La persona a cui ho parlato", "La persona cui ho parlato a", "La persona di cui ho parlato a lei"], answer: 1, why: "parlare a → a cui." },
+      { id: "ib2-4-h1", type: "mcq", tag: "relativi", q: "من الجمل دي، أنهي واحدة صح؟", options: ["La persona che ho parlato", "La persona a cui ho parlato", "La persona cui ho parlato a", "La persona di cui ho parlato a lei"], answer: 1, why: "parlare a → a cui." },
       { id: "ib2-4-h2", type: "mcq", tag: "indiretto", q: "Ha detto: «Verrò domani» →", options: ["Ha detto che verrà domani", "Ha detto che sarebbe venuto il giorno dopo", "Ha detto se sarebbe venuto", "Ha detto di venire domani"], answer: 1, why: "المستقبل بيتحول لـ condizionale passato في النقل." },
       { id: "ib2-4-h3", type: "write", tag: "indiretto", q: "اكمّل: Mi ha detto ____ non partire.", accept: ["di"], hint: "أمر منفي", why: "di non partire." }
     ]
@@ -179,20 +179,20 @@
       { tag: "recap4", title: "ملخص B2 في سطر", text: "congiuntivo للرأي والشك، شرط بثلاث درجات، si والمجهول، ونسبية بـ che/cui." }
     ],
     exercises: [
-      { id: "ib2-5-e1", type: "mcq", tag: "recap4", q: "Penso che lui ____ ragione.", options: ["ha", "abbia", "avrà", "aveva"], answer: 1, why: "congiuntivo بعد الرأي." },
-      { id: "ib2-5-e2", type: "mcq", tag: "recap4", q: "Se avessi tempo, ____ .", options: ["vengo", "verrei", "verrò", "venivo"], answer: 1, why: "condizionale." },
+      { id: "ib2-5-e1", type: "mcq", tag: "recap4", q: "Credo che lui ____ ragione.", options: ["ha", "abbia", "avrà", "aveva"], answer: 1, why: "congiuntivo بعد الرأي." },
+      { id: "ib2-5-e2", type: "mcq", tag: "recap4", q: "Se avessi tempo libero, ____ .", options: ["vengo", "verrei", "verrò", "venivo"], answer: 1, why: "condizionale." },
       { id: "ib2-5-e3", type: "mcq", tag: "recap4", q: "La decisione è stata ____ ieri.", options: ["preso", "presa", "presi", "prese"], answer: 1, why: "مطابقة مع decisione (مؤنث)." },
-      { id: "ib2-5-e4", type: "mcq", tag: "recap4", q: "Qui ____ biglietti.", options: ["si vende", "si vendono", "si vendo", "vende si"], answer: 1, why: "si + جمع مع المفعول الجمع." },
+      { id: "ib2-5-e4", type: "mcq", tag: "recap4", q: "In questo negozio ____ biglietti.", options: ["si vende", "si vendono", "si vendo", "vende si"], answer: 1, why: "si + جمع مع المفعول الجمع." },
       { id: "ib2-5-e5", type: "mcq", tag: "recap4", q: "La persona ____ ho parlato è simpatica.", options: ["che", "cui", "a cui", "il quale"], answer: 2, why: "parlare a → a cui." },
-      { id: "ib2-5-e6", type: "mcq", tag: "recap4", q: "Mi ha chiesto ____ venivo.", options: ["che", "se", "di", "cui"], answer: 1, why: "سؤال غير مباشر → se." },
+      { id: "ib2-5-e6", type: "mcq", tag: "recap4", q: "Mi ha domandato ____ venivo.", options: ["che", "se", "di", "cui"], answer: 1, why: "سؤال غير مباشر → se." },
       { id: "ib2-5-w1", type: "write", tag: "recap4", q: "اكمّل: Bisogna che tu ____ (partire).", accept: ["parta"], hint: "congiuntivo", why: "che tu parta." },
       { id: "ib2-5-w2", type: "write", tag: "recap4", q: "اكمّل: Se ____ saputo, sarei venuto. (avere)", accept: ["avessi"], hint: "congiuntivo trapassato", why: "se avessi saputo." },
       { id: "ib2-5-w3", type: "write", tag: "recap4", q: "اكمّل: I documenti sono stati ____ . (inviare)", accept: ["inviati"], hint: "مطابقة جمع", why: "sono stati inviati." }
     ],
     harder: [
-      { id: "ib2-5-h1", type: "mcq", tag: "recap4", q: "أي جملة صح؟", options: ["Penso che lui è stanco", "Penso che lui sia stanco", "So che lui sia stanco", "Credo che lui è stanco"], answer: 1, why: "الرأي بـ congiuntivo." },
-      { id: "ib2-5-h2", type: "mcq", tag: "recap4", q: "أي جملة فيها غلطة؟", options: ["La casa è stata costruita", "Le lettere sono state inviate", "La decisione è stata preso", "Il progetto è stato approvato"], answer: 2, why: "الصح presa." },
-      { id: "ib2-5-h3", type: "write", tag: "recap4", q: "اكمّل: Mi ha detto ____ non partire.", accept: ["di"], hint: "أمر منفي", why: "di non partire." }
+      { id: "ib2-5-h1", type: "mcq", tag: "recap4", q: "أي جملة شكلها صح؟", options: ["Penso che lui è stanco", "Penso che lui sia stanco", "So che lui sia stanco", "Credo che lui è stanco"], answer: 1, why: "الرأي بـ congiuntivo." },
+      { id: "ib2-5-h2", type: "mcq", tag: "recap4", q: "أنهي جملة فيها غلطة؟", options: ["La casa è stata costruita", "Le lettere sono state inviate", "La decisione è stata preso", "Il progetto è stato approvato"], answer: 2, why: "الصح presa." },
+      { id: "ib2-5-h3", type: "write", tag: "recap4", q: "اكمّل: Mi ha detto ____ non partire subito.", accept: ["di"], hint: "أمر منفي", why: "di non partire." }
     ]
   });
 })();

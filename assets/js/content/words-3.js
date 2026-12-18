@@ -12,7 +12,7 @@
     ["pronounce", "ينطق"], ["spelling", "تهجئة"], ["grammar", "قواعد"], ["vocabulary", "مفردات"], ["sentence", "جملة"],
     ["paragraph", "فقرة"], ["page", "صفحة"], ["pen", "قلم"], ["pencil", "قلم رصاص"], ["eraser", "أستيكة"],
     ["notebook", "كشكول"], ["library", "مكتبة"], ["university", "جامعة"], ["degree", "شهادة"], ["course", "كورس"],
-    ["subject", "مادة"], ["term", "ترم"], ["break", "فسحة"], ["principal", "مدير المدرسة"], ["classmate", "زميل دراسة"],
+    ["subject", "مادة"], ["term", "ترم"], ["break (noun)", "فسحة"], ["principal", "مدير المدرسة"], ["classmate", "زميل دراسة"],
     ["dictionary", "قاموس"], ["essay", "مقال"], ["skill", "مهارة"], ["knowledge", "معرفة"], ["science", "علوم"]
   ]});
 

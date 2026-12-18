@@ -30,7 +30,7 @@
       { id: "b2-1-e1", type: "mcq", tag: "conditionals", q: "If it ____ tomorrow, we'll cancel the trip.", options: ["will rain", "rains", "rained", "would rain"], answer: 1, why: "النوع الأول: مضارع بعد if." },
       { id: "b2-1-e2", type: "mcq", tag: "conditionals", q: "If I ____ you, I would take the offer.", options: ["am", "was", "were", "will be"], answer: 2, why: "النوع التاني: were مع كل الضمائر." },
       { id: "b2-1-e3", type: "mcq", tag: "conditionals", q: "If he had studied, he ____ the exam.", options: ["would pass", "would have passed", "will pass", "passes"], answer: 1, why: "النوع التالت: would have + تصريف تالت." },
-      { id: "b2-1-e4", type: "mcq", tag: "conditionals-if", q: "أي جملة غلط؟", options: ["If I see her, I'll tell her.", "If it rains, we stay home.", "If I will see her, I tell her.", "If you heat ice, it melts."], answer: 2, why: "مفيش will بعد if." },
+      { id: "b2-1-e4", type: "mcq", tag: "conditionals-if", q: "أنهي جملة فيها الغلط؟", options: ["If I see her, I'll tell her.", "If it rains, we stay home.", "If I will see her, I tell her.", "If you heat ice, it melts."], answer: 2, why: "مفيش will بعد if." },
       { id: "b2-1-e5", type: "mcq", tag: "conditionals", q: "I won't come ____ you invite me.", options: ["unless", "if", "if not", "without"], answer: 0, why: "unless = if not." },
       { id: "b2-1-e6", type: "mcq", tag: "conditionals", q: "النوع اللي بيعبر عن حقيقة علمية:", options: ["النوع صفر", "الأول", "التاني", "التالت"], answer: 0, why: "النوع صفر للحقائق." },
       { id: "b2-1-w1", type: "write", tag: "conditionals", q: "كمّل: If I ____ (have) money, I would buy it.", accept: ["had"], hint: "النوع التاني", why: "If I had money..." },
@@ -71,7 +71,7 @@
       { id: "b2-2-e3", type: "mcq", tag: "passive-tenses", q: "The results ____ tomorrow.", options: ["announce", "will be announced", "will announce", "are announcing"], answer: 1, why: "مستقبل مجهول: will be + تصريف تالت." },
       { id: "b2-2-e4", type: "mcq", tag: "passive-tenses", q: "The work ____ already ____.", options: ["has / finished", "has / been finished", "is / finish", "have / been finished"], answer: 1, why: "تام مجهول: has been + تصريف تالت." },
       { id: "b2-2-e5", type: "mcq", tag: "passive", q: "المجهول من «Someone stole my bike»:", options: ["My bike stole.", "My bike was stolen.", "My bike is steal.", "My bike has stole."], answer: 1, why: "was stolen." },
-      { id: "b2-2-e6", type: "mcq", tag: "passive", q: "أي جملة فيها غلطة؟", options: ["The road is being repaired.", "It must be done today.", "The book was wrote by him.", "They were invited."], answer: 2, why: "was wrote غلط: was written." },
+      { id: "b2-2-e6", type: "mcq", tag: "passive", q: "أي جملة مكتوبة غلط؟", options: ["The road is being repaired.", "It must be done today.", "The book was wrote by him.", "They were invited."], answer: 2, why: "was wrote غلط: was written." },
       { id: "b2-2-w1", type: "write", tag: "passive", q: "حوّل للمجهول: They built the house in 2005.", accept: ["the house was built in 2005"], hint: "was + built", why: "The house was built in 2005." },
       { id: "b2-2-w2", type: "write", tag: "passive-tenses", q: "كمّل: The email ____ (send) already. (مضارع تام مجهول)", accept: ["has been sent"], hint: "has been", why: "has been sent." },
       { id: "b2-2-w3", type: "write", tag: "passive", q: "اكتب التصريف التالت: speak", accept: ["spoken"], hint: "شاذ", why: "speak → spoke → spoken." }
@@ -109,7 +109,7 @@
       { id: "b2-3-e2", type: "mcq", tag: "reported", q: "«I will help you» → He said he ____ help me.", options: ["will", "would", "can", "did"], answer: 1, why: "will → would." },
       { id: "b2-3-e3", type: "mcq", tag: "reported-q", q: "«Where do you work?» → He asked where I ____.", options: ["work", "worked", "do work", "working"], answer: 1, why: "المضارع البسيط بيرجع ماضي، والـ do بتختفي." },
       { id: "b2-3-e4", type: "mcq", tag: "reported", q: "«Sit down» → She told me ____ down.", options: ["sit", "to sit", "sitting", "sat"], answer: 1, why: "الأمر = to + مصدر." },
-      { id: "b2-3-e5", type: "mcq", tag: "reported", q: "أي جملة صح؟", options: ["He said me he was tired.", "He told me he was tired.", "He said to me that tired.", "He told that he was tired."], answer: 1, why: "told + مفعول." },
+      { id: "b2-3-e5", type: "mcq", tag: "reported", q: "أي جملة تعدّها صح؟", options: ["He said me he was tired.", "He told me he was tired.", "He said to me that tired.", "He told that he was tired."], answer: 1, why: "told + مفعول." },
       { id: "b2-3-e6", type: "mcq", tag: "reported", q: "«I saw him yesterday» → She said she ____ him the day before.", options: ["saw", "had seen", "has seen", "sees"], answer: 1, why: "ماضي بسيط → ماضي تام." },
       { id: "b2-3-w1", type: "write", tag: "reported", q: "كمّل: «I can swim» → He said he ____ swim.", accept: ["could"], hint: "can → ?", why: "can → could." },
       { id: "b2-3-w2", type: "write", tag: "reported", q: "كمّل: «Don't go» → He told me ____ to go.", accept: ["not"], hint: "النفي في الأمر المنقول", why: "not to go." },
@@ -148,14 +148,14 @@
       { id: "b2-4-e2", type: "mcq", tag: "relative", q: "This is the shop ____ sells old books.", options: ["who", "which", "where", "whose"], answer: 1, why: "المحل شيء، فـ which." },
       { id: "b2-4-e3", type: "mcq", tag: "relative", q: "The student ____ bag was stolen is here.", options: ["who", "which", "whose", "where"], answer: 2, why: "الملكية = whose." },
       { id: "b2-4-e4", type: "mcq", tag: "linking", q: "____ it was late, he kept working.", options: ["Although", "However", "Because of", "Despite"], answer: 0, why: "Although + جملة كاملة." },
-      { id: "b2-4-e5", type: "mcq", tag: "linking", q: "أي جملة صح؟", options: ["Although he was tired, but he worked.", "Although he was tired, he worked.", "He was tired although but he worked.", "Although he was tired however he worked."], answer: 1, why: "مينفعش although مع but." },
+      { id: "b2-4-e5", type: "mcq", tag: "linking", q: "من الجمل دي، أنهي واحدة صح؟", options: ["Although he was tired, but he worked.", "Although he was tired, he worked.", "He was tired although but he worked.", "Although he was tired however he worked."], answer: 1, why: "مينفعش although مع but." },
       { id: "b2-4-e6", type: "mcq", tag: "linking", q: "I was late. ____, I missed the beginning.", options: ["Although", "Therefore", "Because", "Unless"], answer: 1, why: "نتيجة = Therefore." },
       { id: "b2-4-w1", type: "write", tag: "relative", q: "كمّل: The car ____ I bought is red. (شيء)", accept: ["which", "that"], hint: "للأشياء", why: "which / that." },
       { id: "b2-4-w2", type: "write", tag: "relative", q: "كمّل: The city ____ I live is Cairo.", accept: ["where"], hint: "مكان", why: "where." },
       { id: "b2-4-w3", type: "write", tag: "linking", q: "ترجم: «رغم إنه كان تعبان، جه»", accept: ["although he was tired he came", "although he was tired, he came", "he came although he was tired"], hint: "Although", why: "Although he was tired, he came." }
     ],
     harder: [
-      { id: "b2-4-h1", type: "mcq", tag: "relative", q: "أي جملة فيها غلطة؟", options: ["The book which I read was good.", "The man which helped me was kind.", "The place where we met is closed.", "The girl whose phone rang is my sister."], answer: 1, why: "للناس who، مش which." },
+      { id: "b2-4-h1", type: "mcq", tag: "relative", q: "أنهي جملة فيها غلطة؟", options: ["The book which I read was good.", "The man which helped me was kind.", "The place where we met is closed.", "The girl whose phone rang is my sister."], answer: 1, why: "للناس who، مش which." },
       { id: "b2-4-h2", type: "mcq", tag: "linking", q: "أفضل رابطة: «The plan was expensive. ____, it was the only option.»", options: ["Because", "However", "So that", "Unless"], answer: 1, why: "تعارض بسيط = However." },
       { id: "b2-4-h3", type: "write", tag: "linking", q: "كمّل: He studied hard, ____ he passed. (نتيجة)", accept: ["so"], hint: "نتيجة مباشرة", why: "so = عشان كده." }
     ]

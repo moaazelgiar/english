@@ -41,10 +41,26 @@
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
-  /* نص مختلط: بيلف أي مقطع إنجليزي في bdi عشان علامات الترقيم ما تتقلبش */
+  /* نص مختلط: بيلف أي مقطع بلغة لاتينية أو سيريلية أو صينية في bdi عشان
+     علامات الترقيم وترتيب الكلمات ما يتقلبش جوه سياق عربي (RTL).
+     المدى لازم يغطي كل حروف اللغات اللي بندرّسها:
+       Latin-1 + Latin Extended-A/B (فرنسي، ألماني، إسباني، إيطالي، تركي، بولندي)
+       Greek (يوناني)، Cyrillic (روسي، أوكراني، بلغاري)
+       CJK: كانا وكانجي وهانغول + ترقيم CJK
+     لو حرف من لغة جديدة مش داخل المدى، بيتقطع المقطع ويتقلب — عشان كده
+     فيه اختبار بيعدّ كل حرف في كل حزمة وبيتأكد إنه مغطى. */
+  var MIX_LTR = "A-Za-z\\u00C0-\\u02AF\\u0370-\\u03FF\\u0400-\\u052F" +
+    "\\u3000-\\u303F\\u3040-\\u30FF\\u3400-\\u4DBF\\u4E00-\\u9FFF" +
+    "\\uAC00-\\uD7AF\\uFF01-\\uFF60\\uFF66-\\uFF9F";
+  var MIX_WORD = new RegExp(
+    "([" + MIX_LTR + "]" +
+    "[" + MIX_LTR + "0-9 ,.!?'\"()\\/_:;\\-\\u2013\\u2014]*" +
+    "[" + MIX_LTR + ".!?)]" + "|[" + MIX_LTR + "])"
+  );
+
   function mix(text) {
     if (text == null) return "";
-    var parts = String(text).split(/([A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF][A-Za-z0-9\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF ,.!?'"()\/_:;\-]*[A-Za-z0-9\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF.!?)]|[A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF])/);
+    var parts = String(text).split(MIX_WORD);
     var out = "";
     for (var i = 0; i < parts.length; i++) {
       if (i % 2) out += '<bdi dir="ltr">' + esc(parts[i]) + "</bdi>";

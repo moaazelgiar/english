@@ -113,7 +113,7 @@
     exercises: [
       { id: "ia1-3-e1", type: "mcq", tag: "genere", q: "____ libro è nuovo.", options: ["Il", "La", "Lo", "Le"], answer: 0, why: "libro مذكر عادي → il." },
       { id: "ia1-3-e2", type: "mcq", tag: "genere", q: "____ studente è italiano.", options: ["Il", "Lo", "La", "L'"], answer: 1, why: "studente بيبدأ بـ st → lo." },
-      { id: "ia1-3-e3", type: "mcq", tag: "plurale", q: "جمع «la casa» إيه؟", options: ["le case", "le case", "i case", "le casi"], answer: 0, why: "casa → case، والأداة le." },
+      { id: "ia1-3-e3", type: "mcq", tag: "plurale", q: "جمع «la casa» إيه؟", options: ["le case", "i case", "le casi", "gli case"], answer: 0, why: "casa → case، والأداة le." },
       { id: "ia1-3-e4", type: "mcq", tag: "plurale", q: "جمع «il libro» إيه؟", options: ["i libri", "gli libri", "le libri", "i libro"], answer: 0, why: "libro → libri، والأداة i." },
       { id: "ia1-3-e5", type: "mcq", tag: "plurale", q: "جمع «l'amico» إيه؟", options: ["gli amici", "i amici", "le amiche", "gli amichi"], answer: 0, why: "أداة الجمع المذكر قبل العلة gli: gli amici." },
       { id: "ia1-3-e6", type: "mcq", tag: "plurale", q: "جمع «l'amica» إيه؟", options: ["le amiche", "gli amici", "le amice", "i amiche"], answer: 0, why: "amica → amiche (بحفاظ على الصوت)، والأداة le." },
@@ -190,7 +190,7 @@
       { id: "ia1-5-e3", type: "mcq", tag: "recap", q: "مع المدير أول مرة تقول:", options: ["Ciao, come stai?", "Buongiorno, come sta?", "Ehi tu", "Tutto bene?"], answer: 1, why: "Lei + Buongiorno." },
       { id: "ia1-5-e4", type: "mcq", tag: "recap", q: "____ venticinque anni.", options: ["Sono", "Ho", "È", "Ha"], answer: 1, why: "السن بـ avere." },
       { id: "ia1-5-e5", type: "mcq", tag: "recap", q: "«أنا مش إيطالي» إزاي؟", options: ["Non sono italiano", "Sono non italiano", "Non italiano sono", "Sono italiano non"], answer: 0, why: "non قبل الفعل." },
-      { id: "ia1-5-e6", type: "mcq", tag: "recap", q: "جمع «la casa» إيه؟", options: ["le case", "i case", "le casi", "gli case"], answer: 0, why: "casa → case، والأداة le." },
+      { id: "ia1-5-e6", type: "mcq", tag: "recap", q: "«البيوت» بالإيطالي إيه؟", options: ["le case", "i case", "le casi", "gli case"], answer: 0, why: "casa → case، والأداة le." },
       { id: "ia1-5-w1", type: "write", tag: "recap", q: "اكتب «شكرًا» بالإيطالي", accept: ["grazie"], hint: "ستة حروف", why: "grazie." },
       { id: "ia1-5-w2", type: "write", tag: "recap", q: "اكمّل: ____ studenti. (احنا)", accept: ["siamo"], hint: "essere مع noi", why: "siamo studenti." },
       { id: "ia1-5-w3", type: "write", tag: "recap", q: "اكتب «الكتاب» بالأداة", accept: ["il libro"], hint: "libro مذكر", why: "il libro." }

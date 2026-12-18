@@ -116,7 +116,7 @@
       { id: "ib1-3-w3", type: "write", tag: "cine", q: "اكتب «فيه» (مفرد) بالإيطالي", accept: ["c'è", "ce"], hint: "ci + è", why: "c'è." }
     ],
     harder: [
-      { id: "ib1-3-h1", type: "mcq", tag: "cine", q: "أي جملة غلط؟", options: ["Ci vado", "Ne voglio", "Ne ho due", "Ci ho due fratelli"], answer: 3, why: "الصح: ho due fratelli / ne ho due." },
+      { id: "ib1-3-h1", type: "mcq", tag: "cine", q: "أنهي جملة غلط؟", options: ["Ci vado", "Ne voglio", "Ne ho due", "Ci ho due fratelli"], answer: 3, why: "الصح: ho due fratelli / ne ho due." },
       { id: "ib1-3-h2", type: "mcq", tag: "cine", q: "Le mele? Ne ho ____ due.", options: ["comprato", "comprate", "comprati", "comprare"], answer: 1, why: "mele جمع مؤنث → comprate." },
       { id: "ib1-3-h3", type: "write", tag: "cine", q: "اكمّل: ____ un'ora per arrivare. (بياخد)", accept: ["ci vuole"], hint: "مفرد", why: "ci vuole un'ora." }
     ]
@@ -143,8 +143,8 @@
       { tag: "combinati", title: "المدمجة في سطر", text: "mi→me، ti→te، ci→ce، vi→ve، gli/le→glie. me lo، te la، glielo، ce ne." }
     ],
     exercises: [
-      { id: "ib1-4-e1", type: "mcq", tag: "combinati", q: "«تديهولي؟» إزاي؟", options: ["Mi lo dai?", "Me lo dai?", "Lo mi dai?", "Me dai lo?"], answer: 1, why: "mi + lo = me lo." },
-      { id: "ib1-4-e2", type: "mcq", tag: "combinati", q: "«هقوله له» إزاي؟", options: ["Gli lo dico", "Glielo dico", "Lo gli dico", "Gli dico lo"], answer: 1, why: "gli + lo = glielo." },
+      { id: "ib1-4-e1", type: "mcq", tag: "combinati", q: "«ممكن تديهولي؟» إزاي؟", options: ["Mi lo dai?", "Me lo dai?", "Lo mi dai?", "Me dai lo?"], answer: 1, why: "mi + lo = me lo." },
+      { id: "ib1-4-e2", type: "mcq", tag: "combinati", q: "«بقوله له» إزاي؟", options: ["Gli lo dico", "Glielo dico", "Lo gli dico", "Gli dico lo"], answer: 1, why: "gli + lo = glielo." },
       { id: "ib1-4-e3", type: "mcq", tag: "combinati", q: "«قلتله» (ماضي) إزاي؟", options: ["Glielo ho detto", "Gliel'ho detto", "Gli l'ho detto", "Ho glielo detto"], answer: 1, why: "قبل حرف العلة: gliel'ho detto." },
       { id: "ib1-4-e4", type: "mcq", tag: "combinati", q: "«هبعتهالك» (الرسالة) إزاي؟", options: ["Te la mando", "Ti la mando", "La ti mando", "Te mando la"], answer: 0, why: "ti + la = te la." },
       { id: "ib1-4-e5", type: "mcq", tag: "combinati", q: "Ce ____ sono molti. (منهم)", options: ["ne", "lo", "li", "gli"], answer: 0, why: "ce ne sono molti." },
@@ -154,8 +154,8 @@
       { id: "ib1-4-w3", type: "write", tag: "combinati", q: "اكمّل: ____ mando la lettera. (هبعتهالك)", accept: ["te la"], hint: "ti + la", why: "te la mando." }
     ],
     harder: [
-      { id: "ib1-4-h1", type: "mcq", tag: "combinati", q: "أي جملة صح؟", options: ["Gli lo ho dato", "Gliel'ho dato", "Gli l'ho dato", "Ho glielo dato"], answer: 1, why: "gliel' + ho + dato." },
-      { id: "ib1-4-h2", type: "mcq", tag: "combinati", q: "أي جملة فيها غلطة؟", options: ["Me lo puoi dare?", "Te la mando", "Ci ne sono molti", "Glielo dico"], answer: 2, why: "الصح: ce ne sono molti." },
+      { id: "ib1-4-h1", type: "mcq", tag: "combinati", q: "أي جملة سليمة؟", options: ["Gli lo ho dato", "Gliel'ho dato", "Gli l'ho dato", "Ho glielo dato"], answer: 1, why: "gliel' + ho + dato." },
+      { id: "ib1-4-h2", type: "mcq", tag: "combinati", q: "فين الجملة الغلط؟", options: ["Me lo puoi dare?", "Te la mando", "Ci ne sono molti", "Glielo dico"], answer: 2, why: "الصح: ce ne sono molti." },
       { id: "ib1-4-h3", type: "write", tag: "combinati", q: "اكمّل: ____ ho parlato ieri. (لهم، ماضي)", accept: ["gli"], hint: "غير مباشر جمع", why: "gli ho parlato." }
     ]
   });
@@ -180,15 +180,15 @@
       { id: "ib1-5-e1", type: "mcq", tag: "recap3", q: "Quando ero piccolo, ____ a Roma.", options: ["ho abitato", "abitavo", "abiterò", "abito"], answer: 1, why: "فترة في الماضي → imperfetto." },
       { id: "ib1-5-e2", type: "mcq", tag: "recap3", q: "Ieri sera ____ un film.", options: ["guardavo", "ho guardato", "guarderò", "guardo"], answer: 1, why: "حدث محدد → passato prossimo." },
       { id: "ib1-5-e3", type: "mcq", tag: "recap3", q: "Vai in ufficio? — Sì, ____ vado.", options: ["ne", "ci", "lo", "gli"], answer: 1, why: "مكان → ci." },
-      { id: "ib1-5-e4", type: "mcq", tag: "recap3", q: "Se avessi tempo, ____ .", options: ["verrò", "verrei", "vengo", "venivo"], answer: 1, why: "شرط غير واقعي → condizionale." },
+      { id: "ib1-5-e4", type: "mcq", tag: "recap3", q: "Se avessi tempo, ____ con te.", options: ["verrò", "verrei", "vengo", "venivo"], answer: 1, why: "شرط غير واقعي → condizionale." },
       { id: "ib1-5-e5", type: "mcq", tag: "recap3", q: "Domani ____ bello.", options: ["fa", "farà", "faceva", "farebbe"], answer: 1, why: "توقع للمستقبل → مستقبل." },
       { id: "ib1-5-e6", type: "mcq", tag: "recap3", q: "Hai del pane? — Sì, ____ ho.", options: ["ne", "ci", "lo", "li"], answer: 0, why: "كمية بـ di → ne." },
       { id: "ib1-5-w1", type: "write", tag: "recap3", q: "اكمّل: ____ partire adesso. (أنا، مستقبل قريب)", accept: ["sto per"], hint: "sto per + مصدر", why: "Sto per partire (أو parto)." },
       { id: "ib1-5-w2", type: "write", tag: "recap3", q: "اكمّل: Siamo ____ al cinema ieri. (andare)", accept: ["andati"], hint: "جمع مذكر", why: "siamo andati." },
-      { id: "ib1-5-w3", type: "write", tag: "recap3", q: "اكتب «فيه» (مفرد) بالإيطالي", accept: ["c'è", "ce"], hint: "ci + è", why: "c'è." }
+      { id: "ib1-5-w3", type: "write", tag: "recap3", q: "اكتب «فيه» (يوجد) بالإيطالي", accept: ["c'è", "ce"], hint: "ci + è", why: "c'è." }
     ],
     harder: [
-      { id: "ib1-5-h1", type: "mcq", tag: "recap3", q: "أي جملة صح؟", options: ["Se avrò tempo, verrei", "Se avessi tempo, verrei", "Se avessi tempo, verrò", "Se avrei tempo, verrei"], answer: 1, why: "se + congiuntivo imperfetto → condizionale." },
+      { id: "ib1-5-h1", type: "mcq", tag: "recap3", q: "أي جملة مافيهاش غلطة؟", options: ["Se avrò tempo, verrei", "Se avessi tempo, verrei", "Se avessi tempo, verrò", "Se avrei tempo, verrei"], answer: 1, why: "se + congiuntivo imperfetto → condizionale." },
       { id: "ib1-5-h2", type: "mcq", tag: "recap3", q: "Pioveva quando ____ di casa.", options: ["sono uscito", "uscivo", "uscirò", "esco"], answer: 0, why: "الحدث اللي قطع الخلفية → passato prossimo." },
       { id: "ib1-5-h3", type: "write", tag: "recap3", q: "اكمّل: ____ ho dato il libro. (له)", accept: ["gli"], hint: "غير مباشر", why: "gli ho dato." }
     ]

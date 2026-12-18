@@ -66,15 +66,15 @@
       { id: "da1-5-e2", type: "mcq", tag: "recap", q: "____ Schule ist groß.", options: ["Der", "Die", "Das", "Den"], answer: 1, why: "Schule مؤنث → die." },
       { id: "da1-5-e3", type: "mcq", tag: "recap", q: "مع المدير أول مرة تقول:", options: ["Hallo, wie geht's?", "Guten Tag, wie geht es Ihnen?", "Na, du?", "Hi!"], answer: 1, why: "Sie + Guten Tag مع الرسمي." },
       { id: "da1-5-e4", type: "mcq", tag: "recap", q: "Ich ____ 25 Jahre alt.", options: ["bin", "habe", "ist", "hat"], answer: 0, why: "مع alt بنستخدم sein: ich bin 25 Jahre alt." },
-      { id: "da1-5-e5", type: "mcq", tag: "recap", q: "أي جملة صح؟", options: ["Heute ich lerne Deutsch", "Heute lerne ich Deutsch", "Ich heute lerne Deutsch", "Lerne heute ich Deutsch"], answer: 1, why: "الفعل تاني." },
-      { id: "da1-5-e6", type: "mcq", tag: "recap", q: "جمع «das Kind» إيه؟", options: ["die Kinder", "die Kinds", "die Kinde", "die Kindern"], answer: 0, why: "das Kind → die Kinder." },
+      { id: "da1-5-e5", type: "mcq", tag: "recap", q: "أي جملة من دول صح؟", options: ["Heute ich lerne Deutsch", "Heute lerne ich Deutsch", "Ich heute lerne Deutsch", "Lerne heute ich Deutsch"], answer: 1, why: "الفعل تاني." },
+      { id: "da1-5-e6", type: "mcq", tag: "recap", q: "«الأطفال» بالألماني إيه؟", options: ["die Kinder", "die Kinds", "die Kinde", "die Kindern"], answer: 0, why: "das Kind → die Kinder." },
       { id: "da1-5-w1", type: "write", tag: "recap", q: "اكتب «شكرًا» بالألماني", accept: ["danke"], hint: "خمس حروف", why: "danke." },
       { id: "da1-5-w2", type: "write", tag: "recap", q: "اكمّل: Wir ____ Studenten.", accept: ["sind"], hint: "sein مع wir", why: "wir sind." },
       { id: "da1-5-w3", type: "write", tag: "recap", q: "اكتب «الكتاب» بالأداة", accept: ["das buch"], hint: "Buch محايد", why: "das Buch." }
     ],
     harder: [
       { id: "da1-5-h1", type: "mcq", tag: "recap", q: "أي كلمة فيها ch غليظة؟", options: ["ich", "nicht", "Buch", "Milch"], answer: 2, why: "بعد u بتطلع غليظة." },
-      { id: "da1-5-h2", type: "mcq", tag: "recap", q: "أي جملة فيها غلطة؟", options: ["Morgen fahre ich nach Berlin", "Ich fahre morgen nach Berlin", "Morgen ich fahre nach Berlin", "Fahre ich morgen nach Berlin?"], answer: 2, why: "الفعل لازم يبقى تاني." },
+      { id: "da1-5-h2", type: "mcq", tag: "recap", q: "أي جملة فيها الغلط؟", options: ["Morgen fahre ich nach Berlin", "Ich fahre morgen nach Berlin", "Morgen ich fahre nach Berlin", "Fahre ich morgen nach Berlin?"], answer: 2, why: "الفعل لازم يبقى تاني." },
       { id: "da1-5-h3", type: "write", tag: "recap", q: "اكتب «عندي سؤال» (Frage مؤنث)", accept: ["ich habe eine frage"], hint: "eine", why: "Ich habe eine Frage." }
     ]
   });
@@ -112,7 +112,7 @@
       { id: "da2-1-w3", type: "write", tag: "akk", q: "اكمّل: Ich komme ohne ____ Bruder. (mein)", accept: ["meinen"], hint: "ohne + Akkusativ", why: "ohne meinen Bruder." }
     ],
     harder: [
-      { id: "da2-1-h1", type: "mcq", tag: "akk", q: "أي جملة صح؟", options: ["Der Mann kauft den Auto", "Der Mann kauft das Auto", "Der Mann kauft dem Auto", "Der Mann kauft des Auto"], answer: 1, why: "Auto محايد، والنصب مش بيغيّره." },
+      { id: "da2-1-h1", type: "mcq", tag: "akk", q: "أي جملة سليمة؟", options: ["Der Mann kauft den Auto", "Der Mann kauft das Auto", "Der Mann kauft dem Auto", "Der Mann kauft des Auto"], answer: 1, why: "Auto محايد، والنصب مش بيغيّره." },
       { id: "da2-1-h2", type: "mcq", tag: "akk", q: "Ich sehe ____ Kinder.", options: ["die", "den", "der", "dem"], answer: 0, why: "الجمع في النصب بيفضل die." },
       { id: "da2-1-h3", type: "write", tag: "akk", q: "اكمّل: Wir brauchen ____ Tisch. (ein)", accept: ["einen"], hint: "Tisch مذكر", why: "einen Tisch." }
     ]
@@ -151,7 +151,7 @@
       { id: "da2-2-w3", type: "write", tag: "dat", q: "اكمّل: Das Buch gehört ____ Lehrer. (der)", accept: ["dem"], hint: "gehören + Dativ", why: "dem Lehrer." }
     ],
     harder: [
-      { id: "da2-2-h1", type: "mcq", tag: "dat", q: "أي جملة صح؟", options: ["Ich helfe den Mann", "Ich helfe dem Mann", "Ich helfe der Mann", "Ich helfe das Mann"], answer: 1, why: "helfen + Dativ مذكر → dem." },
+      { id: "da2-2-h1", type: "mcq", tag: "dat", q: "أي جملة مافيهاش غلطة؟", options: ["Ich helfe den Mann", "Ich helfe dem Mann", "Ich helfe der Mann", "Ich helfe das Mann"], answer: 1, why: "helfen + Dativ مذكر → dem." },
       { id: "da2-2-h2", type: "mcq", tag: "dat", q: "Ich gebe ____ Kindern die Bücher.", options: ["die", "der", "den", "dem"], answer: 2, why: "جمع في Dativ → den + ن في الاسم." },
       { id: "da2-2-h3", type: "write", tag: "dat", q: "اكمّل: Kannst du ____ helfen? (ich)", accept: ["mir"], hint: "Dativ لـ ich", why: "mir." }
     ]

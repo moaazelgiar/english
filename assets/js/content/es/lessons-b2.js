@@ -39,7 +39,7 @@
       { id: "sb2-1-w3", type: "write", tag: "condicional", q: "اكمّل: Si ____ (ser) rico, viajaría.", accept: ["fuera"], hint: "ser → fuera", why: "si fuera rico." }
     ],
     harder: [
-      { id: "sb2-1-h1", type: "mcq", tag: "condicional", q: "أي جملة صح؟", options: ["Si tendría tiempo, viajaría", "Si tuviera tiempo, viajaría", "Si tuviera tiempo, viajaré", "Si tengo tiempo, viajaría"], answer: 1, why: "si + subjuntivo، والنتيجة condicional." },
+      { id: "sb2-1-h1", type: "mcq", tag: "condicional", q: "اختار الجملة الصح:", options: ["Si tendría tiempo, viajaría", "Si tuviera tiempo, viajaría", "Si tuviera tiempo, viajaré", "Si tengo tiempo, viajaría"], answer: 1, why: "si + subjuntivo، والنتيجة condicional." },
       { id: "sb2-1-h2", type: "mcq", tag: "condicional", q: "«لو كنت عرفت، كنت جيت» إزاي؟", options: ["Si sabía, venía", "Si hubiera sabido, habría venido", "Si sabría, vendría", "Si he sabido, he venido"], answer: 1, why: "pluscuamperfecto de subjuntivo + condicional perfecto." },
       { id: "sb2-1-h3", type: "write", tag: "condicional", q: "اكمّل: Yo ____ que es mejor esperar. (decir، condicional)", accept: ["diría", "diria"], hint: "decir → diría", why: "yo diría." }
     ]
@@ -78,8 +78,8 @@
       { id: "sb2-2-w3", type: "write", tag: "se", q: "اكمّل: Se ____ pisos aquí. (vender، جمع)", accept: ["venden"], hint: "المفعول جمع", why: "se venden pisos." }
     ],
     harder: [
-      { id: "sb2-2-h1", type: "mcq", tag: "se", q: "أي جملة صح؟", options: ["Se vende pisos", "Se venden pisos", "Se vendes pisos", "Vende se pisos"], answer: 1, why: "المفعول جمع → الفعل جمع." },
-      { id: "sb2-2-h2", type: "mcq", tag: "pasiva", q: "أي جملة فيها غلطة؟", options: ["La casa fue vendida", "Los documentos fueron enviados", "La decisión fue tomado", "El proyecto fue aprobado"], answer: 2, why: "الصح: fue tomada (مطابقة مع decisión)." },
+      { id: "sb2-2-h1", type: "mcq", tag: "se", q: "أي جملة من الأربعة صح؟", options: ["Se vende pisos", "Se venden pisos", "Se vendes pisos", "Vende se pisos"], answer: 1, why: "المفعول جمع → الفعل جمع." },
+      { id: "sb2-2-h2", type: "mcq", tag: "pasiva", q: "أي جملة مكتوبة غلط؟", options: ["La casa fue vendida", "Los documentos fueron enviados", "La decisión fue tomado", "El proyecto fue aprobado"], answer: 2, why: "الصح: fue tomada (مطابقة مع decisión)." },
       { id: "sb2-2-h3", type: "write", tag: "pasiva", q: "اكمّل: Los documentos fueron ____ . (enviar)", accept: ["enviados"], hint: "جمع مذكر", why: "fueron enviados." }
     ]
   });
@@ -156,8 +156,8 @@
       { id: "sb2-4-w3", type: "write", tag: "relativos", q: "اكمّل: ____ dices es verdad. (اللي)", accept: ["lo que"], hint: "lo + que", why: "lo que dices." }
     ],
     harder: [
-      { id: "sb2-4-h1", type: "mcq", tag: "relativos", q: "أي جملة صح؟", options: ["La casa en que vivo", "La casa en la que vivo", "La casa en quien vivo", "La casa que en vivo"], answer: 1, why: "بعد حرف جر + مؤنث → la que." },
-      { id: "sb2-4-h2", type: "mcq", tag: "relativos", q: "أي جملة فيها غلطة؟", options: ["El libro que leo", "La chica que habla", "La persona con que hablé", "Lo que dices es verdad"], answer: 2, why: "الأفضل: con quien hablé." },
+      { id: "sb2-4-h1", type: "mcq", tag: "relativos", q: "أي جملة تعتبرها صحيحة؟", options: ["La casa en que vivo", "La casa en la que vivo", "La casa en quien vivo", "La casa que en vivo"], answer: 1, why: "بعد حرف جر + مؤنث → la que." },
+      { id: "sb2-4-h2", type: "mcq", tag: "relativos", q: "أنهي جملة فيها غلطة؟", options: ["El libro que leo", "La chica que habla", "La persona con que hablé", "Lo que dices es verdad"], answer: 2, why: "الأفضل: con quien hablé." },
       { id: "sb2-4-h3", type: "write", tag: "relativos", q: "اكمّل: El hombre ____ hija estudia conmigo es médico. (اللي بتاعه، مؤنث)", accept: ["cuya"], hint: "cuyo/cuya", why: "cuya hija." }
     ]
   });
@@ -181,18 +181,18 @@
     exercises: [
       { id: "sb2-5-e1", type: "mcq", tag: "recap4", q: "Si ____ tiempo, viajaría.", options: ["tuviera", "tengo", "tendría", "tenía"], answer: 0, why: "si + subjuntivo." },
       { id: "sb2-5-e2", type: "mcq", tag: "recap4", q: "La decisión fue ____ ayer.", options: ["tomado", "tomada", "tomados", "tomadas"], answer: 1, why: "مطابقة مع decisión." },
-      { id: "sb2-5-e3", type: "mcq", tag: "recap4", q: "Aquí ____ español.", options: ["se habla", "se hablan", "habla se", "se hablo"], answer: 0, why: "se + مفرد." },
-      { id: "sb2-5-e4", type: "mcq", tag: "recap4", q: "Me preguntó ____ venía.", options: ["que", "si", "de", "cual"], answer: 1, why: "سؤال غير مباشر → si." },
-      { id: "sb2-5-e5", type: "mcq", tag: "recap4", q: "La persona con ____ hablé es profesora.", options: ["que", "quien", "cuyo", "cual"], answer: 1, why: "con quien." },
+      { id: "sb2-5-e3", type: "mcq", tag: "recap4", q: "En México ____ español.", options: ["se habla", "se hablan", "habla se", "se hablo"], answer: 0, why: "se + مفرد." },
+      { id: "sb2-5-e4", type: "mcq", tag: "recap4", q: "No sé ____ viene hoy.", options: ["que", "si", "de", "cual"], answer: 1, why: "سؤال غير مباشر → si." },
+      { id: "sb2-5-e5", type: "mcq", tag: "recap4", q: "La chica con ____ trabajo es mi vecina.", options: ["que", "quien", "cuyo", "cual"], answer: 1, why: "con quien." },
       { id: "sb2-5-e6", type: "mcq", tag: "recap4", q: "Si hubiera sabido, ____ venido.", options: ["habría", "hubiera", "había", "he"], answer: 0, why: "condicional perfecto." },
-      { id: "sb2-5-w1", type: "write", tag: "recap4", q: "اكمّل: Si ____ (tener) tiempo, iría.", accept: ["tuviera"], hint: "subjuntivo", why: "si tuviera." },
-      { id: "sb2-5-w2", type: "write", tag: "recap4", q: "اكمّل: Los documentos fueron ____ . (enviar)", accept: ["enviados"], hint: "جمع مذكر", why: "fueron enviados." },
-      { id: "sb2-5-w3", type: "write", tag: "recap4", q: "اكمّل: Me dijo que ____ (venir، subjuntivo imperfecto).", accept: ["viniera"], hint: "أمر منقول", why: "que viniera." }
+      { id: "sb2-5-w1", type: "write", tag: "recap4", q: "اكمّل: Si ____ (tener) más tiempo, viajaría.", accept: ["tuviera"], hint: "subjuntivo", why: "si tuviera." },
+      { id: "sb2-5-w2", type: "write", tag: "recap4", q: "اكمّل: Las cartas fueron ____ ayer. (enviar)", accept: ["enviados"], hint: "جمع مذكر", why: "fueron enviados." },
+      { id: "sb2-5-w3", type: "write", tag: "recap4", q: "اكمّل: Me contó que ____ (venir) mañana.", accept: ["viniera"], hint: "أمر منقول", why: "que viniera." }
     ],
     harder: [
-      { id: "sb2-5-h1", type: "mcq", tag: "recap4", q: "أي جملة صح؟", options: ["Si tendría tiempo, viajaría", "Si tuviera tiempo, viajaría", "Si tuviera tiempo, viajaré", "Si tengo tiempo, viajaría"], answer: 1, why: "si + subjuntivo، والنتيجة condicional." },
-      { id: "sb2-5-h2", type: "mcq", tag: "recap4", q: "أي جملة فيها غلطة؟", options: ["Se venden pisos", "La casa fue construida", "Se habla español", "La decisión fue tomado"], answer: 3, why: "الصح: fue tomada." },
-      { id: "sb2-5-h3", type: "write", tag: "recap4", q: "اكمّل: ____ dices es verdad. (اللي)", accept: ["lo que"], hint: "lo + que", why: "lo que dices." }
+      { id: "sb2-5-h1", type: "mcq", tag: "recap4", q: "أنهي جملة من دول صح؟", options: ["Si tendría tiempo, viajaría", "Si tuviera tiempo, viajaría", "Si tuviera tiempo, viajaré", "Si tengo tiempo, viajaría"], answer: 1, why: "si + subjuntivo، والنتيجة condicional." },
+      { id: "sb2-5-h2", type: "mcq", tag: "recap4", q: "أي جملة من دول فيها خطأ؟", options: ["Se venden pisos", "La casa fue construida", "Se habla español", "La decisión fue tomado"], answer: 3, why: "الصح: fue tomada." },
+      { id: "sb2-5-h3", type: "write", tag: "recap4", q: "اكمّل: ____ quiero es aprender. (اللي)", accept: ["lo que"], hint: "lo + que", why: "lo que dices." }
     ]
   });
 })();

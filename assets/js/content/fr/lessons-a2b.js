@@ -40,7 +40,7 @@
     ],
     harder: [
       { id: "fa2-4-h1", type: "mcq", tag: "pronouns", q: "La lettre ? Je l'ai ____.", options: ["écrit", "écrite", "écrits", "écrites"], answer: 1, why: "المفعول (la lettre) جه قبل الفعل، فالمطابقة إجبارية: écrite." },
-      { id: "fa2-4-h2", type: "mcq", tag: "pronouns", q: "أي جملة فيها غلطة؟", options: ["Je lui ai donné le livre", "Je les ai vus", "Je leur ai parlé", "Je lui ai parlé aux enfants"], answer: 3, why: "لو استخدمت leur مش محتاج aux enfants تاني — تكرار." },
+      { id: "fa2-4-h2", type: "mcq", tag: "pronouns", q: "فين الجملة الغلط؟", options: ["Je lui ai donné le livre", "Je les ai vus", "Je leur ai parlé", "Je lui ai parlé aux enfants"], answer: 3, why: "لو استخدمت leur مش محتاج aux enfants تاني — تكرار." },
       { id: "fa2-4-h3", type: "write", tag: "pronouns", q: "اكتب «كلمتهم» (parler à + eux، ماضي)", accept: ["je leur ai parlé", "je leur ai parle"], hint: "leur + ai + parlé", why: "je leur ai parlé." }
     ]
   });
@@ -73,7 +73,7 @@
       { id: "fa2-5-w3", type: "write", tag: "recap2", q: "اكمّل: Nous ____ le film. (voir، ماضي)", accept: ["avons vu"], hint: "avoir + vu", why: "nous avons vu." }
     ],
     harder: [
-      { id: "fa2-5-h1", type: "mcq", tag: "recap2", q: "أي جملة صح؟", options: ["Elle a allée au cinéma", "Elle est allée au cinéma", "Elle est allé au cinéma", "Elle a allé au cinéma"], answer: 1, why: "aller بـ être + مطابقة مؤنث." },
+      { id: "fa2-5-h1", type: "mcq", tag: "recap2", q: "أي جملة سليمة؟", options: ["Elle a allée au cinéma", "Elle est allée au cinéma", "Elle est allé au cinéma", "Elle a allé au cinéma"], answer: 1, why: "aller بـ être + مطابقة مؤنث." },
       { id: "fa2-5-h2", type: "mcq", tag: "recap2", q: "Les fleurs ? Je les ai ____.", options: ["acheté", "achetée", "achetés", "achetées"], answer: 3, why: "المفعول (les fleurs، مؤنث جمع) جه قبل الفعل: achetées." },
       { id: "fa2-5-h3", type: "write", tag: "recap2", q: "اكتب «كلمتهم» (parler à + جمع، ماضي)", accept: ["je leur ai parlé", "je leur ai parle"], hint: "leur + ai + parlé", why: "je leur ai parlé." }
     ]

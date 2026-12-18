@@ -31,7 +31,7 @@
     exercises: [
       { id: "db1-2-e1", type: "mcq", tag: "nebensatz", q: "Ich bleibe zu Hause, weil ich krank ____ .", options: ["bin", "bist", "ist", "sein"], answer: 0, why: "الفعل آخر الجملة الثانوية: weil ich krank bin." },
       { id: "db1-2-e2", type: "mcq", tag: "nebensatz", q: "Ich glaube, dass er morgen ____ .", options: ["kommt", "kommen", "komme", "kam"], answer: 0, why: "dass + الفعل آخر الجملة، لكنه مصرف: dass er kommt." },
-      { id: "db1-2-e3", type: "mcq", tag: "nebensatz", q: "أي جملة صح؟", options: ["Ich bleibe zu Hause, denn ich krank bin", "Ich bleibe zu Hause, denn ich bin krank", "Ich bleibe zu Hause, weil ich bin krank", "Ich bleibe zu Hause, weil bin ich krank"], answer: 1, why: "denn بتخلي الفعل تاني." },
+      { id: "db1-2-e3", type: "mcq", tag: "nebensatz", q: "من الجمل دي، أنهي واحدة صح؟", options: ["Ich bleibe zu Hause, denn ich krank bin", "Ich bleibe zu Hause, denn ich bin krank", "Ich bleibe zu Hause, weil ich bin krank", "Ich bleibe zu Hause, weil bin ich krank"], answer: 1, why: "denn بتخلي الفعل تاني." },
       { id: "db1-2-e4", type: "mcq", tag: "nebensatz", q: "Wenn ich Zeit ____ , komme ich mit.", options: ["habe", "hab", "hat", "hätte"], answer: 0, why: "wenn + الفعل آخر: wenn ich Zeit habe." },
       { id: "db1-2-e5", type: "mcq", tag: "nebensatz", q: "Ich weiß nicht, ____ er kommt.", options: ["dass", "ob", "weil", "wenn"], answer: 1, why: "سؤال غير مباشر → ob." },
       { id: "db1-2-e6", type: "mcq", tag: "nebensatz", q: "Weil ich krank ____ , bleibe ich zu Hause.", options: ["bin", "ist", "sein", "bist"], answer: 0, why: "الثانوية الأول، والفعل (bin) آخرها." },
@@ -40,7 +40,7 @@
       { id: "db1-2-w3", type: "write", tag: "nebensatz", q: "اكمّل: …, weil ich früh ____ . (aufstehen)", accept: ["aufstehe"], hint: "الفعل كامل آخر الجملة", why: "weil ich früh aufstehe." }
     ],
     harder: [
-      { id: "db1-2-h1", type: "mcq", tag: "nebensatz", q: "أي جملة فيها غلطة؟", options: ["Ich komme nicht, weil ich keine Zeit habe", "Ich komme nicht, denn ich habe keine Zeit", "Ich komme nicht, weil ich habe keine Zeit", "Ich komme nicht, obwohl ich Zeit habe"], answer: 2, why: "weil + الفعل آخر: … weil ich keine Zeit habe." },
+      { id: "db1-2-h1", type: "mcq", tag: "nebensatz", q: "أي جملة مكتوبة غلط؟", options: ["Ich komme nicht, weil ich keine Zeit habe", "Ich komme nicht, denn ich habe keine Zeit", "Ich komme nicht, weil ich habe keine Zeit", "Ich komme nicht, obwohl ich Zeit habe"], answer: 2, why: "weil + الفعل آخر: … weil ich keine Zeit habe." },
       { id: "db1-2-h2", type: "mcq", tag: "nebensatz", q: "Wenn es morgen regnet, ____ wir zu Hause.", options: ["bleiben", "bleibe", "bleibt", "geblieben"], answer: 0, why: "بعد الثانوية الفعل تاني: bleiben wir." },
       { id: "db1-2-h3", type: "write", tag: "nebensatz", q: "اكمّل: Ich weiß, dass du das ____ . (machen، ماضي مساعد)", accept: ["gemacht hast", "hast gemacht"], hint: "الفعل المساعد آخر", why: "…, dass du das gemacht hast." }
     ]
@@ -79,7 +79,7 @@
       { id: "db1-3-w3", type: "write", tag: "modal", q: "اكتب «ممنوع تدخن هنا» (man)", accept: ["man darf hier nicht rauchen", "hier darf man nicht rauchen"], hint: "dürfen + nicht", why: "Hier darf man nicht rauchen." }
     ],
     harder: [
-      { id: "db1-3-h1", type: "mcq", tag: "modal", q: "أي جملة فيها غلطة؟", options: ["Ich kann gut kochen", "Er muss heute arbeiten", "Ich will nach Hause gehen", "Ich kann heute nicht kommen gearbeitet"], answer: 3, why: "الفعل الأصلي بيفضل مصدر: kommen." },
+      { id: "db1-3-h1", type: "mcq", tag: "modal", q: "أنهي جملة فيها غلطة؟", options: ["Ich kann gut kochen", "Er muss heute arbeiten", "Ich will nach Hause gehen", "Ich kann heute nicht kommen gearbeitet"], answer: 3, why: "الفعل الأصلي بيفضل مصدر: kommen." },
       { id: "db1-3-h2", type: "mcq", tag: "modal", q: "«ممنوع تيجي» معناها:", options: ["Du musst nicht kommen", "Du darfst nicht kommen", "Du willst nicht kommen", "Du kannst nicht kommen"], answer: 1, why: "dürfen + nicht = ممنوع." },
       { id: "db1-3-h3", type: "write", tag: "modal", q: "اكمّل: Wir ____ gestern länger bleiben. (كان لازم)", accept: ["mussten"], hint: "müssen في الماضي مع wir", why: "wir mussten." }
     ]
@@ -118,7 +118,7 @@
       { id: "db1-4-w3", type: "write", tag: "wechsel", q: "اكمّل: Wir fahren ____ Urlaub. (in + den)", accept: ["in den"], hint: "حركة", why: "in den Urlaub." }
     ],
     harder: [
-      { id: "db1-4-h1", type: "mcq", tag: "wechsel", q: "أي جملة صح؟", options: ["Ich stelle die Flasche auf dem Tisch", "Ich stelle die Flasche auf den Tisch", "Ich stelle die Flasche auf der Tisch", "Ich stelle die Flasche auf des Tisch"], answer: 1, why: "stellen = حركة → Akkusativ: auf den Tisch." },
+      { id: "db1-4-h1", type: "mcq", tag: "wechsel", q: "أي جملة شكلها صح؟", options: ["Ich stelle die Flasche auf dem Tisch", "Ich stelle die Flasche auf den Tisch", "Ich stelle die Flasche auf der Tisch", "Ich stelle die Flasche auf des Tisch"], answer: 1, why: "stellen = حركة → Akkusativ: auf den Tisch." },
       { id: "db1-4-h2", type: "mcq", tag: "wechsel", q: "Wo ____ du? — Ich bin im Büro.", options: ["gehst", "bist", "legst", "fährst"], answer: 1, why: "Wo? بيسأل عن المكان الثابت، فالجواب بـ sein." },
       { id: "db1-4-h3", type: "write", tag: "wechsel", q: "اكمّل: Er hängt das Bild ____ Wand. (an + die)", accept: ["an die"], hint: "حركة → Akkusativ", why: "an die Wand." }
     ]
@@ -145,15 +145,15 @@
       { id: "db1-5-e3", type: "mcq", tag: "recap3", q: "Du ____ nicht rauchen. (ممنوع)", options: ["musst", "darfst", "willst", "magst"], answer: 1, why: "dürfen + nicht = ممنوع." },
       { id: "db1-5-e4", type: "mcq", tag: "recap3", q: "Ich bin ____ Büro.", options: ["ins", "im", "in den", "in die"], answer: 1, why: "مكان ثابت: im Büro." },
       { id: "db1-5-e5", type: "mcq", tag: "recap3", q: "Er ____ nach Berlin gefahren.", options: ["ist", "hat", "war", "hatte"], answer: 0, why: "fahren بـ sein في الـ Perfekt." },
-      { id: "db1-5-e6", type: "mcq", tag: "recap3", q: "Ich weiß nicht, ____ er kommt.", options: ["dass", "ob", "weil", "denn"], answer: 1, why: "سؤال غير مباشر → ob." },
+      { id: "db1-5-e6", type: "mcq", tag: "recap3", q: "Ich weiß nicht, ____ er heute kommt.", options: ["dass", "ob", "weil", "denn"], answer: 1, why: "سؤال غير مباشر → ob." },
       { id: "db1-5-w1", type: "write", tag: "recap3", q: "اكمّل: Wenn ich Zeit ____ , komme ich. (haben)", accept: ["habe"], hint: "الفعل آخر", why: "wenn ich Zeit habe." },
       { id: "db1-5-w2", type: "write", tag: "recap3", q: "اكمّل: Ich lege das Buch ____ Tisch. (auf + den)", accept: ["auf den"], hint: "حركة", why: "auf den Tisch." },
       { id: "db1-5-w3", type: "write", tag: "recap3", q: "اكتب «كان لازم أشتغل» (müssen، ich، ماضي)", accept: ["ich musste arbeiten"], hint: "musste + مصدر", why: "Ich musste arbeiten." }
     ],
     harder: [
-      { id: "db1-5-h1", type: "mcq", tag: "recap3", q: "أي جملة صح؟", options: ["Ich glaube, dass er hat Recht", "Ich glaube, dass er Recht hat", "Ich glaube, dass er Recht habe", "Ich glaube, er hat dass Recht"], answer: 1, why: "dass + الفعل آخر." },
-      { id: "db1-5-h2", type: "mcq", tag: "recap3", q: "أي جملة فيها غلطة؟", options: ["Ich musste gestern arbeiten", "Ich habe gestern gearbeitet", "Ich musste gestern gearbeitet", "Ich war gestern zu Hause"], answer: 2, why: "بعد المودال الفعل مصدر: arbeiten مش gearbeitet." },
-      { id: "db1-5-h3", type: "write", tag: "recap3", q: "اكمّل: …, weil ich früh ____ . (aufstehen)", accept: ["aufstehe"], hint: "الفعل كامل آخر الجملة", why: "weil ich früh aufstehe." }
+      { id: "db1-5-h1", type: "mcq", tag: "recap3", q: "اختار الجملة الصح:", options: ["Ich glaube, dass er hat Recht", "Ich glaube, dass er Recht hat", "Ich glaube, dass er Recht habe", "Ich glaube, er hat dass Recht"], answer: 1, why: "dass + الفعل آخر." },
+      { id: "db1-5-h2", type: "mcq", tag: "recap3", q: "أي جملة من دول فيها خطأ؟", options: ["Ich musste gestern arbeiten", "Ich habe gestern gearbeitet", "Ich musste gestern gearbeitet", "Ich war gestern zu Hause"], answer: 2, why: "بعد المودال الفعل مصدر: arbeiten مش gearbeitet." },
+      { id: "db1-5-h3", type: "write", tag: "recap3", q: "اكمّل: …, weil ich jeden Tag früh ____ . (aufstehen)", accept: ["aufstehe"], hint: "الفعل كامل آخر الجملة", why: "weil ich früh aufstehe." }
     ]
   });
 })();

@@ -64,7 +64,7 @@
       { tag: "recap", title: "ملخص A1 في سطر", text: "أصوات أنفية، أدوات le/la/l'، فعلين être و avoir، ونفي بـ ne … pas. دي البداية كلها." }
     ],
     exercises: [
-      { id: "fa1-5-e1", type: "mcq", tag: "recap", q: "أي كلمة فيها صوت أنفي؟", options: ["table", "bon", "porte", "rouge"], answer: 1, why: "bon فيها on الأنفية." },
+      { id: "fa1-5-e1", type: "mcq", tag: "recap", q: "أي كلمة فيها نطق أنفي؟", options: ["table", "bon", "porte", "rouge"], answer: 1, why: "bon فيها on الأنفية." },
       { id: "fa1-5-e2", type: "mcq", tag: "recap", q: "____ école est grande.", options: ["Le", "La", "L'", "Les"], answer: 2, why: "حذف إجباري قبل حرف العلة." },
       { id: "fa1-5-e3", type: "mcq", tag: "recap", q: "مع مديرك أول مرة تقول:", options: ["Salut, ça va ?", "Bonjour, comment allez-vous ?", "Hé toi", "Ça va ?"], answer: 1, why: "vous + bonjour مع الرسمي." },
       { id: "fa1-5-e4", type: "mcq", tag: "recap", q: "Elle ____ vingt ans.", options: ["est", "a", "sont", "as"], answer: 1, why: "السن بـ avoir: elle a vingt ans." },
@@ -76,8 +76,8 @@
     ],
     harder: [
       { id: "fa1-5-h1", type: "mcq", tag: "recap", q: "أي جملة فيها غلطة؟", options: ["Je suis à Paris", "J'ai faim", "Je suis faim", "Je n'ai pas faim"], answer: 2, why: "الصح j'ai faim." },
-      { id: "fa1-5-h2", type: "mcq", tag: "recap", q: "أي كلمة الحرف الأخير فيها بيتنطق؟", options: ["petit", "vous", "avec", "grand"], answer: 2, why: "avec من استثناءات CaReFuL." },
-      { id: "fa1-5-h3", type: "write", tag: "recap", q: "اكتب «اسمي» بالفرنسي (أول كلمتين)", accept: ["je m'appelle", "je mappelle", "je m appelle"], hint: "Je m'a…", why: "je m'appelle." }
+      { id: "fa1-5-h2", type: "mcq", tag: "recap", q: "أي كلمة آخر حرف فيها بيتنطق؟", options: ["petit", "vous", "avec", "grand"], answer: 2, why: "avec من استثناءات CaReFuL." },
+      { id: "fa1-5-h3", type: "write", tag: "recap", q: "اكتب «اسمي» بالفرنسي (كلمتين)", accept: ["je m'appelle", "je mappelle", "je m appelle"], hint: "Je m'a…", why: "je m'appelle." }
     ]
   });
 })();

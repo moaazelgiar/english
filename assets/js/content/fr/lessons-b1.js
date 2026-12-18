@@ -79,7 +79,7 @@
     ],
     harder: [
       { id: "fb1-3-h1", type: "mcq", tag: "yen", q: "Elle est fière de son travail → elle ____ est fière.", options: ["y", "en", "le", "la"], answer: 1, why: "fier de → en." },
-      { id: "fb1-3-h2", type: "mcq", tag: "yen", q: "أي جملة غلط؟", options: ["J'y vais", "J'en veux", "J'y pense", "J'en vais à Paris"], answer: 3, why: "aller à → y مش en." },
+      { id: "fb1-3-h2", type: "mcq", tag: "yen", q: "أي جملة من دول مكتوبة غلط؟", options: ["J'y vais", "J'en veux", "J'y pense", "J'en vais à Paris"], answer: 3, why: "aller à → y مش en." },
       { id: "fb1-3-h3", type: "write", tag: "yen", q: "اكمّل: Il ____ a beaucoup de monde ici.", accept: ["y"], hint: "il y a", why: "il y a." }
     ]
   });
@@ -108,7 +108,7 @@
     exercises: [
       { id: "fb1-4-e1", type: "mcq", tag: "si", q: "Si j'____ le temps, je viendrai.", options: ["ai", "aurai", "avais", "aurais"], answer: 0, why: "بعد si مفيش مستقبل: si j'ai." },
       { id: "fb1-4-e2", type: "mcq", tag: "si", q: "Si j'avais de l'argent, je ____.", options: ["voyage", "voyagerai", "voyagerais", "voyageais"], answer: 2, why: "si + imparfait → conditionnel." },
-      { id: "fb1-4-e3", type: "mcq", tag: "si", q: "أي جملة غلط؟", options: ["Si tu veux, on part", "Si tu voudras, on part", "Si tu voulais, on partirait", "S'il pleut, on reste"], answer: 1, why: "si + مستقبل غلط دايمًا." },
+      { id: "fb1-4-e3", type: "mcq", tag: "si", q: "أنهي جملة فيها الغلط؟", options: ["Si tu veux, on part", "Si tu voudras, on part", "Si tu voulais, on partirait", "S'il pleut, on reste"], answer: 1, why: "si + مستقبل غلط دايمًا." },
       { id: "fb1-4-e4", type: "mcq", tag: "si", q: "«لو كنت مكانك، كنت مشيت» إزاي؟", options: ["Si j'étais toi, je partirais", "Si je suis toi, je pars", "Si j'étais toi, je partirai", "Si je serais toi, je partirais"], answer: 0, why: "si + imparfait، والجواب conditionnel." },
       { id: "fb1-4-e5", type: "mcq", tag: "si", q: "S'il pleut, nous ____ à la maison.", options: ["restons", "resterons", "resterions", "restions"], answer: 1, why: "شرط واقعي: si + مضارع، والجواب مستقبل." },
       { id: "fb1-4-e6", type: "mcq", tag: "si", q: "Si elle étudiait plus, elle ____.", options: ["réussit", "réussira", "réussirait", "réussissait"], answer: 2, why: "si + imparfait → conditionnel: réussirait." },
@@ -117,7 +117,7 @@
       { id: "fb1-4-w3", type: "write", tag: "si", q: "اكتب «لو عايز» (si + vouloir، مضارع)", accept: ["si tu veux"], hint: "si + مضارع", why: "si tu veux." }
     ],
     harder: [
-      { id: "fb1-4-h1", type: "mcq", tag: "si", q: "أي جملة أصح؟", options: ["Si j'aurais le temps, je viendrai", "Si j'ai le temps, je viendrai", "Si j'aurai le temps, je viendrais", "Si j'avais le temps, je viendrai"], answer: 1, why: "si + مضارع، والجواب مستقبل." },
+      { id: "fb1-4-h1", type: "mcq", tag: "si", q: "أنهي جملة أصح؟", options: ["Si j'aurais le temps, je viendrai", "Si j'ai le temps, je viendrai", "Si j'aurai le temps, je viendrais", "Si j'avais le temps, je viendrai"], answer: 1, why: "si + مضارع، والجواب مستقبل." },
       { id: "fb1-4-h2", type: "mcq", tag: "si", q: "«لو كنت عرفت، كنت جيت» إزاي؟", options: ["Si j'avais su, je serais venu", "Si je savais, je venais", "Si j'ai su, je suis venu", "Si je saurais, je viendrais"], answer: 0, why: "plus-que-parfait + conditionnel passé." },
       { id: "fb1-4-h3", type: "write", tag: "si", q: "اكمّل: S'il ____ beau, nous sortirons. (faire، مضارع)", accept: ["fait"], hint: "مضارع", why: "s'il fait beau." }
     ]
@@ -151,7 +151,7 @@
       { id: "fb1-5-w3", type: "write", tag: "recap3", q: "اكتب «فيه» بالفرنسي", accept: ["il y a", "il ya", "ilya"], hint: "تعبير ثابت", why: "il y a." }
     ],
     harder: [
-      { id: "fb1-5-h1", type: "mcq", tag: "recap3", q: "أي جملة صح؟", options: ["Si j'aurai le temps, je viendrai", "Si j'ai le temps, je viendrai", "Si j'ai le temps, je viendrais", "Si j'aurais le temps, je viendrais"], answer: 1, why: "si + مضارع، والجواب مستقبل." },
+      { id: "fb1-5-h1", type: "mcq", tag: "recap3", q: "أي جملة مافيهاش غلطة؟", options: ["Si j'aurai le temps, je viendrai", "Si j'ai le temps, je viendrai", "Si j'ai le temps, je viendrais", "Si j'aurais le temps, je viendrais"], answer: 1, why: "si + مضارع، والجواب مستقبل." },
       { id: "fb1-5-h2", type: "mcq", tag: "recap3", q: "Il pleuvait quand je ____ de la maison.", options: ["suis sorti", "sortais", "sortirai", "sors"], answer: 0, why: "الحدث اللي قطع الخلفية → passé composé." },
       { id: "fb1-5-h3", type: "write", tag: "recap3", q: "اكمّل: Elle ____ fière de son travail. (en، مع être)", accept: ["en est"], hint: "en + est", why: "elle en est fière." }
     ]

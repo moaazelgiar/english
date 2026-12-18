@@ -39,7 +39,7 @@
       { id: "da2-3-w3", type: "write", tag: "trennbar", q: "اكتب «بيتصل» (anrufen مع er، مضارع)", accept: ["er ruft an"], hint: "الفعل تاني والبادئة آخر", why: "er ruft an." }
     ],
     harder: [
-      { id: "da2-3-h1", type: "mcq", tag: "trennbar", q: "أي جملة صح؟", options: ["Ich aufstehe um sechs", "Ich stehe um sechs auf", "Ich stehe auf um sechs", "Auf ich stehe um sechs"], answer: 1, why: "البادئة آخر الجملة." },
+      { id: "da2-3-h1", type: "mcq", tag: "trennbar", q: "أي جملة مكتوبة صح؟", options: ["Ich aufstehe um sechs", "Ich stehe um sechs auf", "Ich stehe auf um sechs", "Auf ich stehe um sechs"], answer: 1, why: "البادئة آخر الجملة." },
       { id: "da2-3-h2", type: "mcq", tag: "nebensatz", q: "…, weil ich früh ____ .", options: ["aufstehe", "stehe auf", "auf stehen", "stehe"], answer: 0, why: "في الجملة الثانوية الفعل بيرجع كامل آخر الجملة." },
       { id: "da2-3-h3", type: "write", tag: "perfekt", q: "اكمّل: Ich bin spät ____ . (zurückkommen)", accept: ["zurückgekommen", "zuruckgekommen"], hint: "ge بين البادئة والأصل", why: "zurückgekommen." }
     ]
@@ -78,7 +78,7 @@
       { id: "da2-4-w3", type: "write", tag: "perfekt", q: "اكتب «رحت البيت» (gehen، ich)", accept: ["ich bin nach hause gegangen", "ich bin gegangen"], hint: "sein + gegangen", why: "Ich bin nach Hause gegangen." }
     ],
     harder: [
-      { id: "da2-4-h1", type: "mcq", tag: "perfekt", q: "أي جملة صح؟", options: ["Ich habe nach Kairo gefahren", "Ich bin nach Kairo gefahren", "Ich bin nach Kairo gefahrt", "Ich habe nach Kairo gefahrt"], answer: 1, why: "fahren بـ sein + gefahren." },
+      { id: "da2-4-h1", type: "mcq", tag: "perfekt", q: "أنهي جملة صح؟", options: ["Ich habe nach Kairo gefahren", "Ich bin nach Kairo gefahren", "Ich bin nach Kairo gefahrt", "Ich habe nach Kairo gefahrt"], answer: 1, why: "fahren بـ sein + gefahren." },
       { id: "da2-4-h2", type: "mcq", tag: "perfekt", q: "Er ____ zu Hause geblieben.", options: ["hat", "ist", "sind", "war"], answer: 1, why: "bleiben بـ sein: er ist geblieben." },
       { id: "da2-4-h3", type: "write", tag: "perfekt", q: "اكمّل: Wir ____ gestern viel gelernt.", accept: ["haben"], hint: "lernen بـ haben", why: "wir haben gelernt." }
     ]
@@ -100,19 +100,19 @@
       { tag: "recap2", title: "ملخص A2 في سطر", text: "Akkusativ للفاعل التاني المباشر، Dativ للي بيحصل له، منفصلة آخر الجملة، وPerfekt بفعل مساعد + Partizip." }
     ],
     exercises: [
-      { id: "da2-5-e1", type: "mcq", tag: "recap2", q: "Ich sehe ____ Mann.", options: ["der", "den", "dem", "des"], answer: 1, why: "مفعول مباشر مذكر → den." },
-      { id: "da2-5-e2", type: "mcq", tag: "recap2", q: "Ich helfe ____ Frau.", options: ["die", "der", "den", "dem"], answer: 1, why: "helfen + Dativ مؤنث → der." },
+      { id: "da2-5-e1", type: "mcq", tag: "recap2", q: "Ich sehe ____ Mann jeden Tag.", options: ["der", "den", "dem", "des"], answer: 1, why: "مفعول مباشر مذكر → den." },
+      { id: "da2-5-e2", type: "mcq", tag: "recap2", q: "Ich helfe ____ Frau jeden Tag.", options: ["die", "der", "den", "dem"], answer: 1, why: "helfen + Dativ مؤنث → der." },
       { id: "da2-5-e3", type: "mcq", tag: "recap2", q: "Ich stehe um sechs Uhr ____ .", options: ["auf", "an", "aus", "ein"], answer: 0, why: "aufstehen." },
       { id: "da2-5-e4", type: "mcq", tag: "recap2", q: "Wir ____ nach Kairo gefahren.", options: ["haben", "sind", "hat", "waren"], answer: 1, why: "fahren بـ sein." },
       { id: "da2-5-e5", type: "mcq", tag: "recap2", q: "Er hat einen Kaffee ____ .", options: ["getrinkt", "getrunken", "trinken", "getranken"], answer: 1, why: "trinken → getrunken." },
-      { id: "da2-5-e6", type: "mcq", tag: "recap2", q: "Das ist für ____ Vater.", options: ["der", "den", "dem", "des"], answer: 1, why: "für + Akkusativ." },
+      { id: "da2-5-e6", type: "mcq", tag: "recap2", q: "Das Geschenk ist für ____ Vater.", options: ["der", "den", "dem", "des"], answer: 1, why: "für + Akkusativ." },
       { id: "da2-5-w1", type: "write", tag: "recap2", q: "اكمّل: Ich fahre mit ____ Bus. (der)", accept: ["dem"], hint: "mit + Dativ", why: "mit dem Bus." },
       { id: "da2-5-w2", type: "write", tag: "recap2", q: "اكمّل: Ich habe viel ____ . (arbeiten، Partizip)", accept: ["gearbeitet"], hint: "ge- + arbeit + et", why: "gearbeitet." },
       { id: "da2-5-w3", type: "write", tag: "recap2", q: "اكتب «قعدت في البيت» (bleiben، ich)", accept: ["ich bin zu hause geblieben", "ich bin geblieben"], hint: "bleiben بـ sein", why: "Ich bin zu Hause geblieben." }
     ],
     harder: [
-      { id: "da2-5-h1", type: "mcq", tag: "recap2", q: "أي جملة صح؟", options: ["Ich habe dem Kind geholfen", "Ich habe den Kind geholfen", "Ich habe das Kind geholfen", "Ich habe der Kind geholfen"], answer: 0, why: "helfen + Dativ، و Kind محايد → dem." },
-      { id: "da2-5-h2", type: "mcq", tag: "recap2", q: "أي جملة فيها غلطة؟", options: ["Ich bin früh aufgestanden", "Ich habe einen Film gesehen", "Ich bin mit dem Bus gefahren", "Ich habe nach Berlin gefahren"], answer: 3, why: "fahren فعل حركة → sein مش haben." },
+      { id: "da2-5-h1", type: "mcq", tag: "recap2", q: "أي جملة تعدّها صح؟", options: ["Ich habe dem Kind geholfen", "Ich habe den Kind geholfen", "Ich habe das Kind geholfen", "Ich habe der Kind geholfen"], answer: 0, why: "helfen + Dativ، و Kind محايد → dem." },
+      { id: "da2-5-h2", type: "mcq", tag: "recap2", q: "فين الجملة الغلط؟", options: ["Ich bin früh aufgestanden", "Ich habe einen Film gesehen", "Ich bin mit dem Bus gefahren", "Ich habe nach Berlin gefahren"], answer: 3, why: "fahren فعل حركة → sein مش haben." },
       { id: "da2-5-h3", type: "write", tag: "recap2", q: "اكمّل: Er gibt ____ Kindern die Bücher. (die)", accept: ["den"], hint: "جمع Dativ", why: "den Kindern." }
     ]
   });

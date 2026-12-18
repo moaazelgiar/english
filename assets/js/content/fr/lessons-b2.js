@@ -40,7 +40,7 @@
       { id: "fb2-1-w3", type: "write", tag: "subj", q: "اكمّل: Bien qu'il ____ tard, il travaille. (être، il)", accept: ["soit"], hint: "subjonctif de être", why: "bien qu'il soit." }
     ],
     harder: [
-      { id: "fb2-1-h1", type: "mcq", tag: "subj", q: "أي جملة صح؟", options: ["Je pense qu'il soit malade", "Je pense qu'il est malade", "Je doute qu'il est malade", "Il faut qu'il vient"], answer: 1, why: "penser (مثبت) بياخد مؤشر. أما الشك والضرورة فـ subjonctif." },
+      { id: "fb2-1-h1", type: "mcq", tag: "subj", q: "أي جملة مكتوبة صح؟", options: ["Je pense qu'il soit malade", "Je pense qu'il est malade", "Je doute qu'il est malade", "Il faut qu'il vient"], answer: 1, why: "penser (مثبت) بياخد مؤشر. أما الشك والضرورة فـ subjonctif." },
       { id: "fb2-1-h2", type: "mcq", tag: "subj", q: "Il est possible qu'elle ____ en retard. (être)", options: ["est", "soit", "sera", "serait"], answer: 1, why: "il est possible que = احتمال → subjonctif." },
       { id: "fb2-1-h3", type: "write", tag: "subj", q: "اكمّل: Je suis content que tu ____ là. (être)", accept: ["sois"], hint: "مشاعر → subjonctif", why: "que tu sois." }
     ]
@@ -70,7 +70,7 @@
     exercises: [
       { id: "fb2-2-e1", type: "mcq", tag: "passive", q: "La lettre ____ écrite hier.", options: ["a été", "est été", "a être", "était été"], answer: 0, why: "المجهول في الماضي: a été + اسم المفعول." },
       { id: "fb2-2-e2", type: "mcq", tag: "passive", q: "Les documents ____ envoyés demain.", options: ["seront", "serons", "sont été", "auront"], answer: 0, why: "مجهول في المستقبل: seront + envoyés (ومطابقة جمع)." },
-      { id: "fb2-2-e3", type: "mcq", tag: "accord", q: "Les fleurs ? Je les ai ____.", options: ["acheté", "achetée", "achetés", "achetées"], answer: 3, why: "المفعول (مؤنث جمع) قبل الفعل → achetées." },
+      { id: "fb2-2-e3", type: "mcq", tag: "accord", q: "Les fleurs ? Je les ai déjà ____.", options: ["acheté", "achetée", "achetés", "achetées"], answer: 3, why: "المفعول (مؤنث جمع) قبل الفعل → achetées." },
       { id: "fb2-2-e4", type: "mcq", tag: "accord", q: "J'ai ____ les livres.", options: ["lu", "lus", "lue", "lues"], answer: 0, why: "المفعول بعد الفعل → مفيش مطابقة." },
       { id: "fb2-2-e5", type: "mcq", tag: "passive", q: "Le français ____ dans beaucoup de pays.", options: ["parle", "est parlé", "a parlé", "parlait"], answer: 1, why: "المجهول في المضارع: est parlé." },
       { id: "fb2-2-e6", type: "mcq", tag: "passive", q: "«اتسرقت عجلتي» بالكلام اليومي إزاي؟", options: ["Mon vélo est volé", "On a volé mon vélo", "Mon vélo a volé", "Je vole mon vélo"], answer: 1, why: "on بديل طبيعي للمجهول في الكلام." },
@@ -79,8 +79,8 @@
       { id: "fb2-2-w3", type: "write", tag: "passive", q: "اكتب «بيتبعت» (envoyer، il، مجهول مضارع)", accept: ["il est envoyé", "il est envoye"], hint: "être + اسم المفعول", why: "il est envoyé." }
     ],
     harder: [
-      { id: "fb2-2-h1", type: "mcq", tag: "accord", q: "أي جملة صح؟", options: ["Les lettres que j'ai écrit", "Les lettres que j'ai écrites", "Les lettres que j'ai écrite", "Les lettres que j'ai écrits"], answer: 1, why: "المفعول (مؤنث جمع) قبل الفعل → écrites." },
-      { id: "fb2-2-h2", type: "mcq", tag: "passive", q: "أي جملة فيها غلطة؟", options: ["Le journal est lu par tout le monde", "Les portes ont été fermées", "La maison a été construite", "Les documents ont été envoyer"], answer: 3, why: "الصح envoyés — اسم المفعول مش المصدر." },
+      { id: "fb2-2-h1", type: "mcq", tag: "accord", q: "أنهي جملة صح؟", options: ["Les lettres que j'ai écrit", "Les lettres que j'ai écrites", "Les lettres que j'ai écrite", "Les lettres que j'ai écrits"], answer: 1, why: "المفعول (مؤنث جمع) قبل الفعل → écrites." },
+      { id: "fb2-2-h2", type: "mcq", tag: "passive", q: "أي جملة مكتوبة غلط؟", options: ["Le journal est lu par tout le monde", "Les portes ont été fermées", "La maison a été construite", "Les documents ont été envoyer"], answer: 3, why: "الصح envoyés — اسم المفعول مش المصدر." },
       { id: "fb2-2-h3", type: "write", tag: "accord", q: "اكمّل: Les photos que j'ai ____ . (prendre)", accept: ["prises"], hint: "مؤنث جمع قبل الفعل", why: "les photos que j'ai prises." }
     ]
   });
@@ -150,7 +150,7 @@
       { id: "fb2-4-e2", type: "mcq", tag: "rel", q: "La table sur ____ je travaille est vieille.", options: ["lequel", "laquelle", "dont", "que"], answer: 1, why: "sur + table (مؤنث) → laquelle." },
       { id: "fb2-4-e3", type: "mcq", tag: "rel", q: "Le problème ____ je pense est sérieux.", options: ["dont", "auquel", "que", "lequel"], answer: 1, why: "penser à → auquel." },
       { id: "fb2-4-e4", type: "mcq", tag: "rel", q: "C'est la personne ____ je me souviens.", options: ["que", "dont", "laquelle", "auquel"], answer: 1, why: "se souvenir de → dont." },
-      { id: "fb2-4-e5", type: "mcq", tag: "rel", q: "أي جملة غلط؟", options: ["Le livre dont je parle", "La ville où j'habite", "Le projet auquel il participe", "Le livre dont je parle de lui"], answer: 3, why: "dont كافية، والتكرار بـ de lui غلط." },
+      { id: "fb2-4-e5", type: "mcq", tag: "rel", q: "اختار الجملة الغلط:", options: ["Le livre dont je parle", "La ville où j'habite", "Le projet auquel il participe", "Le livre dont je parle de lui"], answer: 3, why: "dont كافية، والتكرار بـ de lui غلط." },
       { id: "fb2-4-e6", type: "mcq", tag: "rel", q: "Les amis avec ____ je voyage sont gentils.", options: ["lesquels", "lesquelles", "dont", "que"], answer: 0, why: "avec + جمع مذكر → lesquels." },
       { id: "fb2-4-w1", type: "write", tag: "rel", q: "اكمّل: Le projet ____ il est fier est ambitieux. (être fier de)", accept: ["dont"], hint: "de", why: "dont." },
       { id: "fb2-4-w2", type: "write", tag: "rel", q: "اكمّل: La question à ____ je réponds est difficile. (question)", accept: ["laquelle"], hint: "à + مؤنث", why: "à laquelle." },
@@ -191,7 +191,7 @@
       { id: "fb2-5-w3", type: "write", tag: "recap4", q: "اكتب «قالت إنها كانت تعبانة» (elle، imparfait)", accept: ["elle a dit qu'elle était fatiguée", "elle a dit qu'elle etait fatiguee"], hint: "que + imparfait", why: "elle a dit qu'elle était fatiguée." }
     ],
     harder: [
-      { id: "fb2-5-h1", type: "mcq", tag: "recap4", q: "أي جملة صح؟", options: ["Je pense qu'il soit malade", "Je ne pense pas qu'il soit malade", "Je ne pense pas qu'il est malade", "Il faut qu'il vient"], answer: 1, why: "النفي بيفتح الشك → subjonctif." },
+      { id: "fb2-5-h1", type: "mcq", tag: "recap4", q: "أي جملة تعدّها صح؟", options: ["Je pense qu'il soit malade", "Je ne pense pas qu'il soit malade", "Je ne pense pas qu'il est malade", "Il faut qu'il vient"], answer: 1, why: "النفي بيفتح الشك → subjonctif." },
       { id: "fb2-5-h2", type: "mcq", tag: "recap4", q: "Les fleurs que j'ai ____ sont belles.", options: ["acheté", "achetées", "achetés", "achetée"], answer: 1, why: "مؤنث جمع قبل الفعل → achetées." },
       { id: "fb2-5-h3", type: "write", tag: "recap4", q: "اكمّل: Il m'a dit ____ ne pas partir.", accept: ["de"], hint: "أمر منفي غير مباشر", why: "de ne pas partir." }
     ]

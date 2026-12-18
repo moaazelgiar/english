@@ -38,7 +38,7 @@
       { id: "sa2-1-w3", type: "write", tag: "indefinido", q: "اكتب «أكلت» (comer، أنا، ماضي)", accept: ["comí", "comi"], hint: "-er → í", why: "comí." }
     ],
     harder: [
-      { id: "sa2-1-h1", type: "mcq", tag: "indefinido", q: "أي جملة صح؟", options: ["Ayer he comido pizza", "Ayer comí pizza", "Ayer como pizza", "Ayer comía siempre pizza"], answer: 1, why: "مع ayer بنستخدم indefinido في إسبانيا." },
+      { id: "sa2-1-h1", type: "mcq", tag: "indefinido", q: "أي جملة من دول صح؟", options: ["Ayer he comido pizza", "Ayer comí pizza", "Ayer como pizza", "Ayer comía siempre pizza"], answer: 1, why: "مع ayer بنستخدم indefinido في إسبانيا." },
       { id: "sa2-1-h2", type: "mcq", tag: "indefinido", q: "pretérito من tener (yo)؟", options: ["tuve", "tenía", "tengo", "tendré"], answer: 0, why: "tener → tuve." },
       { id: "sa2-1-h3", type: "write", tag: "indefinido", q: "اكمّل: Ella ____ en casa ayer. (estar)", accept: ["estuvo"], hint: "estar → estuvo", why: "estuvo." }
     ]
@@ -77,7 +77,7 @@
       { id: "sa2-2-w3", type: "write", tag: "reflexivo", q: "اكتب «بصحى» (despertarse، أنا)", accept: ["me despierto"], hint: "me + despierto", why: "me despierto." }
     ],
     harder: [
-      { id: "sa2-2-h1", type: "mcq", tag: "reflexivo", q: "أي جملة صح؟", options: ["Yo me levanto a las siete", "Yo levanto me a las siete", "Me yo levanto a las siete", "Yo me levantar a las siete"], answer: 0, why: "الضمير قبل الفعل المصرف." },
+      { id: "sa2-2-h1", type: "mcq", tag: "reflexivo", q: "أي جملة سليمة؟", options: ["Yo me levanto a las siete", "Yo levanto me a las siete", "Me yo levanto a las siete", "Yo me levantar a las siete"], answer: 0, why: "الضمير قبل الفعل المصرف." },
       { id: "sa2-2-h2", type: "mcq", tag: "reflexivo", q: "¿Vosotros ____ acostáis tarde?", options: ["os", "se", "nos", "te"], answer: 0, why: "vosotros → os." },
       { id: "sa2-2-h3", type: "write", tag: "reflexivo", q: "اكمّل: Nosotros ____ vestimos rápido. (vestirse)", accept: ["nos"], hint: "ضمير nosotros", why: "nos vestimos." }
     ]
@@ -116,7 +116,7 @@
       { id: "sa2-3-w3", type: "write", tag: "gustar", q: "اكتب «بحب الكتب»", accept: ["me gustan los libros"], hint: "جمع", why: "Me gustan los libros." }
     ],
     harder: [
-      { id: "sa2-3-h1", type: "mcq", tag: "gustar", q: "أي جملة صح؟", options: ["Yo gusto el café", "Me gusta el café", "Me gusto el café", "Yo me gusta el café"], answer: 1, why: "gustar بيتبع الشيء، والضمير me." },
+      { id: "sa2-3-h1", type: "mcq", tag: "gustar", q: "أي جملة مافيهاش غلطة؟", options: ["Yo gusto el café", "Me gusta el café", "Me gusto el café", "Yo me gusta el café"], answer: 1, why: "gustar بيتبع الشيء، والضمير me." },
       { id: "sa2-3-h2", type: "mcq", tag: "gustar", q: "A ellos ____ los deportes.", options: ["les gusta", "les gustan", "le gustan", "se gustan"], answer: 1, why: "ellos → les، والرياضات جمع → gustan." },
       { id: "sa2-3-h3", type: "write", tag: "gustar", q: "اكمّل: Me ____ las películas. (gustar)", accept: ["gustan"], hint: "جمع", why: "me gustan las películas." }
     ]
@@ -155,7 +155,7 @@
       { id: "sa2-4-w3", type: "write", tag: "por-para", q: "اكتب «عشان كده» بالإسباني (تعبير ثابت)", accept: ["por eso"], hint: "por + …", why: "por eso." }
     ],
     harder: [
-      { id: "sa2-4-h1", type: "mcq", tag: "por-para", q: "أي جملة صح؟", options: ["Estudio por trabajar en España", "Estudio para trabajar en España", "Gracias para tu ayuda", "Este regalo es por ti"], answer: 1, why: "الهدف بـ para." },
+      { id: "sa2-4-h1", type: "mcq", tag: "por-para", q: "أي جملة مكتوبة صح؟", options: ["Estudio por trabajar en España", "Estudio para trabajar en España", "Gracias para tu ayuda", "Este regalo es por ti"], answer: 1, why: "الهدف بـ para." },
       { id: "sa2-4-h2", type: "mcq", tag: "por-para", q: "Estudié ____ tres horas.", options: ["por", "para", "de", "en"], answer: 0, why: "المدة → por." },
       { id: "sa2-4-h3", type: "write", tag: "por-para", q: "اكمّل: ¿____ qué estudias español? (السبب)", accept: ["por"], hint: "سبب", why: "¿por qué?" }
     ]
@@ -179,18 +179,18 @@
     ],
     exercises: [
       { id: "sa2-5-e1", type: "mcq", tag: "recap2", q: "Ayer ____ al cine. (ir)", options: ["fui", "voy", "iba", "iré"], answer: 0, why: "ir → fui." },
-      { id: "sa2-5-e2", type: "mcq", tag: "recap2", q: "Me ____ los libros.", options: ["gusta", "gustan", "gusto", "gustas"], answer: 1, why: "جمع → gustan." },
-      { id: "sa2-5-e3", type: "mcq", tag: "recap2", q: "Este regalo es ____ ti.", options: ["por", "para", "de", "a"], answer: 1, why: "المستفيد → para." },
-      { id: "sa2-5-e4", type: "mcq", tag: "recap2", q: "____ levanto a las siete.", options: ["Me", "Te", "Se", "Nos"], answer: 0, why: "me levanto." },
-      { id: "sa2-5-e5", type: "mcq", tag: "recap2", q: "Gracias ____ tu ayuda.", options: ["por", "para", "de", "en"], answer: 0, why: "السبب → por." },
+      { id: "sa2-5-e2", type: "mcq", tag: "recap2", q: "Me ____ mucho los libros de historia.", options: ["gusta", "gustan", "gusto", "gustas"], answer: 1, why: "جمع → gustan." },
+      { id: "sa2-5-e3", type: "mcq", tag: "recap2", q: "Compré este regalo ____ ti.", options: ["por", "para", "de", "a"], answer: 1, why: "المستفيد → para." },
+      { id: "sa2-5-e4", type: "mcq", tag: "recap2", q: "____ levanto temprano todos los días.", options: ["Me", "Te", "Se", "Nos"], answer: 0, why: "me levanto." },
+      { id: "sa2-5-e5", type: "mcq", tag: "recap2", q: "Gracias ____ todo tu apoyo.", options: ["por", "para", "de", "en"], answer: 0, why: "السبب → por." },
       { id: "sa2-5-e6", type: "mcq", tag: "recap2", q: "pretérito من hacer (ellos)؟", options: ["hicieron", "hacen", "hacían", "harán"], answer: 0, why: "hacer → hicieron." },
       { id: "sa2-5-w1", type: "write", tag: "recap2", q: "اكمّل: Anoche ____ una película. (ver، أنا)", accept: ["vi"], hint: "ver → vi", why: "vi una película." },
       { id: "sa2-5-w2", type: "write", tag: "recap2", q: "اكمّل: Ella ____ ducha por la mañana. (ducharse)", accept: ["se"], hint: "ضمير ella", why: "se ducha." },
-      { id: "sa2-5-w3", type: "write", tag: "recap2", q: "اكمّل: Me ____ las películas. (gustar)", accept: ["gustan"], hint: "جمع", why: "me gustan." }
+      { id: "sa2-5-w3", type: "write", tag: "recap2", q: "اكمّل: A mí me ____ las películas españolas. (gustar)", accept: ["gustan"], hint: "جمع", why: "me gustan." }
     ],
     harder: [
-      { id: "sa2-5-h1", type: "mcq", tag: "recap2", q: "أي جملة صح؟", options: ["Yo gusto el café", "Me gusta el café", "Me gusto el café", "Yo me gusta el café"], answer: 1, why: "gustar بالمقلوب." },
-      { id: "sa2-5-h2", type: "mcq", tag: "recap2", q: "أي جملة فيها غلطة؟", options: ["Me duele la cabeza", "Me gustan los libros", "Estudio por trabajar en España", "Ayer comí pizza"], answer: 2, why: "الهدف بـ para: estudio para trabajar." },
+      { id: "sa2-5-h1", type: "mcq", tag: "recap2", q: "أنهي جملة صح؟", options: ["Yo gusto el café", "Me gusta el café", "Me gusto el café", "Yo me gusta el café"], answer: 1, why: "gustar بالمقلوب." },
+      { id: "sa2-5-h2", type: "mcq", tag: "recap2", q: "أي جملة فيها الغلط؟", options: ["Me duele la cabeza", "Me gustan los libros", "Estudio por trabajar en España", "Ayer comí pizza"], answer: 2, why: "الهدف بـ para: estudio para trabajar." },
       { id: "sa2-5-h3", type: "write", tag: "recap2", q: "اكمّل: Nosotros ____ acostamos tarde. (acostarse)", accept: ["nos"], hint: "ضمير nosotros", why: "nos acostamos." }
     ]
   });

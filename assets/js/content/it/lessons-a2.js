@@ -157,7 +157,7 @@
     ],
     harder: [
       { id: "ia2-4-h1", type: "mcq", tag: "pronomi", q: "Le lettere? Le ho ____.", options: ["letto", "letta", "letti", "lette"], answer: 3, why: "المفعول (جمع مؤنث) قبل الفعل → lette." },
-      { id: "ia2-4-h2", type: "mcq", tag: "pronomi", q: "أي جملة فيها غلطة؟", options: ["Gli ho parlato", "Le ho parlato", "Gli ho dato il libro", "Gli lo ho dato"], answer: 3, why: "الصح: glielo ho dato." },
+      { id: "ia2-4-h2", type: "mcq", tag: "pronomi", q: "أي جملة فيها الغلط؟", options: ["Gli ho parlato", "Le ho parlato", "Gli ho dato il libro", "Gli lo ho dato"], answer: 3, why: "الصح: glielo ho dato." },
       { id: "ia2-4-h3", type: "write", tag: "pronomi", q: "اكمّل: ____ dico a lei. (أقولها لها)", accept: ["gliela"], hint: "le + la", why: "gliela dico." }
     ]
   });
@@ -181,16 +181,16 @@
     exercises: [
       { id: "ia2-5-e1", type: "mcq", tag: "recap2", q: "Siamo ____ al cinema ieri. (andare)", options: ["andato", "andati", "andato/i حسب الجنس", "andare"], answer: 1, why: "جمع → andati (أو andate لو كلهن بنات)." },
       { id: "ia2-5-e2", type: "mcq", tag: "recap2", q: "Lei ha ____ una pizza. (mangiare)", options: ["mangiato", "mangiata", "mangiati", "mangiare"], answer: 0, why: "مع avere مفيش مطابقة." },
-      { id: "ia2-5-e3", type: "mcq", tag: "recap2", q: "Vado ____ cinema.", options: ["al", "a il", "alla", "ai"], answer: 0, why: "a + il = al." },
+      { id: "ia2-5-e3", type: "mcq", tag: "recap2", q: "Andiamo ____ cinema stasera.", options: ["al", "a il", "alla", "ai"], answer: 0, why: "a + il = al." },
       { id: "ia2-5-e4", type: "mcq", tag: "recap2", q: "«بشوفه» إزاي؟", options: ["Lo vedo", "Gli vedo", "La vedo", "Le vedo"], answer: 0, why: "مفعول مباشر مذكر → lo." },
       { id: "ia2-5-e5", type: "mcq", tag: "recap2", q: "Sono ____ tardi. (arrivare، هي)", options: ["arrivato", "arrivata", "arrivati", "arrivate"], answer: 1, why: "مؤنث مفرد: arrivata." },
       { id: "ia2-5-e6", type: "mcq", tag: "recap2", q: "«قُلت له» إزاي؟", options: ["Gli ho detto", "Lo ho detto", "Le ho detto", "Gli ho ditto"], answer: 0, why: "gli + ho detto." },
       { id: "ia2-5-w1", type: "write", tag: "recap2", q: "اكمّل: Ho ____ il lavoro. (finire)", accept: ["finito"], hint: "-ire → -ito", why: "ho finito." },
       { id: "ia2-5-w2", type: "write", tag: "recap2", q: "اكمّل: Lei è ____ . (partire)", accept: ["partita"], hint: "مؤنث", why: "è partita." },
-      { id: "ia2-5-w3", type: "write", tag: "recap2", q: "اكمّل: Il libro è ____ tavolo. (su + il)", accept: ["sul"], hint: "su + il", why: "sul tavolo." }
+      { id: "ia2-5-w3", type: "write", tag: "recap2", q: "اكمّل: I libri sono ____ tavolo. (su + il)", accept: ["sul"], hint: "su + il", why: "sul tavolo." }
     ],
     harder: [
-      { id: "ia2-5-h1", type: "mcq", tag: "recap2", q: "أي جملة صح؟", options: ["Lei ha andata al cinema", "Lei è andata al cinema", "Lei è andato al cinema", "Lei ha andato al cinema"], answer: 1, why: "andare بـ essere + مطابقة." },
+      { id: "ia2-5-h1", type: "mcq", tag: "recap2", q: "أي جملة من دول صح؟", options: ["Lei ha andata al cinema", "Lei è andata al cinema", "Lei è andato al cinema", "Lei ha andato al cinema"], answer: 1, why: "andare بـ essere + مطابقة." },
       { id: "ia2-5-h2", type: "mcq", tag: "recap2", q: "Le mele? Le ho ____.", options: ["comprato", "comprata", "comprati", "comprate"], answer: 3, why: "جمع مؤنث قبل الفعل → comprate." },
       { id: "ia2-5-h3", type: "write", tag: "recap2", q: "اكمّل: ____ ho parlato ieri. (لهم)", accept: ["gli"], hint: "جمع غير مباشر", why: "gli ho parlato." }
     ]

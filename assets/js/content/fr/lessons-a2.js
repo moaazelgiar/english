@@ -40,7 +40,7 @@
     ],
     harder: [
       { id: "fa2-1-h1", type: "mcq", tag: "spelling", q: "الصيغة الصح مع nous من commencer؟", options: ["nous commencons", "nous commençons", "nous commençcons", "nous commençonss"], answer: 1, why: "الـ c بتبقى ç قبل o: nous commençons." },
-      { id: "fa2-1-h2", type: "mcq", tag: "er", q: "أي جملة فيها غلطة؟", options: ["Je parle français", "Tu parles français", "Il parlent français", "Nous parlons français"], answer: 2, why: "مع il النهاية -e: il parle." },
+      { id: "fa2-1-h2", type: "mcq", tag: "er", q: "أي جملة فيها الغلط؟", options: ["Je parle français", "Tu parles français", "Il parlent français", "Nous parlons français"], answer: 2, why: "مع il النهاية -e: il parle." },
       { id: "fa2-1-h3", type: "write", tag: "er", q: "اكتب «هم بيحبوا» (aimer مع ils)", accept: ["ils aiment", "elles aiment"], hint: "نهاية ils", why: "ils aiment، والـ ent ساكتة." }
     ]
   });
@@ -79,7 +79,7 @@
     ],
     harder: [
       { id: "fa2-2-h1", type: "mcq", tag: "pc", q: "فين مكان déjà في الجملة؟", options: ["J'ai déjà mangé", "J'ai mangé déjà", "Déjà j'ai mangé", "J'ai mangé déjà pas"], answer: 0, why: "الظرف بيقف بين avoir والمفعول." },
-      { id: "fa2-2-h2", type: "mcq", tag: "pc", q: "أي جملة غلط؟", options: ["J'ai bu de l'eau", "Il a écrit une lettre", "Nous avons prendu le bus", "Elle a fait ses devoirs"], answer: 2, why: "الصح: nous avons pris." },
+      { id: "fa2-2-h2", type: "mcq", tag: "pc", q: "فين الغلط في الجمل دي؟", options: ["J'ai bu de l'eau", "Il a écrit une lettre", "Nous avons prendu le bus", "Elle a fait ses devoirs"], answer: 2, why: "الصح: nous avons pris." },
       { id: "fa2-2-h3", type: "write", tag: "pc", q: "اكتب «هو شاف» (voir مع il)", accept: ["il a vu"], hint: "voir → vu", why: "il a vu." }
     ]
   });
@@ -117,7 +117,7 @@
       { id: "fa2-3-w3", type: "write", tag: "accord", q: "اكتب «هما (مؤنث) وصلوا» (arriver)", accept: ["elles sont arrivées", "elles sont arrivees"], hint: "مطابقة كاملة", why: "elles sont arrivées." }
     ],
     harder: [
-      { id: "fa2-3-h1", type: "mcq", tag: "accord", q: "أي جملة صح؟", options: ["Elle a allée au marché", "Elle est allée au marché", "Elle est allé au marché", "Elle a allé au marché"], answer: 1, why: "aller بـ être + مطابقة: elle est allée." },
+      { id: "fa2-3-h1", type: "mcq", tag: "accord", q: "أي جملة من دول صح؟", options: ["Elle a allée au marché", "Elle est allée au marché", "Elle est allé au marché", "Elle a allé au marché"], answer: 1, why: "aller بـ être + مطابقة: elle est allée." },
       { id: "fa2-3-h2", type: "mcq", tag: "accord", q: "«البنتين ولدوا سنة ٢٠٠٠» — إيه الصح؟", options: ["Elles sont nées en 2000", "Elles sont né en 2000", "Elles ont nées en 2000", "Elles est nées en 2000"], answer: 0, why: "naître بـ être + مطابقة جمع مؤنث: nées." },
       { id: "fa2-3-h3", type: "write", tag: "accord", q: "اكتب «احنا (ولاد وبنات) قعدنا» (rester)", accept: ["nous sommes restés", "nous sommes restes"], hint: "جمع فيه مذكر → -s", why: "nous sommes restés." }
     ]
