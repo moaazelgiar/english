@@ -235,11 +235,60 @@
     window.scrollTo(0, 0);
   }
 
+  /* سطر اللغات الجاهزة: لو كل اللغات المسجّلة جاهزة، مفيش داعي نقول إن فيه
+     لغات بتتفتح واحدة واحدة — الكلام ده بيبقى صح بس لما فيه لغة لسه بتتجهّز. */
+  function langsLine() {
+    var all = (App.lang.list || []);
+    var names = App.lang.readyNames().join(" و") || "الإنجليزية";
+    var pending = all.filter(function (l) { return App.lang.stateOf(l) !== "ready"; });
+    if (!pending.length) return "اللغات كلها جاهزة بالكامل.";
+    return names + " جاهزة بالكامل. باقي اللغات بتتفتح واحدة واحدة.";
+  }
+
   function go(hash) { location.hash = hash; }
 
+  /* لو data.js ما اتحمّلش لأي سبب (404 في لحظة النشر، كاش بايظ، نت قطع)،
+     بنحاول نحمّله مرة تانية بكسر كاش، ولو فشل بنقول للمستخدم بدل شاشة فاضية. */
+  var dataLoad = null;   /* محاولة تحميل واحدة بس، حتى لو الإقلاع اتنادى مرتين */
+  function loadData() {
+    if (dataLoad) return dataLoad;
+    dataLoad = new Promise(function (resolve, reject) {
+      var s = document.createElement("script");
+      s.src = "assets/js/data.js?v=" + Date.now();
+      s.onload = function () {
+        if (App.data && typeof App.data.init === "function") resolve();
+        else reject(new Error("data.js loaded but App.data missing"));
+      };
+      s.onerror = function () { reject(new Error("data.js failed to load")); };
+      document.head.appendChild(s);
+    });
+    return dataLoad;
+  }
+
+  function bootError() {
+    var host = document.getElementById("app") || document.body;
+    host.innerHTML =
+      '<div style="max-width:520px;margin:16vh auto;padding:24px;text-align:center">' +
+        '<h1 style="font-size:20px;margin:0 0 10px">الصفحة ما فتحتش صح</h1>' +
+        '<p style="line-height:1.9;color:#666">ملف بيانات التطبيق مالوش وصول دلوقتي. اضغط تحديث وجرّب تاني — تقدمك محفوظ على جهازك ومش هيضيع.</p>' +
+        '<button id="bootRetry" style="margin-top:16px;padding:12px 22px;border-radius:12px;border:0;background:#0f5c56;color:#fff;font:inherit;cursor:pointer">حدّث الصفحة</button>' +
+      "</div>";
+    var btn = document.getElementById("bootRetry");
+    if (btn) btn.onclick = function () { location.reload(); };
+  }
+
   /* ---------------- الإقلاع ---------------- */
+  var booted = false;
   async function boot() {
-    await App.data.init();
+    if (booted) return;   /* إقلاع واحد بس */
+    booted = true;
+    try {
+      if (!App.data || typeof App.data.init !== "function") await loadData();
+      await App.data.init();
+    } catch (e) {
+      bootError();
+      return;
+    }
     P = App.data.profile;
     if (!P.month.goal) P.month.goal = 0;
     App.content.capture();
@@ -319,7 +368,10 @@
   }
 
   App.langGate = langGate;
-  App.ui = { icon: icon, esc: esc, mix: mix, toast: toast, modal: modal, closeModal: closeModal, plural: plural };
+  /* أرقام عربية-هندية للعرض جوه نص عربي */
+  function arNum(n) { return String(n).replace(/[0-9]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[+d]; }); }
+
+  App.ui = { icon: icon, esc: esc, mix: mix, toast: toast, modal: modal, closeModal: closeModal, plural: plural, arNum: arNum, langsLine: langsLine };
   App.profile = profile;
   App.notify = notify;
   App.levelOf = levelOf;
