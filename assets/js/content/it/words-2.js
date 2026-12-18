@@ -6,7 +6,7 @@
   var IT = (RAW.it = RAW.it || {});
   var W = (IT.words = IT.words || []);
 
-  W.push({ t: "٥٠١–٥٥٠: السفر والطبيعة", w: [
+  W.push({ t: "٥٠١ إلى ٥٥٠: السفر والطبيعة", w: [
     ["il viaggio", "السفر"], ["la vacanza", "الأجازة"], ["il turismo", "السياحة"], ["il turista", "السائح"], ["la valigia", "الشنطة"],
     ["il passaporto", "الباسبور"], ["il visto", "التأشيرة"], ["la frontiera", "الحدود"], ["il paese straniero", "البلد الأجنبي"], ["l'estero", "الخارج"],
     ["il mare", "البحر"], ["la spiaggia", "الشط"], ["la sabbia", "الرمل"], ["la montagna", "الجبل"], ["la foresta", "الغابة"],
@@ -19,7 +19,7 @@
     ["prenotare", "يحجز"], ["l'alloggio", "مكان الإقامة"], ["il panorama", "المنظر"], ["bellissimo", "رائع"], ["i dintorni", "المحيط"]
   ]});
 
-  W.push({ t: "٥٥١–٦٠٠: المشاعر والصفات", w: [
+  W.push({ t: "٥٥١ إلى ٦٠٠: المشاعر والصفات", w: [
     ["felice", "مبسوط"], ["triste", "زعلان"], ["contento", "راضي"], ["arrabbiato", "غضبان"], ["stanco morto", "تعبان خالص"],
     ["calmo", "هادي"], ["nervoso", "متوتر"], ["preoccupato", "قلقان"], ["sorpreso", "متفاجئ"], ["orgoglioso", "فخور"],
     ["timido", "خجول"], ["divertente", "مضحك"], ["serio", "جاد"], ["gentile", "لطيف"], ["cattivo", "وحش"],
@@ -32,7 +32,7 @@
     ["la paura", "الخوف"], ["la gioia", "الفرحة"], ["la rabbia", "الغضب"], ["la speranza", "الأمل"], ["la preoccupazione", "القلق"]
   ]});
 
-  W.push({ t: "٦٠١–٦٥٠: أفعال أرقى للكلام الجاد", w: [
+  W.push({ t: "٦٠١ إلى ٦٥٠: أفعال أرقى للكلام الجاد", w: [
     ["descrivere", "يوصف"], ["raccontare", "يحكي"], ["annunciare", "يعلن"], ["avvertire", "يحذّر"], ["consigliare", "ينصح"],
     ["proporre", "يقترح"], ["accettare", "يقبل"], ["rifiutare", "يرفض"], ["esitare", "يتردد"], ["decidere", "يقرر"],
     ["scegliere", "يختار"], ["cambiare", "يغيّر"], ["migliorare", "يحسّن"], ["riuscire", "ينجح"], ["fallire", "يفشل"],
@@ -45,7 +45,7 @@
     ["lasciare", "يسيب"], ["rientrare", "يرجع للبيت"], ["organizzare", "ينظم"], ["programmare", "يخطط"], ["controllare", "يفحص"]
   ]});
 
-  W.push({ t: "٦٥١–٧٠٠: المجتمع والأخبار", w: [
+  W.push({ t: "٦٥١ إلى ٧٠٠: المجتمع والأخبار", w: [
     ["la società", "المجتمع"], ["il governo", "الحكومة"], ["la legge", "القانون"], ["il diritto", "الحق"], ["la giustizia", "العدالة"],
     ["il carcere", "السجن"], ["il giudice", "القاضي"], ["le elezioni", "الانتخابات"], ["il referendum", "الاستفتاء"], ["il cittadino", "المواطن"],
     ["la libertà", "الحرية"], ["l'uguaglianza", "المساواة"], ["la pace", "السلام"], ["la guerra", "الحرب"], ["il conflitto", "الصراع"],
@@ -58,7 +58,7 @@
     ["falso", "غلط"], ["pericoloso", "خطير"], ["pubblico", "عام"], ["privato", "خاص"], ["la maggioranza", "الأغلبية"]
   ]});
 
-  W.push({ t: "٧٠١–٧٥٠: التكنولوجيا والإنترنت", w: [
+  W.push({ t: "٧٠١ إلى ٧٥٠: التكنولوجيا والإنترنت", w: [
     ["il computer", "الكمبيوتر"], ["il telefono", "التليفون"], ["il cellulare", "الموبايل"], ["lo schermo", "الشاشة"], ["la tastiera", "الكيبورد"],
     ["il mouse", "الماوس"], ["il file", "الملف"], ["la cartella", "الفولدر"], ["il programma", "البرنامج"], ["l'applicazione", "التطبيق"],
     ["il sito", "الموقع"], ["la pagina web", "صفحة الويب"], ["il link", "اللينك"], ["l'account", "الحساب"], ["la password", "الباسورد"],
@@ -71,7 +71,7 @@
     ["il profilo", "البروفايل"], ["il commento", "التعليق"], ["i dati", "البيانات"], ["la sicurezza", "الأمان"], ["il virus", "الفيروس"]
   ]});
 
-  W.push({ t: "٧٥١–٨٠٠: الروتين والمناسبات", w: [
+  W.push({ t: "٧٥١ إلى ٨٠٠: الروتين والمناسبات", w: [
     ["svegliarsi", "يصحى من النوم"], ["farsi la doccia", "يستحمى"], ["vestirsi", "يلبس"], ["prepararsi", "يجهز نفسه"], ["fare colazione", "يفطر"],
     ["andare al lavoro", "يروح الشغل"], ["pranzare", "يتغدى"], ["tornare a casa", "يرجع البيت"], ["cenare", "يتعشى"], ["andare a letto", "ينام"],
     ["addormentarsi", "يغرق في النوم"], ["sbrigarsi", "يستعجل"], ["smettere", "يبطل"], ["continuare", "يكمل"], ["ripetere", "يكرر"],
@@ -84,7 +84,7 @@
     ["l'usanza", "العادة"], ["la decorazione", "الزينة"], ["l'ospite d'onore", "ضيف الشرف"], ["l'addio", "الوداع"], ["l'anniversario", "الذكرى السنوية"]
   ]});
 
-  W.push({ t: "٨٠١–٨٥٠: المطعم والتسوق", w: [
+  W.push({ t: "٨٠١ إلى ٨٥٠: المطعم والتسوق", w: [
     ["il cameriere", "الويتر"], ["il coperto", "رسوم الجلوس"], ["l'antipasto", "المقبلات"], ["il primo piatto", "الطبق الأول"], ["il dolce", "الحلو"],
     ["la bevanda", "المشروب"], ["l'acqua frizzante", "المية الغازية"], ["la bistecca", "الستيك"], ["la pasta", "المكرونة"], ["la pizza", "البيتزا"],
     ["il panino", "الساندوتش"], ["le patatine", "البطاطس المحمرة"], ["il pollo arrosto", "الفراخ المشوية"], ["il pesce grigliato", "السمك المشوي"], ["la specialità", "التخصص"],
@@ -96,7 +96,7 @@
     ["il venditore", "البياع"], ["la qualità", "الجودة"], ["la scelta", "الاختيار"], ["l'entrata", "المدخل"], ["l'uscita", "المخرج"], ["il tovagliolo", "الفوطة"], ["il vassoio", "الصينية"], ["la vetrina", "الفترينة"], ["il carrello", "العربة"], ["le posate", "الشوكة والسكينة"]
   ]});
 
-  W.push({ t: "٨٥١–٩٠٠: وصف دقيق", w: [
+  W.push({ t: "٨٥١ إلى ٩٠٠: وصف دقيق", w: [
     ["enorme", "ضخم"], ["minuscolo", "صغير جدًا"], ["stretto", "ضيّق"], ["largo", "واسع"], ["profondo", "عميق"],
     ["superficiale", "سطحي"], ["pesante", "تقيل"], ["leggero", "خفيف"], ["morbido", "ناعم"], ["duro", "ناشف / قاسي"],
     ["lucido", "لامع"], ["cupo", "كئيب"], ["luminoso", "منوّر"], ["silenzioso", "هادي"], ["rumoroso", "دوشة"],
@@ -108,7 +108,7 @@
     ["disponibile", "متاح"], ["capace", "قادر"], ["responsabile", "مسؤول"], ["affidabile", "موثوق"], ["ordinato", "مرتب"], ["liscio", "أملس"], ["ruvido", "خشن"], ["appuntito", "مدبب"], ["tondeggiante", "مدور"], ["spazioso", "واسع"]
   ]});
 
-  W.push({ t: "٩٠١–٩٥٠: تعبيرات جاهزة بتتقال كل يوم", w: [
+  W.push({ t: "٩٠١ إلى ٩٥٠: تعبيرات جاهزة بتتقال كل يوم", w: [
     ["per favore", "لو سمحت"], ["prego", "العفو"], ["mi scusi", "آسف / لو سمحت"], ["mi dispiace", "أنا آسف"], ["non c'è problema", "مفيش مشكلة"],
     ["d'accordo", "تمام / موافق"], ["sicuramente", "بالتأكيد"], ["forse", "يمكن"], ["non lo so", "معرفش"], ["credo di sì", "أظن أيوه"],
     ["dipende", "على حسب"], ["vale la pena", "يستاهل"], ["non importa", "مفيش مشكلة"], ["pazienza", "معلش"], ["meglio così", "كويس كده"],
@@ -121,7 +121,7 @@
     ["di tanto in tanto", "من وقت للتاني"], ["dopo", "بعدين"], ["il prima possibile", "في أقرب وقت"], ["nel frattempo", "في الوقت الحالي"], ["alla fine", "في الآخر"]
   ]});
 
-  W.push({ t: "٩٥١–١٠٠٠: كلمات بتفرق في الكلام الجاد", w: [
+  W.push({ t: "٩٥١ إلى ١٠٠٠: كلمات بتفرق في الكلام الجاد", w: [
     ["la conseguenza", "النتيجة"], ["la causa", "السبب"], ["la ragione", "السبب / العقل"], ["lo scopo", "الهدف"], ["il mezzo", "الوسيلة"],
     ["il vantaggio", "الميزة"], ["lo svantaggio", "العيب"], ["il rischio", "الخطر"], ["l'occasione", "الفرصة"], ["l'alternativa", "البديل"],
     ["la decisione", "القرار"], ["la soluzione", "الحل"], ["il problema", "المشكلة"], ["la difficoltà", "الصعوبة"], ["la svista", "السهو"],

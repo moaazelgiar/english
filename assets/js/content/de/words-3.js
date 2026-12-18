@@ -6,7 +6,7 @@
   var DE = (RAW.de = RAW.de || {});
   var W = (DE.words = DE.words || []);
 
-  W.push({ t: "٤٠١–٤٥٠: المدرسة والتعليم", w: [
+  W.push({ t: "٤٠١ إلى ٤٥٠: المدرسة والتعليم", w: [
     ["der Schüler", "التلميذ"], ["der Student", "الطالب"], ["der Lehrer", "المدرس"], ["die Klasse", "الفصل"], ["die Lektion", "الدرس"],
     ["der Unterricht", "الحصة"], ["das Buch", "الكتاب"], ["das Heft", "الكشكول"], ["der Stift", "القلم"], ["der Bleistift", "القلم الرصاص"],
     ["der Radiergummi", "الأستيكة"], ["das Lineal", "المسطرة"], ["der Rucksack", "الشنطة"], ["die Tafel", "السبورة"], ["die Seite", "الصفحة"],
@@ -19,7 +19,7 @@
     ["das Ziel", "الهدف"], ["motiviert", "متحمس"], ["fleißig", "مجتهد"], ["faul", "كسول"], ["die Ausbildung", "التدريب / التعليم"]
   ]});
 
-  W.push({ t: "٤٥١–٥٠٠: الشغل والفلوس", w: [
+  W.push({ t: "٤٥١ إلى ٥٠٠: الشغل والفلوس", w: [
     ["die Arbeit", "الشغل"], ["der Job", "الوظيفة"], ["der Beruf", "المهنة"], ["das Büro", "المكتب"], ["die Firma", "الشركة"],
     ["der Chef", "المدير"], ["der Kollege", "الزميل"], ["das Gehalt", "المرتب"], ["das Geld", "الفلوس"], ["der Preis", "السعر"],
     ["kostenlos", "ببلاش"], ["verdienen", "يكسب"], ["ausgeben", "يصرف"], ["sparen", "يوفر"], ["das Konto", "الحساب البنكي"],
@@ -32,7 +32,7 @@
     ["selbstständig", "مستقل"], ["die Bewerbung", "طلب التوظيف"], ["die Überstunden", "الساعات الإضافية"], ["der Feierabend", "نهاية يوم الشغل"], ["die Rente", "المعاش"]
   ]});
 
-  W.push({ t: "٥٠١–٥٥٠: السفر والطبيعة", w: [
+  W.push({ t: "٥٠١ إلى ٥٥٠: السفر والطبيعة", w: [
     ["die Reise", "السفر"], ["der Urlaub", "الأجازة"], ["der Tourismus", "السياحة"], ["der Tourist", "السائح"], ["der Koffer", "الشنطة"],
     ["der Reisepass", "الباسبور"], ["das Visum", "التأشيرة"], ["die Grenze", "الحدود"], ["das Land", "البلد"], ["das Ausland", "الخارج"],
     ["das Meer", "البحر"], ["der Strand", "الشط"], ["der Sand", "الرمل"], ["der Berg", "الجبل"], ["der Wald", "الغابة"],
@@ -45,7 +45,7 @@
     ["buchen", "يحجز"], ["die Unterkunft", "مكان الإقامة"], ["die Aussicht", "المنظر"], ["wunderschön", "رائع"], ["die Umgebung", "المحيط"]
   ]});
 
-  W.push({ t: "٥٥١–٦٠٠: المشاعر والصفات", w: [
+  W.push({ t: "٥٥١ إلى ٦٠٠: المشاعر والصفات", w: [
     ["glücklich", "مبسوط"], ["traurig", "زعلان"], ["zufrieden", "راضي"], ["wütend", "غضبان"], ["erschöpft", "تعبان خالص"],
     ["ruhig", "هادي"], ["nervös", "متوتر"], ["besorgt", "قلقان"], ["überrascht", "متفاجئ"], ["stolz", "فخور"],
     ["schüchtern", "خجول"], ["lustig", "مضحك"], ["ernst", "جاد"], ["freundlich", "لطيف"], ["böse", "وحش / غضبان"],

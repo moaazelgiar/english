@@ -20,7 +20,7 @@
     ["su", "على"], ["per", "عشان"], ["tra", "بين"], ["anche", "كمان"], ["ancora", "لسه"]
   ]});
 
-  W.push({ t: "٥١–١٠٠: البيت والعيلة", w: [
+  W.push({ t: "٥١ إلى ١٠٠: البيت والعيلة", w: [
     ["la casa", "البيت"], ["l'appartamento", "الشقة"], ["la camera", "الأوضة"], ["la cucina", "المطبخ"], ["il bagno", "الحمام"],
     ["il soggiorno", "الصالة"], ["la porta", "الباب"], ["la finestra", "الشباك"], ["il letto", "السرير"], ["il tavolo", "الترابيزة"],
     ["la sedia", "الكرسي"], ["il muro", "الحيطة"], ["il pavimento", "الأرضية"], ["le scale", "السلم"], ["il giardino", "الجنينة"],
@@ -33,7 +33,7 @@
     ["il soffitto", "السقف"], ["il cortile", "الحوش"], ["il garage", "الجراج"], ["la strada", "الشارع"], ["il divano", "الكنبة"]
   ]});
 
-  W.push({ t: "١٠١–١٥٠: الأكل والشرب", w: [
+  W.push({ t: "١٠١ إلى ١٥٠: الأكل والشرب", w: [
     ["il pane", "العيش"], ["l'acqua", "المية"], ["il latte", "اللبن"], ["il caffè", "القهوة"], ["il tè", "الشاي"],
     ["lo zucchero", "السكر"], ["il sale", "الملح"], ["il riso", "الرز"], ["la carne", "اللحمة"], ["il pollo", "الفراخ"],
     ["il pesce", "السمك"], ["l'uovo", "البيضة"], ["il formaggio", "الجبنة"], ["il burro", "الزبدة"], ["l'olio", "الزيت"],
@@ -46,7 +46,7 @@
     ["la bottiglia", "الإزازة"], ["il mercato", "السوق"], ["il panificio", "المخبز"], ["il supermercato", "السوبر ماركت"], ["il negozio", "المحل"]
   ]});
 
-  W.push({ t: "١٥١–٢٠٠: الأرقام والوقت", w: [
+  W.push({ t: "١٥١ إلى ٢٠٠: الأرقام والوقت", w: [
     ["il doppio", "الضعف"], ["due", "اتنين"], ["tre", "تلاتة"], ["quattro", "أربعة"], ["cinque", "خمسة"],
     ["sei", "ستة"], ["sette", "سبعة"], ["otto", "تمانية"], ["nove", "تسعة"], ["dieci", "عشرة"],
     ["undici", "حداشر"], ["dodici", "اتناشر"], ["tredici", "تلتاشر"], ["quattordici", "أربعتاشر"], ["quindici", "خمستاشر"],
@@ -59,7 +59,7 @@
     ["lunedì", "الاتنين"], ["martedì", "التلات"], ["mercoledì", "الأربع"], ["giovedì", "الخميس"], ["venerdì", "الجمعة"]
   ]});
 
-  W.push({ t: "٢٠١–٢٥٠: أفعال بتستخدمها كل يوم", w: [
+  W.push({ t: "٢٠١ إلى ٢٥٠: أفعال بتستخدمها كل يوم", w: [
     ["mangiare", "ياكل"], ["bere", "يشرب"], ["dormire", "ينام"], ["alzarsi", "يصحى / يقوم"], ["sedersi", "يقعد"],
     ["camminare", "يمشي"], ["correre", "يجري"], ["lavorare", "يشتغل"], ["studiare", "يدرس"], ["imparare", "يتعلم"],
     ["leggere", "يقرأ"], ["scrivere", "يكتب"], ["ascoltare", "يسمع"], ["sentire", "يحس / يسمع"], ["guardare", "يبص"],
@@ -72,7 +72,7 @@
     ["cadere", "يقع"], ["portare", "يلبس / يشيل"], ["mostrare", "يورّي"], ["spiegare", "يشرح"], ["provare", "يحاول / يجرب"]
   ]});
 
-  W.push({ t: "٢٥١–٣٠٠: الجسم والصحة", w: [
+  W.push({ t: "٢٥١ إلى ٣٠٠: الجسم والصحة", w: [
     ["il corpo", "الجسم"], ["la testa", "الراس"], ["i capelli", "الشعر"], ["l'occhio", "العين"], ["gli occhi", "العيون"],
     ["il naso", "المناخير"], ["la bocca", "البق"], ["l'orecchio", "الودن"], ["la mano", "الإيد"], ["il braccio", "الدراع"],
     ["la gamba", "الرجل"], ["il piede", "الرِجل (القدم)"], ["la schiena", "الضهر"], ["la pancia", "البطن"], ["il cuore", "القلب"],
@@ -85,7 +85,7 @@
     ["l'altezza", "الطول"], ["sano", "سليم"], ["sentirsi", "يحس بنفسه"], ["l'allergia", "الحساسية"], ["la cura", "العلاج"]
   ]});
 
-  W.push({ t: "٣٠١–٣٥٠: الملابس والألوان", w: [
+  W.push({ t: "٣٠١ إلى ٣٥٠: الملابس والألوان", w: [
     ["i vestiti", "الهدوم"], ["la camicia", "القميص"], ["i pantaloni", "البنطلون"], ["il vestito", "الفستان"], ["la gonna", "الجيبة"],
     ["il cappotto", "البالطو"], ["la giacca", "الجاكيت"], ["il maglione", "البلوفر"], ["la maglietta", "التشيرت"], ["le scarpe", "الجزم"],
     ["i calzini", "الشرابات"], ["il berretto", "الكاب"], ["il cappello", "القبعة"], ["la sciarpa", "السكارف"], ["i guanti", "الجوانتي"],
@@ -98,7 +98,7 @@
     ["il numero di scarpe", "مقاس الجزم"], ["nuovo", "جديد"], ["usato", "مستعمل"], ["elegante", "أنيق"], ["comodo", "مريح"]
   ]});
 
-  W.push({ t: "٣٥١–٤٠٠: المدينة والمواصلات", w: [
+  W.push({ t: "٣٥١ إلى ٤٠٠: المدينة والمواصلات", w: [
     ["la città", "المدينة"], ["il paese", "القرية / البلد"], ["il quartiere", "الحي"], ["il centro", "وسط البلد"], ["la piazza", "الميدان"],
     ["il viale", "الجادة"], ["il ponte", "الكوبري"], ["l'incrocio", "التقاطع"], ["il semaforo", "إشارة المرور"], ["la stazione", "محطة القطر"],
     ["la fermata", "موقف الأتوبيس"], ["la metropolitana", "المترو"], ["l'autobus", "الأتوبيس"], ["il treno", "القطر"], ["l'aereo", "الطيارة"],
@@ -111,7 +111,7 @@
     ["la mappa", "الخريطة"], ["il percorso", "الطريق"], ["perso", "تايه"], ["l'angolo", "الناصية"], ["la direzione", "الاتجاه"]
   ]});
 
-  W.push({ t: "٤٠١–٤٥٠: المدرسة والتعليم", w: [
+  W.push({ t: "٤٠١ إلى ٤٥٠: المدرسة والتعليم", w: [
     ["lo studente", "الطالب"], ["l'insegnante", "المدرس"], ["la classe", "الفصل"], ["la lezione", "الدرس"], ["il corso", "الكورس"],
     ["il libro", "الكتاب"], ["il quaderno", "الكشكول"], ["la penna", "القلم"], ["la matita", "القلم الرصاص"], ["la gomma", "الأستيكة"],
     ["il righello", "المسطرة"], ["lo zaino", "الشنطة"], ["la lavagna", "السبورة"], ["la pagina", "الصفحة"], ["il compito", "الواجب"],
@@ -124,7 +124,7 @@
     ["l'obiettivo", "الهدف"], ["motivato", "متحمس"], ["diligente", "مجتهد"], ["pigro", "كسول"], ["la formazione", "التدريب"]
   ]});
 
-  W.push({ t: "٤٥١–٥٠٠: الشغل والفلوس", w: [
+  W.push({ t: "٤٥١ إلى ٥٠٠: الشغل والفلوس", w: [
     ["il lavoro", "الشغل"], ["l'impiego", "الوظيفة"], ["la professione", "المهنة"], ["l'ufficio", "المكتب"], ["la ditta", "الشركة"],
     ["il capo", "المدير"], ["il collega", "الزميل"], ["lo stipendio", "المرتب"], ["i soldi", "الفلوس"], ["il prezzo", "السعر"],
     ["gratis", "ببلاش"], ["guadagnare", "يكسب"], ["spendere", "يصرف"], ["risparmiare", "يوفر"], ["il conto in banca", "الحساب البنكي"],

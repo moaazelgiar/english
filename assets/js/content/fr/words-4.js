@@ -6,7 +6,7 @@
   var FR = (RAW.fr = RAW.fr || {});
   var W = (FR.words = FR.words || []);
 
-  W.push({ t: "٦٠١–٦٥٠: أفعال أرقى للكلام الجاد", w: [
+  W.push({ t: "٦٠١ إلى ٦٥٠: أفعال أرقى للكلام الجاد", w: [
     ["le fer à repasser", "المكواة"], ["décrire", "يوصف"], ["raconter", "يحكي"], ["annoncer", "يعلن"], ["prévenir", "يحذّر"],
     ["conseiller", "ينصح"], ["proposer", "يقترح"], ["accepter", "يقبل"], ["refuser", "يرفض"], ["hésiter", "يتردد"],
     ["décider", "يقرر"], ["choisir", "يختار"], ["changer", "يغيّر"], ["améliorer", "يحسّن"], ["la pince", "الكلابة"],
@@ -19,7 +19,7 @@
     ["le clou", "المسمار"], ["rejoindre", "يلحق بـ"], ["suivre", "يتابع"], ["quitter", "يسيب"], ["revenir", "يرجع"]
   ]});
 
-  W.push({ t: "٦٥١–٧٠٠: المجتمع والأخبار", w: [
+  W.push({ t: "٦٥١ إلى ٧٠٠: المجتمع والأخبار", w: [
     ["la société", "المجتمع"], ["le gouvernement", "الحكومة"], ["la loi", "القانون"], ["le droit", "الحق"], ["la justice", "العدالة"],
     ["la police", "الشرطة"], ["le juge", "القاضي"], ["l'élection", "الانتخابات"], ["le vote", "التصويت"], ["le citoyen", "المواطن"],
     ["la liberté", "الحرية"], ["l'égalité", "المساواة"], ["la paix", "السلام"], ["la guerre", "الحرب"], ["le conflit", "الصراع"],
@@ -32,7 +32,7 @@
     ["vrai", "حقيقي"], ["faux", "غلط / مزيف"], ["grave", "خطير"], ["public", "عام"], ["privé", "خاص"]
   ]});
 
-  W.push({ t: "٧٠١–٧٥٠: التكنولوجيا والإنترنت", w: [
+  W.push({ t: "٧٠١ إلى ٧٥٠: التكنولوجيا والإنترنت", w: [
     ["l'ordinateur", "الكمبيوتر"], ["le téléphone", "التليفون"], ["le portable", "الموبايل"], ["l'écran", "الشاشة"], ["le clavier", "الكيبورد"],
     ["la souris", "الماوس"], ["le fichier", "الملف"], ["le dossier", "الفولدر"], ["le logiciel", "البرنامج"], ["l'application", "التطبيق"],
     ["le site", "الموقع"], ["la page web", "صفحة الويب"], ["le lien", "اللينك"], ["la peinture", "الدهان"], ["le mot de passe", "الباسورد"],
@@ -45,7 +45,7 @@
     ["hors ligne", "من غير نت"], ["le facteur", "عامل البوسطة"], ["le profil", "البروفايل"], ["le commentaire", "التعليق"], ["le partage", "المشاركة"]
   ]});
 
-  W.push({ t: "٧٥١–٨٠٠: الروتين والمناسبات", w: [
+  W.push({ t: "٧٥١ إلى ٨٠٠: الروتين والمناسبات", w: [
     ["se réveiller", "يصحى"], ["le colis", "الطرد"], ["se laver", "يغسل"], ["s'habiller", "يلبس"], ["se préparer", "يجهز نفسه"],
     ["prendre le petit-déjeuner", "يفطر"], ["aller au travail", "يروح الشغل"], ["déjeuner", "يتغدى"], ["le timbre", "الطابع"], ["dîner", "يتعشى"],
     ["se coucher", "ينام"], ["s'endormir", "يغرق في النوم"], ["se dépêcher", "يستعجل"], ["l'enveloppe", "الظرف"], ["l'adresse", "العنوان"],

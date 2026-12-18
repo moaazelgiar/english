@@ -6,7 +6,7 @@
   var DE = (RAW.de = RAW.de || {});
   var W = (DE.words = DE.words || []);
 
-  W.push({ t: "٦٠١–٦٥٠: أفعال أرقى للكلام الجاد", w: [
+  W.push({ t: "٦٠١ إلى ٦٥٠: أفعال أرقى للكلام الجاد", w: [
     ["beschreiben", "يوصف"], ["erzählen", "يحكي"], ["ankündigen", "يعلن"], ["warnen", "يحذّر"], ["empfehlen", "ينصح"],
     ["vorschlagen", "يقترح"], ["annehmen", "يقبل"], ["ablehnen", "يرفض"], ["zögern", "يتردد"], ["entscheiden", "يقرر"],
     ["wählen", "يختار"], ["ändern", "يغيّر"], ["verbessern", "يحسّن"], ["scheitern", "يفشل"], ["vermeiden", "يتجنب"],
@@ -19,7 +19,7 @@
     ["organisieren", "ينظم"], ["planen", "يخطط"], ["prüfen", "يفحص"], ["bestätigen", "يأكد"], ["absagen", "يلغي"]
   ]});
 
-  W.push({ t: "٦٥١–٧٠٠: المجتمع والأخبار", w: [
+  W.push({ t: "٦٥١ إلى ٧٠٠: المجتمع والأخبار", w: [
     ["die Gesellschaft", "المجتمع"], ["die Regierung", "الحكومة"], ["das Gesetz", "القانون"], ["das Recht", "الحق"], ["die Gerechtigkeit", "العدالة"],
     ["die Justiz", "القضاء"], ["der Richter", "القاضي"], ["die Wahl", "الانتخابات"], ["die Stimme", "الصوت / التصويت"], ["der Bürger", "المواطن"],
     ["die Freiheit", "الحرية"], ["die Gleichheit", "المساواة"], ["der Frieden", "السلام"], ["der Krieg", "الحرب"], ["der Konflikt", "الصراع"],
@@ -32,7 +32,7 @@
     ["falsch", "غلط"], ["gefährlich", "خطير"], ["öffentlich", "عام"], ["privat", "خاص"], ["die Mehrheit", "الأغلبية"]
   ]});
 
-  W.push({ t: "٧٠١–٧٥٠: التكنولوجيا والإنترنت", w: [
+  W.push({ t: "٧٠١ إلى ٧٥٠: التكنولوجيا والإنترنت", w: [
     ["der Computer", "الكمبيوتر"], ["das Telefon", "التليفون"], ["das Handy", "الموبايل"], ["der Bildschirm", "الشاشة"], ["die Tastatur", "الكيبورد"],
     ["die Maus", "الماوس"], ["die Datei", "الملف"], ["der Ordner", "الفولدر"], ["das Programm", "البرنامج"], ["die App", "التطبيق"],
     ["die Website", "الموقع"], ["die Webseite", "صفحة الويب"], ["der Link", "اللينك"], ["das Konto erstellen", "يعمل حساب"], ["das Passwort", "الباسورد"],
@@ -45,7 +45,7 @@
     ["das Profil", "البروفايل"], ["der Kommentar", "التعليق"], ["die Daten", "البيانات"], ["die Sicherheit", "الأمان"], ["der Virus", "الفيروس"]
   ]});
 
-  W.push({ t: "٧٥١–٨٠٠: الروتين والمناسبات", w: [
+  W.push({ t: "٧٥١ إلى ٨٠٠: الروتين والمناسبات", w: [
     ["aufwachen", "يصحى من النوم"], ["sich duschen", "يستحمى"], ["sich anziehen", "يلبس"], ["sich vorbereiten", "يجهز نفسه"], ["frühstücken", "يفطر"],
     ["zur Arbeit gehen", "يروح الشغل"], ["zu Mittag essen", "يتغدى"], ["nach Hause gehen", "يرجع البيت"], ["zu Abend essen", "يتعشى"], ["ins Bett gehen", "ينام"],
     ["einschlafen", "يغرق في النوم"], ["sich beeilen", "يستعجل"], ["aufhören", "يبطل"], ["weitermachen", "يكمل"], ["nachsprechen", "يكرر ورا حد"],

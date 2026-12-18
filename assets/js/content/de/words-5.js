@@ -6,7 +6,7 @@
   var DE = (RAW.de = RAW.de || {});
   var W = (DE.words = DE.words || []);
 
-  W.push({ t: "٨٠١–٨٥٠: المطعم والتسوق", w: [
+  W.push({ t: "٨٠١ إلى ٨٥٠: المطعم والتسوق", w: [
     ["der Kellner", "الويتر"], ["der Imbiss", "الأكل السريع"], ["die Beilage", "الطبق الجانبي"], ["das Hauptgericht", "الطبق الرئيسي"], ["der Nachtisch", "الحلو"],
     ["das Getränk", "المشروب"], ["das Mineralwasser", "المية الغازية"], ["das Steak", "الستيك"], ["die Nudeln", "المكرونة"], ["die Pizza", "البيتزا"],
     ["das Sandwich", "الساندوتش"], ["die Pommes", "البطاطس المحمرة"], ["das Brathähnchen", "الفراخ المشوية"], ["der Grillfisch", "السمك المشوي"], ["die Spezialität", "التخصص"],
@@ -18,7 +18,7 @@
     ["der Kiosk", "الكشك"], ["der Stand", "البوث"], ["die Tüte", "الكيس"], ["die Dose", "العلبة"], ["der Becher", "الكوب"], ["der Verkäufer", "البياع"], ["die Qualität", "الجودة"], ["die Auswahl", "الاختيار"], ["der Eingang", "المدخل"], ["der Ausgang", "المخرج"]
   ]});
 
-  W.push({ t: "٨٥١–٩٠٠: وصف دقيق", w: [
+  W.push({ t: "٨٥١ إلى ٩٠٠: وصف دقيق", w: [
     ["riesig", "ضخم"], ["winzig", "صغير جدًا"], ["zurückschicken", "يرجّع"], ["breit", "عريض"], ["tief", "عميق"],
     ["oberflächlich", "سطحي"], ["schwer", "تقيل / صعب"], ["leicht", "خفيف / سهل"], ["weich", "ناعم"], ["hart", "ناشف / قاسي"],
     ["glänzend", "لامع"], ["die Weite", "الاتساع"], ["die Enge", "الضيق"], ["still", "هادي"], ["laut", "دوشة"],
@@ -30,7 +30,7 @@
     ["beschäftigt", "مشغول"], ["verfügbar", "متاح"], ["fähig", "قادر"], ["verantwortlich", "مسؤول"], ["zuverlässig", "موثوق"], ["ordentlich", "مرتب"], ["unordentlich", "مكركب"], ["gemütlich", "دافي / مريح"], ["modern eingerichtet", "مفروش حديث"], ["sparsam", "مقتصد"]
   ]});
 
-  W.push({ t: "٩٠١–٩٥٠: تعبيرات جاهزة بتتقال كل يوم", w: [
+  W.push({ t: "٩٠١ إلى ٩٥٠: تعبيرات جاهزة بتتقال كل يوم", w: [
     ["bitte", "لو سمحت / العفو"], ["danke schön", "شكرًا جزيلًا"], ["gern geschehen", "العفو"], ["es tut mir leid", "أنا آسف"], ["kein Problem", "مفيش مشكلة"],
     ["in Ordnung", "تمام"], ["natürlich", "طبعًا"], ["vielleicht", "يمكن"], ["ich weiß nicht", "معرفش"], ["ich glaube ja", "أظن أيوه"],
     ["das kommt darauf an", "على حسب"], ["es lohnt sich", "يستاهل"], ["das macht nichts", "مفيش مشكلة"], ["egal", "مش فارقة"], ["umso besser", "كويس كده"],
@@ -43,7 +43,7 @@
     ["ab und zu", "من وقت للتاني"], ["später", "بعدين"], ["so schnell wie möglich", "في أقرب وقت"], ["inzwischen", "في الوقت الحالي"], ["schließlich", "في الآخر"]
   ]});
 
-  W.push({ t: "٩٥١–١٠٠٠: كلمات بتفرق في الكلام الجاد", w: [
+  W.push({ t: "٩٥١ إلى ١٠٠٠: كلمات بتفرق في الكلام الجاد", w: [
     ["die Folge", "النتيجة / التبعية"], ["die Ursache", "السبب"], ["der Grund", "السبب"], ["schlicht", "بسيط / خالي من الزينة"], ["das Mittel", "الوسيلة"],
     ["der Vorteil", "الميزة"], ["der Nachteil", "العيب"], ["das Risiko", "الخطر"], ["die Gelegenheit", "الفرصة"], ["die Entscheidung", "القرار"],
     ["die Lösung", "الحل"], ["das Problem", "المشكلة"], ["die Schwierigkeit", "الصعوبة"], ["exakt", "بالظبط / دقيق"], ["die Kenntnis", "المعرفة"],

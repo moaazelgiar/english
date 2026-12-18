@@ -6,7 +6,7 @@
   var FR = (RAW.fr = RAW.fr || {});
   var W = (FR.words = FR.words || []);
 
-  W.push({ t: "٢٠١–٢٥٠: أفعال بتستخدمها كل يوم", w: [
+  W.push({ t: "٢٠١ إلى ٢٥٠: أفعال بتستخدمها كل يوم", w: [
     ["manger", "ياكل"], ["boire", "يشرب"], ["dormir", "ينام"], ["se lever", "يصحى / يقوم"], ["s'asseoir", "يقعد"],
     ["marcher", "يمشي"], ["courir", "يجري"], ["travailler", "يشتغل"], ["étudier", "يدرس"], ["apprendre", "يتعلم"],
     ["lire", "يقرأ"], ["écrire", "يكتب"], ["écouter", "يسمع"], ["entendre", "يسمع (بأذنه)"], ["regarder", "يبص"],
@@ -19,7 +19,7 @@
     ["tomber", "يقع"], ["porter", "يلبس / يشيل"], ["montrer", "يورّي"], ["expliquer", "يشرح"], ["essayer", "يحاول / يجرب"]
   ]});
 
-  W.push({ t: "٢٥١–٣٠٠: الجسم والصحة", w: [
+  W.push({ t: "٢٥١ إلى ٣٠٠: الجسم والصحة", w: [
     ["le corps", "الجسم"], ["la tête", "الراس"], ["les cheveux", "الشعر"], ["l'œil", "العين"], ["les yeux", "العيون"],
     ["le nez", "المناخير"], ["la bouche", "البق"], ["l'oreille", "الودن"], ["la main", "الإيد"], ["le bras", "الدراع"],
     ["la jambe", "الرجل"], ["le pied", "الرِجل (القدم)"], ["le dos", "الضهر"], ["le ventre", "البطن"], ["le cœur", "القلب"],
@@ -32,7 +32,7 @@
     ["la tension", "الضغط"], ["le poids", "الوزن"], ["la taille", "الطول / المقاس"], ["en bonne santé", "بصحة كويسة"], ["se sentir", "يحس بنفسه"]
   ]});
 
-  W.push({ t: "٣٠١–٣٥٠: الملابس والألوان", w: [
+  W.push({ t: "٣٠١ إلى ٣٥٠: الملابس والألوان", w: [
     ["le vêtement", "الهدوم"], ["la chemise", "القميص"], ["le pantalon", "البنطلون"], ["la robe", "الفستان"], ["la jupe", "الجيبة"],
     ["le manteau", "البالطو"], ["la veste", "الجاكيت"], ["le pull", "البلوفر"], ["le tee-shirt", "التشيرت"], ["les chaussures", "الجزم"],
     ["les chaussettes", "الشرابات"], ["la casquette", "الكاب"], ["le chapeau", "القبعة"], ["l'écharpe", "السكارف"], ["les gants", "الجوانتي"],
@@ -45,7 +45,7 @@
     ["la cabine", "غرفة القياس"], ["la pointure", "مقاس الجزم"], ["la serviette", "الفوطة"], ["usé", "مستعمل / مبوظ"], ["élégant", "أنيق"]
   ]});
 
-  W.push({ t: "٣٥١–٤٠٠: المدينة والمواصلات", w: [
+  W.push({ t: "٣٥١ إلى ٤٠٠: المدينة والمواصلات", w: [
     ["la ville", "المدينة"], ["le village", "القرية"], ["le quartier", "الحي"], ["le centre-ville", "وسط البلد"], ["la place", "الميدان"],
     ["le savon", "الصابونة"], ["l'avenue", "الجادة"], ["le pont", "الكوبري"], ["le carrefour", "التقاطع"], ["le feu", "إشارة المرور"],
     ["la gare", "محطة القطر"], ["la station", "المحطة"], ["le métro", "المترو"], ["le bus", "الأتوبيس"], ["le train", "القطر"],

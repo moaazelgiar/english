@@ -20,7 +20,7 @@
     ["sehr", "جدًا"], ["viel", "كتير"], ["wenig", "قليل"], ["auch", "كمان"], ["noch", "لسه"]
   ]});
 
-  W.push({ t: "٥١–١٠٠: البيت والعيلة", w: [
+  W.push({ t: "٥١ إلى ١٠٠: البيت والعيلة", w: [
     ["das Haus", "البيت"], ["die Wohnung", "الشقة"], ["das Zimmer", "الأوضة"], ["die Küche", "المطبخ"], ["das Bad", "الحمام"],
     ["das Wohnzimmer", "الصالة"], ["die Tür", "الباب"], ["das Fenster", "الشباك"], ["das Bett", "السرير"], ["der Tisch", "الترابيزة"],
     ["der Stuhl", "الكرسي"], ["die Wand", "الحيطة"], ["der Boden", "الأرضية"], ["die Treppe", "السلم"], ["der Garten", "الجنينة"],
@@ -33,7 +33,7 @@
     ["die Decke", "السقف / البطانية"], ["der Hof", "الحوش"], ["die Garage", "الجراج"], ["die Straße", "الشارع"], ["das Sofa", "الكنبة"]
   ]});
 
-  W.push({ t: "١٠١–١٥٠: الأكل والشرب", w: [
+  W.push({ t: "١٠١ إلى ١٥٠: الأكل والشرب", w: [
     ["das Brot", "العيش"], ["das Wasser", "المية"], ["die Milch", "اللبن"], ["der Kaffee", "القهوة"], ["der Tee", "الشاي"],
     ["der Zucker", "السكر"], ["das Salz", "الملح"], ["der Reis", "الرز"], ["das Fleisch", "اللحمة"], ["das Hähnchen", "الفراخ"],
     ["der Fisch", "السمك"], ["das Ei", "البيضة"], ["der Käse", "الجبنة"], ["die Butter", "الزبدة"], ["das Öl", "الزيت"],
@@ -46,7 +46,7 @@
     ["die Flasche", "الإزازة"], ["der Markt", "السوق"], ["die Bäckerei", "المخبز"], ["der Supermarkt", "السوبر ماركت"], ["das Geschäft", "المحل"]
   ]});
 
-  W.push({ t: "١٥١–٢٠٠: الأرقام والوقت", w: [
+  W.push({ t: "١٥١ إلى ٢٠٠: الأرقام والوقت", w: [
     ["eins", "واحد"], ["zwei", "اتنين"], ["drei", "تلاتة"], ["vier", "أربعة"], ["fünf", "خمسة"],
     ["sechs", "ستة"], ["sieben", "سبعة"], ["acht", "تمانية"], ["neun", "تسعة"], ["zehn", "عشرة"],
     ["elf", "حداشر"], ["zwölf", "اتناشر"], ["dreizehn", "تلتاشر"], ["vierzehn", "أربعتاشر"], ["fünfzehn", "خمستاشر"],

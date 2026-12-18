@@ -6,7 +6,7 @@
   var FR = (RAW.fr = RAW.fr || {});
   var W = (FR.words = FR.words || []);
 
-  W.push({ t: "٤٠١–٤٥٠: المدرسة والتعليم", w: [
+  W.push({ t: "٤٠١ إلى ٤٥٠: المدرسة والتعليم", w: [
     ["l'élève", "التلميذ"], ["l'étudiant", "الطالب"], ["le professeur", "المدرس"], ["la classe", "الفصل"], ["la leçon", "الدرس"],
     ["le cours", "الحصة"], ["le livre", "الكتاب"], ["le cahier", "الكشكول"], ["le stylo", "القلم"], ["le crayon", "القلم الرصاص"],
     ["la gomme", "الأستيكة"], ["la règle", "المسطرة"], ["le sac à dos", "الشنطة (المدرسة)"], ["le tableau", "السبورة"], ["la page", "الصفحة"],
@@ -19,7 +19,7 @@
     ["la patience", "الصبر"], ["la pratique", "الممارسة"], ["le conseil", "النصيحة"], ["l'objectif", "الهدف"], ["motivé", "متحمس"]
   ]});
 
-  W.push({ t: "٤٥١–٥٠٠: الشغل والفلوس", w: [
+  W.push({ t: "٤٥١ إلى ٥٠٠: الشغل والفلوس", w: [
     ["le travail", "الشغل"], ["l'emploi", "الوظيفة"], ["le métier", "المهنة"], ["le bureau", "المكتب"], ["l'entreprise", "الشركة"],
     ["le patron", "المدير"], ["le collègue", "الزميل"], ["le salaire", "المرتب"], ["l'argent", "الفلوس"], ["le prix", "السعر"],
     ["gratuit", "ببلاش"], ["le drap", "الملاءة"], ["gagner", "يكسب"], ["dépenser", "يصرف"], ["économiser", "يوفر"],
@@ -32,7 +32,7 @@
     ["le micro-ondes", "الميكروويف"], ["bon marché", "رخيص"], ["la qualité", "الجودة"], ["le service", "الخدمة"], ["la confiance", "الثقة"]
   ]});
 
-  W.push({ t: "٥٠١–٥٥٠: السفر والطبيعة", w: [
+  W.push({ t: "٥٠١ إلى ٥٥٠: السفر والطبيعة", w: [
     ["le voyage", "السفر"], ["les vacances", "الأجازة"], ["le tourisme", "السياحة"], ["le touriste", "السائح"], ["la valise", "الشنطة"],
     ["le passeport", "الباسبور"], ["le visa", "التأشيرة"], ["la frontière", "الحدود"], ["le pays", "البلد"], ["l'étranger", "الخارج"],
     ["la mer", "البحر"], ["la plage", "الشط"], ["le sable", "الرمل"], ["la montagne", "الجبل"], ["la forêt", "الغابة"],
@@ -45,7 +45,7 @@
     ["réserver", "يحجز"], ["le lave-vaisselle", "غسالة الأطباق"], ["la machine à laver", "الغسالة"], ["la vue", "المنظر"], ["magnifique", "رائع"]
   ]});
 
-  W.push({ t: "٥٥١–٦٠٠: المشاعر والصفات", w: [
+  W.push({ t: "٥٥١ إلى ٦٠٠: المشاعر والصفات", w: [
     ["heureux", "مبسوط"], ["triste", "زعلان"], ["content", "راضي / مبسوط"], ["fâché", "متضايق"], ["l'aspirateur", "المكنسة الكهربائية"],
     ["calme", "هادي"], ["nerveux", "متوتر"], ["inquiet", "قلقان"], ["surpris", "متفاجئ"], ["fier", "فخور"],
     ["timide", "خجول"], ["drôle", "مضحك"], ["sérieux", "جاد"], ["gentil", "لطيف"], ["méchant", "وحش"],

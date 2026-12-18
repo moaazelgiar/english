@@ -6,7 +6,7 @@
   var FR = (RAW.fr = RAW.fr || {});
   var W = (FR.words = FR.words || []);
 
-  W.push({ t: "٨٠١–٨٥٠: المطعم والتسوق", w: [
+  W.push({ t: "٨٠١ إلى ٨٥٠: المطعم والتسوق", w: [
     ["le serveur", "الويتر"], ["la photocopie", "التصوير"], ["l'entrée", "المقبلات"], ["le plat principal", "الطبق الرئيسي"], ["le dessert", "الحلو"],
     ["la boisson", "المشروب"], ["l'eau gazeuse", "المية الغازية"], ["le steak", "الستيك"], ["les pâtes", "المكرونة"], ["la pizza", "البيتزا"],
     ["le sandwich", "الساندوتش"], ["la frites", "البطاطس المحمرة"], ["le poulet rôti", "الفراخ المشوية"], ["le poisson grillé", "السمك المشوي"], ["la spécialité", "التخصص"],
@@ -19,7 +19,7 @@
     ["la prise", "البربيز"], ["le vendeur", "البياع"], ["l'ampoule", "اللمبة الكهربائية"], ["l'interrupteur", "المفتاح الكهربائي"], ["le choix", "الاختيار"]
   ]});
 
-  W.push({ t: "٨٥١–٩٠٠: وصف دقيق", w: [
+  W.push({ t: "٨٥١ إلى ٩٠٠: وصف دقيق", w: [
     ["énorme", "ضخم"], ["minuscule", "صغير جدًا"], ["étroit", "ضيّق"], ["large", "واسع"], ["profond", "عميق"],
     ["superficiel", "سطحي"], ["lourd", "تقيل"], ["léger", "خفيف"], ["doux", "ناعم"], ["dur", "ناشف / صعب"],
     ["brillant", "لامع"], ["sombre", "غامق / مظلم"], ["lumineux", "منوّر"], ["silencieux", "هادي"], ["bruyant", "دوشة"],
@@ -32,7 +32,7 @@
     ["cassé", "مكسور"], ["mouillé", "مبلول"], ["sec", "ناشف"], ["serré", "مضغوط"], ["tiède", "فاتر"]
   ]});
 
-  W.push({ t: "٩٠١–٩٥٠: تعبيرات جاهزة بتتقال كل يوم", w: [
+  W.push({ t: "٩٠١ إلى ٩٥٠: تعبيرات جاهزة بتتقال كل يوم", w: [
     ["s'il vous plaît", "لو سمحت"], ["de rien", "العفو"], ["excusez-moi", "آسف / لو سمحت"], ["je suis désolé", "أنا آسف"], ["pas de problème", "مفيش مشكلة"],
     ["d'accord", "تمام / موافق"], ["bien sûr", "طبعًا"], ["peut-être", "يمكن"], ["je ne sais pas", "معرفش"], ["je crois que oui", "أظن أيوه"],
     ["ça dépend", "على حسب"], ["ça vaut le coup", "يستاهل"], ["ça ne fait rien", "مفيش حاجة / عادي"], ["tant pis", "خلاص / معلش"], ["tant mieux", "كويس كده"],
@@ -45,7 +45,7 @@
     ["de temps en temps", "من وقت للتاني"], ["tout à l'heure", "بعد شوية"], ["dès que possible", "في أقرب وقت"], ["en attendant", "في الوقت الحالي"], ["finalement", "في الآخر"]
   ]});
 
-  W.push({ t: "٩٥١–١٠٠٠: كلمات بتفرق في الكلام الجاد", w: [
+  W.push({ t: "٩٥١ إلى ١٠٠٠: كلمات بتفرق في الكلام الجاد", w: [
     ["la conséquence", "النتيجة"], ["la cause", "السبب"], ["la raison", "السبب / العقل"], ["le but", "الهدف"], ["le moyen", "الوسيلة"],
     ["l'avantage", "الميزة"], ["l'inconvénient", "العيب"], ["le risque", "الخطر"], ["l'occasion", "الفرصة"], ["le peintre", "الرسام"],
     ["la décision", "القرار"], ["la solution", "الحل"], ["le problème", "المشكلة"], ["la difficulté", "الصعوبة"], ["l'erreur", "الغلطة"],
