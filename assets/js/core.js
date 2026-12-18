@@ -319,10 +319,7 @@
   }
 
   App.langGate = langGate;
-  /* أرقام عربية-هندية للعرض جوه نص عربي */
-  function arNum(n) { return String(n).replace(/[0-9]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[+d]; }); }
-
-  App.ui = { icon: icon, esc: esc, mix: mix, toast: toast, modal: modal, closeModal: closeModal, plural: plural, arNum: arNum };
+  App.ui = { icon: icon, esc: esc, mix: mix, toast: toast, modal: modal, closeModal: closeModal, plural: plural };
   App.profile = profile;
   App.notify = notify;
   App.levelOf = levelOf;
