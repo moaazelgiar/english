@@ -44,7 +44,7 @@
                 '<span class="lang-chip">' + esc(l.chip) + "</span>" + esc(l.name) + "</button>";
             }).join("") +
           "</div>" +
-          '<div class="hintline" id="chipNote" style="margin:6px 0 18px">الإنجليزية جاهزة بالكامل. باقي اللغات بتتفتح واحدة واحدة.</div>' +
+          '<div class="hintline" id="chipNote" style="margin:6px 0 18px">' + (App.lang.readyNames().join(" و") || "الإنجليزية") + " جاهزة بالكامل. باقي اللغات بتتفتح واحدة واحدة.</div>" +
           '<label class="lbl" for="nm">اسمك إيه؟ (هيظهر في الترحيب وفي شهاداتك)</label>' +
           '<input class="name-input" id="nm" placeholder="اكتب اسمك الأول" autocomplete="off" value="' + esc(P.name || "") + '">' +
           '<div class="hintline">الاسم بيتحفظ على جهازك بس، ومش بيتبعت لأي مكان.</div>' +
@@ -318,7 +318,7 @@
       '<div class="page-head"><span class="eyebrow">المكتبة</span><h1>أهم الكلمات</h1>' +
       "<p>" + total + " كلمة في " + data.length + " مجموعة، مرتّبة من الأكثر استخدامًا في الكلام والكتابة اليومية. " +
       "كل كلمة بمعناها العربي وزرار نطق. المجموعات بتكبر مع الوقت لحد ما توصل المكتبة الكاملة.</p></div>" +
-      '<div class="search">' + icon("search") + '<input id="q" placeholder="دوّر على كلمة بالعربي أو الإنجليزي…" autocomplete="off"></div>' +
+      '<div class="search">' + icon("search") + '<input id="q" placeholder="دوّر على كلمة بالعربي أو بالـ' + esc(App.lang.course().name.replace("الإنجليزية ", "")) + '…" autocomplete="off"></div>' +
       '<div id="list"></div>';
 
     var list = view.querySelector("#list");
@@ -449,7 +449,7 @@
 
       '<div class="card"><div class="row spread"><h2 style="font-size:16px">لغة التعلّم</h2>' +
       '<button class="btn sm ghost" id="testLang">' + icon("play") + " اسمع عيّنة</button></div>" +
-      '<p class="small muted" style="margin:4px 0 14px">الإنجليزية جاهزة بالكامل بنسختيها. باقي اللغات بتتفتح واحدة واحدة، وكل واحدة بتخلص قبل اللي بعدها.</p>' +
+      '<p class="small muted" style="margin:4px 0 14px">' + (App.lang.readyNames().join(" و") || "الإنجليزية") + " جاهزة بالكامل. باقي اللغات بتتفتح واحدة واحدة، وكل واحدة بتخلص قبل اللي بعدها.</p>" +
       App.lang.list.map(function (l) {
         var on = App.lang.course().code === l.code;
         return '<div class="lang-row ' + (on ? "on" : "") + '" data-lang="' + l.code + '">' +
@@ -462,6 +462,15 @@
         "</div>";
       }).join("") +
       '<p class="tiny muted" style="margin-top:12px">الصوت بيقرأ باللغة اللي تختارها هنا.</p></div>' +
+      (function () {
+        var b = App.content.raw()[App.lang.course().base] || {};
+        if (!b.notes) return "";
+        return '<div class="card" style="margin-top:14px"><div class="row spread"><h2 style="font-size:16px">' +
+          esc(b.notes.title) + '</h2><span class="badge basics">' + esc(App.lang.course().chip) + "</span></div>" +
+          '<ul class="plist" style="margin-top:10px">' +
+          b.notes.lines.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") +
+          "</ul></div>";
+      })() +
 
       '<div class="card"><div class="row spread"><h2 style="font-size:16px">صوت قراءة الكلمات</h2>' +
       '<button class="linkbtn" id="sampleAll">اسمع عيّنة</button></div>' +

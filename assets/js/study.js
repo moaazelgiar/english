@@ -30,6 +30,7 @@
     var bands = App.PLACEMENT.bands;
 
     function intro() {
+      var listenCount = Q.filter(function (x) { return x.type === "listen"; }).length;
       view.innerHTML =
         '<div class="page-head"><span class="eyebrow">قبل ما تبدأ</span><h1>اختبار تحديد المستوى</h1>' +
         "<p>الاختبار ده مش امتحان. هدفه يعرف إنت فين دلوقتي، عشان الدروس تبدأ من المكان الصح بدل ما تضيع وقتك في حاجات عارفها.</p></div>" +
@@ -37,7 +38,7 @@
           '<div class="intro-list">' +
             '<div class="intro-item"><span class="dot">30</span><div><b>٣٠ سؤال</b> من A1 لـ C1، الترتيب من الأسهل للأصعب.</div></div>' +
             '<div class="intro-item"><span class="dot">12</span><div><b>حوالي ١٢ دقيقة</b> لو ركّزت. مش لازم تستعجل.</div></div>' +
-            '<div class="intro-item"><span class="dot">4</span><div><b>٤ أسئلة سماع</b> بتتقرأ بصوت الجهاز — اتأكد إن الصوت شغال.</div></div>' +
+            '<div class="intro-item"><span class="dot">' + listenCount + '</span><div><b>' + listenCount + ' أسئلة سماع</b> بتتقرأ بصوت الجهاز — اتأكد إن الصوت شغال.</div></div>' +
             '<div class="intro-item"><span class="dot">!</span><div>مش هتشوف الإجابة الصح أثناء الاختبار. النتيجة في الآخر مع تفصيل لكل مستوى.</div></div>' +
           "</div>" +
           '<div class="note">لو مش عارف سؤال، اختار أقرب إجابة. التخمين العشوائي بيقلل دقة النتيجة، بس السؤال الفاضي مش بيوقف حاجة.</div>' +
@@ -69,7 +70,7 @@
             '<div class="q-text">' + ui.mix(q.q) + "</div>" +
             '<div class="opts" id="opts">' +
               q.options.map(function (o, k) {
-                return '<button class="opt" data-k="' + k + '"><span class="key">' + "ABCD"[k] + "</span><span>" + esc(o) + "</span></button>";
+                return '<button class="opt" data-k="' + k + '"><span class="key">' + "ABCD"[k] + "</span><span>" + ui.mix(o) + "</span></button>";
               }).join("") +
             "</div>" +
             '<div class="q-foot"><span class="tiny muted">' + (q.level) + "</span>" +

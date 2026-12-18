@@ -138,11 +138,11 @@
                   '<span class="small muted">دوس على الزرار واسمع، تقدر تسمع أكتر من مرة.</span></div>'
                 : "") +
               (isWrite
-                ? '<div class="q-hint">' + ui.esc(item.hint || "اكتب الإجابة بالإنجليزي") + "</div>" +
+                ? '<div class="q-hint">' + ui.mix(item.hint || ("اكتب الإجابة بالـ" + App.lang.course().name.replace("الإنجليزية ", ""))) + "</div>" +
                   '<input class="answer-input" id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="…">'
                 : '<div class="opts" id="opts">' +
                   (item.options || []).map(function (o, k) {
-                    return '<button class="opt" data-k="' + k + '"><span class="key">' + "ABCD"[k] + "</span><span>" + ui.esc(o) + "</span></button>";
+                    return '<button class="opt" data-k="' + k + '"><span class="key">' + "ABCD"[k] + "</span><span>" + ui.mix(o) + "</span></button>";
                   }).join("") +
                   "</div>") +
               '<div id="fb"></div>' +
@@ -227,7 +227,7 @@
             fb.innerHTML =
               '<div class="feedback ' + (ok ? "ok" : "no") + '">' +
                 "<b>" + ui.icon(ok ? "check" : "close") + (ok ? "إجابة صح" : "الإجابة مش دقيقة") + "</b>" +
-                (item.why ? ui.esc(item.why) : "") +
+                (item.why ? ui.mix(item.why) : "") +
                 (!ok && isWrite ? '<div style="margin-top:6px">الصح: <span class="en"><b>' + ui.esc((item.accept || [""])[0]) + "</b></span></div>" : "") +
               "</div>" + extra;
 

@@ -96,6 +96,11 @@
       return b.status === "ready";
     },
 
+    readyNames() {
+      return LANGS.filter(function (l) { return App.content && App.content.has(l.base); })
+        .map(function (l) { return l.name; });
+    },
+
     /* حالة اللغة للعرض: متاحة لو حزمتها موجودة */
     stateOf(l) {
       if (App.content && App.content.has(l.base)) return "ready";

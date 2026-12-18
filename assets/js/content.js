@@ -32,9 +32,36 @@
       return RAW.en;
     },
 
+    /* الحزمة بتتحسب جاهزة بس لما تكتمل: ٢٠ درس، ١٠٠٠ كلمة، ٣٠٠ جملة، ٣٠ سؤال.
+       كده أي شغل ناقص ما بيظهرش للطالب كشاشة فاضية أو ناقصة. */
     has(base) {
       var b = RAW[base];
-      return !!(b && b.lessons && b.lessons.length && b.placement && b.placement.questions && b.placement.questions.length);
+      if (!b || !b.lessons || !b.placement) return false;
+      var words = 0, sents = 0;
+      (b.words || []).forEach(function (g) { words += (g.w || []).length; });
+      (b.sentences || []).forEach(function (g) { sents += (g.s || []).length; });
+      return b.lessons.length >= 20 &&
+        words >= 1000 &&
+        sents >= 300 &&
+        (b.placement.questions || []).length >= 30;
+    },
+
+    /* عدد اللي موجود فعليًا في الحزمة (للتقارير وللشاشة) */
+    count(base) {
+      var b = RAW[base] || {};
+      var words = 0, sents = 0, ex = 0;
+      (b.words || []).forEach(function (g) { words += (g.w || []).length; });
+      (b.sentences || []).forEach(function (g) { sents += (g.s || []).length; });
+      (b.lessons || []).forEach(function (l) {
+        ex += (l.exercises || []).length + (l.harder || []).length;
+      });
+      return {
+        lessons: (b.lessons || []).length,
+        exercises: ex,
+        words: words,
+        sentences: sents,
+        placement: ((b.placement || {}).questions || []).length
+      };
     },
 
     /* بيمسك الحزمة النشطة ويحطها في المتغيرات العامة اللي التطبيق بيقرأ منها */
